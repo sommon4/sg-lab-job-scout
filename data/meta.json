@@ -1,0 +1,400 @@
+{
+ "updated": "2026-12-11T02:24+08:00",
+ "today": "2026-12-11",
+ "counts": {
+  "active": 183,
+  "new_today": 183,
+  "closed_today": 0,
+  "tracked": 183,
+  "ai_enriched_this_run": 0
+ },
+ "new_ids": [
+  "mcf-bdcc5894459a40cef63149c0c73333d5",
+  "mcf-f1b23767deb7a2e4038b7615fe229495",
+  "mcf-ab093a131d98c83fa98a62e9c5d8333b",
+  "mcf-a0bf09e89b1ca3464a5c3c332ff7b966",
+  "mcf-a6dbb8557e96afece324aecf0221c313",
+  "mcf-2848b6eafdb56e1309a536c8f3e557c4",
+  "mcf-d7d9dd831bbbcb713f6a27c741f55217",
+  "mcf-fcb27f3c026dfde5a9c6194ba8834cb6",
+  "mcf-553f241d7c11607e6d5dd5665c17cf8a",
+  "mcf-464bab301683e8f46d2d4a92cc71e4cc",
+  "mcf-70cde55550d3e2e75664e9959d7479d8",
+  "mcf-705d27d70ac85715e935ecb738556e47",
+  "mcf-34144690ee498365385257296a87ac01",
+  "mcf-0f8c8f686189e1a7ededfab4a775c29e",
+  "mcf-8cb32ce07cd8e9c47eebff0070babc34",
+  "mcf-46776643548ab485aca076de605810e2",
+  "mcf-26271b1f3ad30d86ac0d0962e0ff17cb",
+  "mcf-d4141586ea2e37bc8aee4eb3f93a5a46",
+  "mcf-463223922b621c64f77f510cdabec1a6",
+  "mcf-d2da58f30d50429b62eb966a1c96b92b",
+  "mcf-fba5cfa82920f207dd908485e691a409",
+  "mcf-b53228254ed898939f6dc798db87b68b",
+  "mcf-e51398d884305fbc2e0765ea15aa0e9f",
+  "mcf-3da117bf6a3451a73cbcce4b6a352fe2",
+  "mcf-25c58641c4ded56efd2156b67befb931",
+  "mcf-739e1d11e40b8392d3ce2fe91886c8d0",
+  "mcf-28ac6b67dbc3ef3cc7979c3150663438",
+  "mcf-5524006775281225ec8775a797eaec2a",
+  "mcf-83f0430d308ce8c986bad5fb8b01baac",
+  "mcf-39af5ebd49dae8694a6facc19fdea256",
+  "mcf-449741aead3aa1b9a3a7c0f74d4d3f00",
+  "mcf-320efbcb8bc73fb4ff21d85693c1b325",
+  "mcf-ea87b1bab061d6c61c557ff9ac394f55",
+  "mcf-ebf098079772110a70f20028f90e5b3d",
+  "mcf-03eba61d65de2cad0968db24b292bd24",
+  "mcf-c54e40ee668be6f60302ae876fcc5736",
+  "mcf-a37158d51e87d2864d9662154e96e8d3",
+  "mcf-d8c4652146b599cce71e5a7d20dfbb28",
+  "mcf-0378c2d337ba85804b4ccba6a1963a90",
+  "mcf-65a0fd3ff42935c06079e0f6cc511dfb",
+  "mcf-7b13730c27041e86d639b9386c31aa07",
+  "mcf-77c9d20c644451131888614cbaa8e7f6",
+  "mcf-d1688461d4cc7891df965e3c2266852c",
+  "mcf-e0d3cbe2a93e94a5f710726bacf41e72",
+  "mcf-282969afc98b813f9841377eafa89b09",
+  "mcf-bfb09fc1edc8559fa1abdcd592b3be18",
+  "mcf-c3fb2021c0505092343c135b3af12e7e",
+  "mcf-fd6dbd6d2026e07af9ca51f58957de6d",
+  "mcf-27c337e1777dc3446046d0f907c49725",
+  "mcf-98e9049910e20de406f850a19a085056",
+  "mcf-fff8b2e6c24c797430455e50e63df72b",
+  "mcf-d23afa1d876f613f4da25cfb12d693f9",
+  "mcf-a9c55592001b9f4992186a5c607bc0e2",
+  "mcf-c3da8b8fcc8e263bd9cef7ecda0bcd0f",
+  "mcf-dafaceaa110dffde05be72cac66503bc",
+  "mcf-cf5bafd8bfb12fcfc8a60ae447839f7b",
+  "mcf-4af9a456da7a1ad962090983e94ca9a5",
+  "mcf-c1fd531a98510fad61794dfafd820d82",
+  "mcf-4528e9566abc27f27c55bc1c5ceca59c",
+  "mcf-1a6a3e48bfd2feca91d678880a6d352d",
+  "mcf-55dde60aafdbc1e3a093c126b9b78f9f",
+  "mcf-23b282ee3c845fdd7dbeb9dd14a560a4",
+  "mcf-c6a17f94a9a862a5e5f9d4b385cf8b48",
+  "mcf-ac6f614697c904f20bdb586140bba740",
+  "mcf-d5b28c9ec635663a5b18c5761fb2536b",
+  "mcf-9dd60455329ad8c88795db7c12776095",
+  "mcf-68dcc15c15ffa944e473e7913a86cda7",
+  "mcf-20735fd6ac7738bd44a5f8276fe48197",
+  "mcf-97cfe090e60a360c3dacf5eaa778e344",
+  "mcf-8ffab62fbdbd3342a533d1f9c7d56243",
+  "mcf-10d691baa6e70473c9945ef4ca08b521",
+  "mcf-350d2b854e708a1257eb264377bcdb13",
+  "mcf-f733c3fa66f109cf67661fb0f5323977",
+  "mcf-f1b594f7503056d65882de1bcd8b5d8d",
+  "mcf-8951cdfdfddcf86ab7bc1aca4deaf394",
+  "mcf-830d9b56058347f66f8ddcdde194bb68",
+  "mcf-49bf06fe15bc941a5e081a4384f1a090",
+  "mcf-721dde15bba9e3779d05345dcf13edc1",
+  "mcf-509af1ae7c40ea4e6ea0276cca269b63",
+  "mcf-311555e6430774f6e49ecbf753ee102c",
+  "mcf-40717aca4ea4cc147a6d0cc612488ff1",
+  "mcf-10940a6955036fcc6be81e3e81c1929b",
+  "mcf-ce2c16b82c041109af6d1624c348e904",
+  "mcf-a555623a21912a67900c6f9c7742b518",
+  "mcf-dc70ebc70e039d2f81f6ff3b14b06291",
+  "mcf-6472602579585ac97ceddfe017722e75",
+  "mcf-78b180ef146c48a7a81847b83f66c090",
+  "mcf-064d6b2df332ff3eb56b7c779d1f0c4e",
+  "mcf-f35acd6cd6077e2bea977014d97bb479",
+  "mcf-9dd2aa48cf1817cf2904331fb5f37ab8",
+  "nus-61440044",
+  "nus-61439444",
+  "nus-62256844",
+  "nus-62260644",
+  "nus-62180444",
+  "nus-59569244",
+  "nus-56013444",
+  "nus-61277944",
+  "nus-61278444",
+  "nus-61987644",
+  "nus-61958944",
+  "nus-53602144",
+  "nus-61781444",
+  "nus-59917544",
+  "nus-60618744",
+  "nus-57062044",
+  "nus-61381944",
+  "nus-57811344",
+  "nus-62243644",
+  "nus-53944844",
+  "nus-61252144",
+  "nus-55777144",
+  "nus-3607344",
+  "nus-59875244",
+  "nus-57807044",
+  "nus-61341644",
+  "nus-59424344",
+  "nus-54002344",
+  "astar-62241844",
+  "astar-62265144",
+  "astar-62264844",
+  "astar-61406444",
+  "astar-58728144",
+  "astar-56864344",
+  "astar-62040844",
+  "astar-56788444",
+  "astar-61184244",
+  "astar-54924044",
+  "astar-54845444",
+  "astar-61698944",
+  "astar-61698844",
+  "astar-58187144",
+  "astar-58190144",
+  "astar-61539344",
+  "astar-54887744",
+  "astar-56283144",
+  "astar-58730844",
+  "astar-56252744",
+  "astar-57138044",
+  "astar-59734944",
+  "astar-57047244",
+  "astar-62230144",
+  "astar-58804944",
+  "astar-57890744",
+  "astar-60542444",
+  "astar-58781144",
+  "astar-59561244",
+  "astar-54885944",
+  "astar-57137844",
+  "astar-57645344",
+  "astar-54886144",
+  "astar-54887344",
+  "astar-54887844",
+  "astar-54888944",
+  "astar-61619444",
+  "astar-61708444",
+  "astar-57733344",
+  "astar-60277444",
+  "astar-54905644",
+  "astar-61031744",
+  "astar-61856144",
+  "astar-54718244",
+  "singhealth-59745944",
+  "singhealth-60587744",
+  "singhealth-13330544",
+  "singhealth-40395144",
+  "singhealth-61315144",
+  "singhealth-61305244",
+  "singhealth-59479344",
+  "singhealth-45149344",
+  "singhealth-62093344",
+  "singhealth-52268944",
+  "singhealth-60308944",
+  "singhealth-59169444",
+  "nhghealth-57954144",
+  "nhghealth-48901944",
+  "nhghealth-60836544",
+  "nhghealth-37141144",
+  "nhghealth-55875444",
+  "nhghealth-58528844",
+  "nhghealth-61076344",
+  "nhghealth-60819844",
+  "nhghealth-60311544"
+ ],
+ "closed_ids": [],
+ "news": [
+  {
+   "type": "summary",
+   "text": "First run: 183 matching open jobs found."
+  },
+  {
+   "type": "immuno",
+   "id": "mcf-bdcc5894459a40cef63149c0c73333d5",
+   "text": "Immunology: Research Assistant (Dept of Microbiology & Immunology) – NUS"
+  },
+  {
+   "type": "immuno",
+   "id": "nus-61277944",
+   "text": "Immunology: Research Assistant (Dept of Microbiology & Immunology) – NUS"
+  },
+  {
+   "type": "immuno",
+   "id": "astar-62265144",
+   "text": "Immunology: Scientist, Immunology & Inflammation (EDDC A*STAR) – A*STAR"
+  },
+  {
+   "type": "closing",
+   "id": "mcf-d4141586ea2e37bc8aee4eb3f93a5a46",
+   "text": "Closing 2026-12-11: Project Officer (Clinical Research) – NTU"
+  },
+  {
+   "type": "closing",
+   "id": "mcf-83f0430d308ce8c986bad5fb8b01baac",
+   "text": "Closing 2026-12-12: Dr Mookkan Prabakaran Group: Postdoctoral Position – Temasek Life Sciences Laboratory Limited"
+  },
+  {
+   "type": "closing",
+   "id": "mcf-8951cdfdfddcf86ab7bc1aca4deaf394",
+   "text": "Closing 2026-12-12: Protein Biotechnologist – Genscript Biotech (Singapore) Pte. Ltd."
+  },
+  {
+   "type": "closing",
+   "id": "mcf-dc70ebc70e039d2f81f6ff3b14b06291",
+   "text": "Closing 2026-12-12: Senior Scientist in Mid-size Molecule Unit – Chugai Pharmabody Research Pte. Ltd."
+  },
+  {
+   "type": "closing",
+   "id": "mcf-25c58641c4ded56efd2156b67befb931",
+   "text": "Closing 2026-12-13: Senior Executive/ Product Specialist (Immunology/ Haematology – IVD Diagnostics) – Talent Trader Group Pte. Ltd."
+  }
+ ],
+ "sources": {
+  "MyCareersFuture": {
+   "fetched": 680,
+   "kept": 96
+  },
+  "NUS Careers": {
+   "fetched": 120,
+   "kept": 28
+  },
+  "A*STAR Careers": {
+   "fetched": 119,
+   "kept": 45
+  },
+  "SingHealth Careers": {
+   "fetched": 135,
+   "kept": 13
+  },
+  "NHG Health Careers": {
+   "fetched": 126,
+   "kept": 13
+  },
+  "NTU Careers": {
+   "fetched": 0
+  }
+ },
+ "benchmarks": {
+  "Research Assistant / Technician": {
+   "n": 21,
+   "p25": 3700,
+   "median": 4325,
+   "p75": 4950,
+   "min": 3000,
+   "max": 5500
+  },
+  "Research Fellow / Postdoc": {
+   "n": 17,
+   "p25": 6300,
+   "median": 7100,
+   "p75": 8000,
+   "min": 6000,
+   "max": 9000
+  },
+  "Lab Technologist / Executive": {
+   "n": 19,
+   "p25": 3075,
+   "median": 3750,
+   "p75": 4850,
+   "min": 12,
+   "max": 5550
+  },
+  "Scientist": {
+   "n": 11,
+   "p25": 5925,
+   "median": 6600,
+   "p75": 7438,
+   "min": 4750,
+   "max": 11850
+  },
+  "Other lab role": {
+   "n": 37,
+   "p25": 4050,
+   "median": 4950,
+   "p75": 6500,
+   "min": 2600,
+   "max": 18250
+  },
+  "Lab / Research Manager": {
+   "n": 4,
+   "p25": 7250,
+   "median": 8000,
+   "p75": 9975,
+   "min": 6500,
+   "max": 14400
+  },
+  "Senior Research Fellow": {
+   "n": 4,
+   "p25": 8406,
+   "median": 9148,
+   "p75": 9471,
+   "min": 6625,
+   "max": 10000
+  },
+  "Senior / Principal Scientist": {
+   "n": 8,
+   "p25": 6350,
+   "median": 8175,
+   "p75": 9356,
+   "min": 6150,
+   "max": 11850
+  },
+  "Research Associate / Officer": {
+   "n": 11,
+   "p25": 4488,
+   "median": 4650,
+   "p75": 4750,
+   "min": 3500,
+   "max": 7000
+  }
+ },
+ "salary_pool_size": 132,
+ "quick_links": [
+  {
+   "name": "LinkedIn: immunology Singapore",
+   "url": "https://www.linkedin.com/jobs/search/?keywords=immunology%20scientist&location=Singapore&f_TPR=r604800"
+  },
+  {
+   "name": "LinkedIn: molecular biology Singapore",
+   "url": "https://www.linkedin.com/jobs/search/?keywords=molecular%20biology&location=Singapore&f_TPR=r604800"
+  },
+  {
+   "name": "Jobstreet: immunology",
+   "url": "https://sg.jobstreet.com/immunology-jobs"
+  },
+  {
+   "name": "Jobstreet: molecular biology",
+   "url": "https://sg.jobstreet.com/molecular-biology-jobs"
+  },
+  {
+   "name": "Indeed SG: research scientist biology",
+   "url": "https://sg.indeed.com/jobs?q=research+scientist+biology&l=Singapore"
+  },
+  {
+   "name": "Nature Careers: Singapore",
+   "url": "https://www.nature.com/naturecareers/jobs/?keywords=immunology&location=Singapore"
+  },
+  {
+   "name": "NTU Careers (Workday)",
+   "url": "https://ntu.wd3.myworkdayjobs.com/Careers"
+  },
+  {
+   "name": "Duke-NUS Careers",
+   "url": "https://www.duke-nus.edu.sg/careers"
+  },
+  {
+   "name": "NUHS Careers",
+   "url": "https://www.nuhs.edu.sg/careers"
+  },
+  {
+   "name": "SIgN / A*STAR ID Labs",
+   "url": "https://careers.a-star.edu.sg/search/?q=immunology"
+  },
+  {
+   "name": "MyCareersFuture: immunology",
+   "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
+  }
+ ],
+ "run_seconds": 99,
+ "log": [
+  "Run started 2026-12-11T02:24+08:00 SGT",
+  "MyCareersFuture: 680 unique postings from 30 searches",
+  "NUS Careers: 120 unique postings",
+  "A*STAR Careers: 119 unique postings",
+  "SingHealth Careers: 135 unique postings",
+  "NHG Health Careers: 126 unique postings",
+  "  ! NTU Careers returned HTTP 429; skipping this source today"
+ ],
+ "ai_enabled": false
+}

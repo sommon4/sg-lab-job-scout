@@ -1,0 +1,118 @@
+{
+  "_comment": "Edit this file to change what the daily scout searches for. Weights add up to a relevance score; jobs below min_score are dropped.",
+  "min_score": 12,
+  "keep_closed_days": 45,
+  "max_llm_calls_per_run": 40,
+  "llm_model": "claude-haiku-5-5",
+
+  "mcf_queries": [
+    "immunology", "immunologist", "immune", "molecular biology", "molecular biologist",
+    "cell biology", "flow cytometry", "cell culture", "research assistant biology",
+    "research assistant", "research associate", "research officer", "research fellow",
+    "scientist biology", "associate scientist", "laboratory scientist", "lab technologist",
+    "antibody", "vaccine", "cell therapy", "CRISPR", "PCR", "ELISA", "virology",
+    "microbiology", "biologics", "assay development", "life sciences laboratory",
+    "biomedical research", "infectious disease research"
+  ],
+
+  "portal_queries": [
+    "immunology", "immune", "molecular biology", "cell biology", "research assistant",
+    "research associate", "research officer", "research fellow", "scientist",
+    "laboratory", "antibody", "vaccine", "cell culture", "flow cytometry",
+    "virology", "microbiology", "infectious disease", "cancer biology", "genomics", "biomedical"
+  ],
+
+  "portals": [
+    {"name": "NUS Careers", "employer": "NUS", "base": "https://careers.nus.edu.sg"},
+    {"name": "A*STAR Careers", "employer": "A*STAR", "base": "https://careers.a-star.edu.sg"},
+    {"name": "SingHealth Careers", "employer": "SingHealth", "base": "https://careers.singhealth.com.sg"},
+    {"name": "NHG Health Careers", "employer": "NHG Health", "base": "https://careers.nhghealth.com.sg"}
+  ],
+
+  "workday": [
+    {"name": "NTU Careers", "employer": "NTU", "host": "https://ntu.wd3.myworkdayjobs.com", "tenant": "ntu", "site": "Careers"}
+  ],
+
+  "terms": {
+    "immunology": {
+      "weight": 4,
+      "words": ["immunolog", "immune", "immuno-", "immunotherap", "t cell", "t-cell", "b cell", "b-cell", "nk cell",
+                "macrophage", "dendritic", "cytokine", "antibod", "monoclonal", "flow cytometr", "facs", "elispot",
+                "vaccine", "autoimmun", "inflammat", "car-t", "car t", "tcr", "mhc", "lymphocyte", "neutrophil",
+                "host-pathogen", "host pathogen", "infectious disease", "allerg"]
+    },
+    "molecular": {
+      "weight": 2,
+      "words": ["molecular biolog", "pcr", "qpcr", "rt-pcr", "cloning", "crispr", "gene editing", "plasmid",
+                "transfection", "western blot", "protein expression", "protein purification", "cell culture",
+                "cell biolog", "cell line", "biochem", "elisa", "assay", "sequencing", "ngs", "rna", "dna",
+                "genomic", "transcriptom", "single-cell", "single cell", "organoid", "stem cell", "microscop",
+                "virolog", "microbiolog", "mass spectrometr", "proteomic", "bioprocess", "cell therapy",
+                "biologics", "lentivir", "knockout", "mouse model", "in vivo", "in vitro", "histolog",
+                "immunohisto", "life science", "biomedical"]
+    },
+    "handson": {
+      "weight": 1.5,
+      "words": ["laboratory", "wet lab", "wet-lab", "bench", "hands-on", "hands on", "perform experiments",
+                "conduct experiments", "lab work", "laboratory work", "experimental work", "animal handling",
+                "animal work", "mice", "lab maintenance", "maintain cell", "lab management"]
+    },
+    "title_boost": {
+      "weight": 4,
+      "words": ["research assistant", "research associate", "research officer", "research fellow",
+                "postdoc", "post-doc", "scientist", "lab technologist", "laboratory technologist",
+                "research technician", "lab technician", "laboratory technician", "research executive",
+                "lab executive", "laboratory executive", "research engineer"]
+    },
+    "negative": {
+      "weight": -8,
+      "words": ["sales", "marketing", "nurse", "physician", "resident", "consultant (", "associate consultant",
+                "software", "data engineer", "accountant", "finance", "human resource", "recruiter",
+                "business development", "account manager", "pharmacist", "radiographer", "radiation therapist",
+                "patient service", "receptionist", "driver", "cleaner", "chef", "teacher", "admin assistant",
+                "administrative", "regulatory affairs", "procurement", "it support", "full stack", "frontend",
+                "backend", "civil engineer", "mechanical engineer", "electrical engineer", "surveyor",
+                "physiotherap", "occupational therap", "dietitian", "medical social", "speech therap",
+                "clinical research coordinator", "automation", "validation", "quality assurance", "qa specialist", "system analyst", "robotic", "drone", "metallurg", "semiconductor", "battery", "embodied ai", "wearable", "chemistry)", "blood bank", "rheumatolog", "professor", "utilities", "data manager", "modelling", "modeling", "digital health", "clinician", "lead research officer", "epidemiolog", "health services", "psycholog", "behavio", "senior manager", "director", "head of", "chief"]
+    },
+    "computational": {
+      "weight": -3,
+      "words": ["bioinformatician", "computational biolog", "data scientist", "machine learning", "dry lab",
+                "dry-lab", "software engineer", "statistician"]
+    }
+  },
+
+  "techniques": {
+    "Flow cytometry": ["flow cytometr", "facs", "cytof", "spectral flow"],
+    "ELISA / immunoassay": ["elisa", "immunoassay", "elispot", "luminex", "msd assay"],
+    "Cell culture": ["cell culture", "tissue culture", "cell line", "primary cell", "pbmc"],
+    "PCR / qPCR": ["pcr", "qpcr", "rt-pcr", "ddpcr"],
+    "Molecular cloning": ["cloning", "plasmid", "gibson", "mutagenesis"],
+    "CRISPR / gene editing": ["crispr", "gene editing", "knockout", "knock-in", "base editing"],
+    "Western blot / protein": ["western blot", "protein expression", "protein purification", "sds-page", "immunoprecipitation"],
+    "Sequencing / NGS": ["sequencing", "ngs", "rna-seq", "scrna", "single-cell", "single cell", "illumina"],
+    "Microscopy / imaging": ["microscop", "confocal", "imaging", "immunofluorescence"],
+    "Histology / IHC": ["histolog", "immunohisto", "ihc", "tissue section"],
+    "Animal work (in vivo)": ["mice", "mouse model", "in vivo", "animal handling", "animal work", "rodent"],
+    "Virology / BSL-2+": ["virolog", "viral vector", "lentivir", "aav", "bsl-2", "bsl2", "bsl-3", "bsl3"],
+    "Microbiology": ["microbiolog", "bacteria", "bacterial", "pathogen"],
+    "Organoids / stem cells": ["organoid", "stem cell", "ipsc"],
+    "Mass spec / proteomics": ["mass spectrometr", "proteomic", "lc-ms"],
+    "Antibody engineering": ["antibody discovery", "antibody engineering", "phage display", "hybridoma", "monoclonal"],
+    "Bioprocess / GMP": ["bioprocess", "gmp", "upstream", "downstream", "bioreactor", "cell therapy manufacturing"]
+  },
+
+  "quick_links": [
+    {"name": "LinkedIn: immunology Singapore", "url": "https://www.linkedin.com/jobs/search/?keywords=immunology%20scientist&location=Singapore&f_TPR=r604800"},
+    {"name": "LinkedIn: molecular biology Singapore", "url": "https://www.linkedin.com/jobs/search/?keywords=molecular%20biology&location=Singapore&f_TPR=r604800"},
+    {"name": "Jobstreet: immunology", "url": "https://sg.jobstreet.com/immunology-jobs"},
+    {"name": "Jobstreet: molecular biology", "url": "https://sg.jobstreet.com/molecular-biology-jobs"},
+    {"name": "Indeed SG: research scientist biology", "url": "https://sg.indeed.com/jobs?q=research+scientist+biology&l=Singapore"},
+    {"name": "Nature Careers: Singapore", "url": "https://www.nature.com/naturecareers/jobs/?keywords=immunology&location=Singapore"},
+    {"name": "NTU Careers (Workday)", "url": "https://ntu.wd3.myworkdayjobs.com/Careers"},
+    {"name": "Duke-NUS Careers", "url": "https://www.duke-nus.edu.sg/careers"},
+    {"name": "NUHS Careers", "url": "https://www.nuhs.edu.sg/careers"},
+    {"name": "SIgN / A*STAR ID Labs", "url": "https://careers.a-star.edu.sg/search/?q=immunology"},
+    {"name": "MyCareersFuture: immunology", "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"}
+  ]
+}

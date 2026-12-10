@@ -1,0 +1,61 @@
+name: Daily job scout
+
+on:
+  schedule:
+    - cron: "11 23 * * *"     # 07:11 Singapore time (23:11 UTC), every day
+  workflow_dispatch: {}        # "Run workflow" button on GitHub
+  push:
+    branches: [main]
+    paths-ignore: ["data/**", "README.md"]   # redeploy the site when page code changes
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: scout
+  cancel-in-progress: false
+
+jobs:
+  scout:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests==2.32.3
+      - name: Collect and analyse jobs
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # optional
+        run: python scraper/scout.py
+      - name: Save data
+        run: |
+          git config user.name "lab-job-scout-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Daily update $(TZ=Asia/Singapore date +'%Y-%m-%d %H:%M') SGT"
+          git push
+
+  deploy:
+    needs: scout
+    if: always() && (needs.scout.result == 'success' || needs.scout.result == 'skipped')
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Build site folder
+        run: mkdir _site && cp -r index.html assets data _site/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

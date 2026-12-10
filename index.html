@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab Job Scout · Singapore</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧫</text></svg>">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="logo">🧫</span>
+    <div>
+      <h1>Lab Job Scout <span class="sg">Singapore</span></h1>
+      <div class="sub">Molecular biology · Immunology · Hands-on lab roles — <span id="updated">loading…</span></div>
+    </div>
+  </div>
+  <div class="actions">
+    <button id="btnReload" title="Load the newest data file">↻ Reload data</button>
+    <a id="btnRun" class="btn" target="_blank" rel="noopener" title="Open GitHub Actions and press 'Run workflow' to update now">▶ Run update now</a>
+    <button id="btnTheme" title="Light / dark">🌓</button>
+  </div>
+</header>
+
+<div class="ticker" id="ticker" aria-label="Flash news"><div class="tlabel">⚡ FLASH</div><div class="tview"><div class="ttrack" id="ttrack"></div></div></div>
+
+<section class="tiles" id="tiles"></section>
+
+<nav class="tabs" id="tabs">
+  <button data-tab="jobs" class="on">Jobs</button>
+  <button data-tab="pins">📌 My tracker <span id="pinCount" class="pill">0</span></button>
+  <button data-tab="salary">Salary benchmarks</button>
+  <button data-tab="work">Workplaces</button>
+  <button data-tab="links">More job sites</button>
+  <button data-tab="about">How it works</button>
+</nav>
+
+<main>
+  <!-- JOBS -->
+  <section id="tab-jobs" class="tab on">
+    <aside class="filters">
+      <input id="q" type="search" placeholder="Search title, employer, technique…">
+      <label class="lbl">Sort</label>
+      <select id="sort">
+        <option value="score">Best match</option>
+        <option value="new">Newest first</option>
+        <option value="salary">Highest salary</option>
+        <option value="closing">Closing soon</option>
+        <option value="market">Best pay vs market</option>
+      </select>
+      <label class="lbl">Focus</label><div id="fFocus" class="chips"></div>
+      <label class="lbl">Workplace type</label><div id="fSector" class="chips"></div>
+      <label class="lbl">Role level</label><div id="fRole" class="chips"></div>
+      <label class="lbl">Hands-on lab</label><div id="fHands" class="chips"></div>
+      <label class="lbl">Source</label><div id="fSource" class="chips"></div>
+      <label class="lbl">Minimum monthly pay (S$)</label>
+      <input id="minPay" type="number" step="500" min="0" placeholder="e.g. 4000">
+      <label class="chk"><input type="checkbox" id="onlySalary"> Only jobs with salary</label>
+      <label class="chk"><input type="checkbox" id="onlyNew"> Only new (last 7 days)</label>
+      <label class="chk"><input type="checkbox" id="showClosed"> Show closed jobs</label>
+      <button id="clearF" class="ghost">Clear filters</button>
+    </aside>
+    <div class="results">
+      <div class="rhead"><span id="rcount"></span></div>
+      <div id="list" class="list"></div>
+    </div>
+  </section>
+
+  <!-- PINS -->
+  <section id="tab-pins" class="tab">
+    <div class="pinbar">
+      <p>Pins, status and notes are saved in <b>this browser</b>. Use Export / Import to move them to another device.</p>
+      <div><button id="btnExport">⬇ Export pins</button> <label class="btn">⬆ Import pins<input id="fileImport" type="file" accept=".json" hidden></label></div>
+    </div>
+    <div id="kanban" class="kanban"></div>
+  </section>
+
+  <!-- SALARY -->
+  <section id="tab-salary" class="tab">
+    <h2>Monthly salary by role level</h2>
+    <p class="muted">From MyCareersFuture posts (life-science / lab roles with a stated salary) seen in the last 180 days. Bar = middle 50% (25th–75th percentile), dot = median. Posts on MyCareersFuture must show salary, so this is the best open data source in Singapore.</p>
+    <div id="salaryChart"></div>
+    <div id="salaryTable"></div>
+  </section>
+
+  <!-- WORKPLACES -->
+  <section id="tab-work" class="tab">
+    <h2>Workplaces</h2>
+    <p class="muted" id="workNote"></p>
+    <div id="workList" class="worklist"></div>
+  </section>
+
+  <!-- LINKS -->
+  <section id="tab-links" class="tab">
+    <h2>Job sites the scout cannot read automatically</h2>
+    <p class="muted">LinkedIn, Jobstreet, Indeed and some institutes block automatic reading. These links open a ready-made search. Check them once or twice a week.</p>
+    <div id="links" class="linkgrid"></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="tab-about" class="tab">
+    <div id="about"></div>
+  </section>
+</main>
+
+<!-- DETAIL DRAWER -->
+<div id="shade" class="shade"></div>
+<aside id="drawer" class="drawer" aria-hidden="true"><div id="dbody"></div></aside>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

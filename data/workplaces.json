@@ -1,0 +1,77 @@
+{
+ "_about": "Workplace notes collected by web search on 2026-12-11. Ratings change; open the link for the current number. Glassdoor and Reddit block automatic reading, so the daily script does not refresh this file. Edit by hand.",
+ "captured": "2026-12-11",
+ "employers": {
+  "A*STAR": {
+   "match": ["A*STAR"],
+   "ratings": [
+    {"site": "Glassdoor", "rating": 3.5, "count": "about 2,040 reviews", "recommend": "63–64% recommend", "url": "https://www.glassdoor.sg/Reviews/Agency-for-Science-Technology-and-Research-Reviews-E254781.htm"},
+    {"site": "Jobstreet", "rating": 3.7, "count": "28 ratings", "recommend": "71% recommend", "url": "https://sg.jobstreet.com/companies/agency-for-science-technology-and-research-168554773895420/reviews"}
+   ],
+   "themes_good": ["Flexible working hours and staff benefits are mentioned", "Many institutes (19) – people can move between them"],
+   "themes_bad": ["Some reviews describe office politics", "One Glassdoor review says promotion from Senior Scientist to Principal is hard"]
+  },
+  "NUS": {
+   "match": ["NUS"],
+   "ratings": [
+    {"site": "Jobstreet", "rating": 3.6, "count": "118 ratings", "recommend": "69% recommend", "url": "https://sg.jobstreet.com/companies/national-university-of-singapore-168551734257741/reviews"}
+   ],
+   "sub_scores": "Jobstreet: work/life 3.8, career development 3.0, management 3.1, benefits 3.4",
+   "themes_good": ["Acceptable salary and good annual leave (Research Assistant review, Apr 2026)", "Flexible hours depending on the PI / reporting officer"],
+   "themes_bad": ["Experience depends strongly on the PI – check the lab before you accept", "Research Assistants often need a Masters/PhD to move up"]
+  },
+  "NTU": {
+   "match": ["NTU"],
+   "ratings": [
+    {"site": "Glassdoor", "rating": 4.0, "count": "3,686 ratings", "recommend": "67% recommend", "url": "https://www.glassdoor.com/Overview/Working-at-Nanyang-Technological-University-EI_IE158708.htm"},
+    {"site": "Jobstreet", "rating": 3.7, "count": "87 ratings", "recommend": "70% recommend", "url": "https://sg.jobstreet.com/companies/nanyang-technological-university-168556503493275/reviews"}
+   ],
+   "themes_good": ["Well-known university", "Pleasant work environment is mentioned"],
+   "themes_bad": ["A Research Associate review (Nov 2025) mentions no bonuses and old systems", "Location (Jurong West) is far for some people"]
+  },
+  "Duke-NUS": {
+   "match": ["Duke-NUS"],
+   "ratings": [
+    {"site": "Glassdoor", "rating": 3.3, "count": "298 reviews", "recommend": "58% recommend", "url": "https://www.glassdoor.sg/Reviews/Duke-NUS-Reviews-E422270.htm"}
+   ],
+   "themes_good": ["Flexible working hours"],
+   "themes_bad": ["Some reviews call the culture traditional and slow to change", "A Research Fellow review says the research setting is less collaborative"]
+  },
+  "NUHS": {
+   "match": ["NUHS", "National University Hospital"],
+   "ratings": [
+    {"site": "Glassdoor", "rating": 3.6, "count": "428 reviews", "recommend": "74% recommend", "url": "https://www.glassdoor.sg/Reviews/National-University-Health-System-Reviews-E416024.htm"}
+   ],
+   "themes_good": ["Bonuses (AWS, special payments) and stable progression are mentioned"],
+   "themes_bad": ["Office politics is mentioned in some reviews"]
+  },
+  "SingHealth": {
+   "match": ["SingHealth", "Singapore General Hospital", "KK Women's and Children's Hospital", "National Cancer Centre Singapore", "National Heart Centre Singapore", "National Neuroscience Institute", "Singapore National Eye Centre", "Singapore Eye Research Institute", "Changi General Hospital", "Sengkang General Hospital", "National Dental Centre Singapore"],
+   "ratings": [
+    {"site": "Glassdoor (SingHealth)", "rating": 3.5, "count": "561 reviews", "recommend": "55% recommend", "url": "https://www.glassdoor.sg/Reviews/SingHealth-Reviews-E316565.htm"},
+    {"site": "Glassdoor (SGH)", "rating": 3.4, "count": "about 700 reviews", "recommend": "61% recommend", "url": "https://www.glassdoor.com/Overview/Working-at-Singapore-General-Hospital-EI_IE139552.htm"},
+    {"site": "Jobstreet (SGH)", "rating": 4.0, "count": "122 ratings", "recommend": "83% recommend", "url": "https://sg.jobstreet.com/companies/singapore-general-hospital-168534276380968/reviews"}
+   ],
+   "themes_good": ["Meaningful work, steady raises and bonuses (PB, AWS)"],
+   "themes_bad": ["Heavy workload in some roles", "Experience varies a lot by department"]
+  },
+  "NHG Health": {
+   "match": ["NHG Health", "Tan Tock Seng", "National Centre for Infectious Diseases"],
+   "ratings": [
+    {"site": "Glassdoor (NHG Health)", "rating": 2.5, "count": "about 304 reviews", "recommend": "19% recommend", "url": "https://www.glassdoor.sg/Reviews/NHG-Health-Reviews-E830280.htm"},
+    {"site": "Jobstreet (Tan Tock Seng Hospital)", "rating": 4.2, "count": "133 ratings", "recommend": "91% recommend", "url": "https://sg.jobstreet.com/companies/tan-tock-seng-hospital-168556880415435/reviews"}
+   ],
+   "themes_good": ["Stability; good boss depending on the team"],
+   "themes_bad": ["Many recent Glassdoor reviews (mostly corporate / HR staff) report heavy workload and red tape", "Ratings differ a lot between Glassdoor (group HQ) and Jobstreet (hospital)"]
+  },
+  "Temasek Life Sciences Laboratory": {
+   "match": ["Temasek Life Sciences"],
+   "ratings": [
+    {"site": "Jobstreet", "rating": 3.4, "count": "7 ratings", "recommend": "71% recommend", "url": "https://sg.jobstreet.com/companies/temasek-life-sciences-laboratory-ltd-168557754720117/reviews"}
+   ],
+   "sub_scores": "Jobstreet: work/life 3.9, career development 2.6, management 2.6",
+   "themes_good": ["Flexible pace, little micromanagement, friendly PIs"],
+   "themes_bad": ["Small bonuses and limited medical benefits are mentioned", "A Research Officer review: little career growth without a PhD"]
+  }
+ }
+}
