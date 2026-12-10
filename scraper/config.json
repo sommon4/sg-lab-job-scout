@@ -73,7 +73,7 @@
                 "administrative", "regulatory affairs", "procurement", "it support", "full stack", "frontend",
                 "backend", "civil engineer", "mechanical engineer", "electrical engineer", "surveyor",
                 "physiotherap", "occupational therap", "dietitian", "medical social", "speech therap",
-                "clinical research coordinator", "automation", "validation", "quality assurance", "qa specialist", "system analyst", "robotic", "drone", "metallurg", "semiconductor", "battery", "embodied ai", "wearable", "chemistry)", "blood bank", "rheumatolog", "professor", "utilities", "data manager", "modelling", "modeling", "digital health", "clinician", "lead research officer", "project officer", "project manager", "programme", "clinical research", "epidemiolog", "health services", "psycholog", "behavio", "senior manager", "director", "head of", "chief"]
+                "clinical research coordinator", "automation", "validation", "quality assurance", "qa specialist", "system analyst", "robotic", "drone", "metallurg", "semiconductor", "battery", "embodied ai", "wearable", "chemistry)", "blood bank", "rheumatolog", "professor", "utilities", "data manager", "modelling", "modeling", "digital health", "clinician", "lead research officer", "project officer", "project manager", "clinical research", "epidemiolog", "health services", "psycholog", "behavio", "senior manager", "director", "head of", "chief"]
     },
     "computational": {
       "weight": -3,
