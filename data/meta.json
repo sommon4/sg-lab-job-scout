@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:02+08:00",
+ "updated": "2026-12-11T10:05+08:00",
  "today": "2026-12-11",
  "counts": {
   "active": 104,
@@ -184,9 +184,9 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 96,
+ "run_seconds": 90,
  "log": [
-  "Run started 2026-12-11T10:02+08:00 SGT",
+  "Run started 2026-12-11T10:05+08:00 SGT",
   "  ! MyCareersFuture did not answer (ReadTimeout) – skipped today; its jobs are kept from the last good run",
   "NUS Careers: 117 unique postings",
   "A*STAR Careers: 121 unique postings",
