@@ -84,7 +84,7 @@ function restoreFilters() {
   const s = load(FILT_KEY, null); if (!s) return;
   for (const k of ["focus", "sector", "role", "hands", "source"]) F[k] = new Set(s[k] || []);
   for (const k of ["q", "sort", "minPay", "onlySalary", "onlyNew", "showClosed"]) if (k in s) F[k] = s[k];
-  $("#q").value = F.q; $("#sort").value = F.sort; $("#minPay").value = F.minPay;
+  $("#q").value = F.q; $("#qm").value = F.q; $("#sort").value = F.sort; $("#minPay").value = F.minPay;
   $("#onlySalary").checked = F.onlySalary; $("#onlyNew").checked = F.onlyNew; $("#showClosed").checked = F.showClosed;
 }
 
@@ -137,6 +137,8 @@ function renderList() {
   const r = filtered();
   $("#rcount").textContent = `${r.length} job${r.length === 1 ? "" : "s"} shown · ${JOBS.filter(j => j.active).length} open in total`;
   $("#list").innerHTML = r.length ? r.map(card).join("") : '<div class="empty">No jobs match these filters.</div>';
+  const nF = F.focus.size + F.sector.size + F.role.size + F.hands.size + F.source.size + (F.minPay ? 1 : 0) + F.onlySalary + F.onlyNew + F.showClosed;
+  $("#fCount").textContent = nF || ""; $("#fDone").textContent = `Show ${r.length} job${r.length === 1 ? "" : "s"}`;
 }
 document.addEventListener("click", e => {
   const p = e.target.closest("[data-pin]"); if (p) { e.stopPropagation(); togglePin(p.dataset.pin); return; }
@@ -243,7 +245,7 @@ function openJob(id) {
   $("#drawer").classList.add("on"); $("#shade").classList.add("on");
 }
 function closeJob() { $("#drawer").classList.remove("on"); $("#shade").classList.remove("on"); history.replaceState(null, "", location.pathname); }
-$("#shade").onclick = closeJob; document.addEventListener("keydown", e => { if (e.key === "Escape") closeJob(); });
+$("#shade").onclick = closeJob; document.addEventListener("keydown", e => { if (e.key === "Escape") { closeJob(); openFilters(false); } });
 
 /* ---------------- pins tab ---------------- */
 function renderPins() {
@@ -323,9 +325,13 @@ function showTab(t) {
 }
 $("#tabs").onclick = e => { const b = e.target.closest("button"); if (b) showTab(b.dataset.tab); };
 function resetF() { for (const k of ["focus", "sector", "role", "hands", "source"]) F[k].clear(); Object.assign(F, { q: "", minPay: "", onlySalary: false, onlyNew: false, showClosed: false, sort: "score" }); restoreInputs(); }
-function restoreInputs() { $("#q").value = F.q; $("#sort").value = F.sort; $("#minPay").value = F.minPay; $("#onlySalary").checked = F.onlySalary; $("#onlyNew").checked = F.onlyNew; $("#showClosed").checked = F.showClosed; }
+function restoreInputs() { $("#qm").value = F.q; $("#q").value = F.q; $("#sort").value = F.sort; $("#minPay").value = F.minPay; $("#onlySalary").checked = F.onlySalary; $("#onlyNew").checked = F.onlyNew; $("#showClosed").checked = F.showClosed; }
 function refreshAll() { renderTiles(); renderList(); renderPins(); }
-$("#q").oninput = e => { F.q = e.target.value; saveFilters(); renderList(); };
+$("#q").oninput = e => { F.q = e.target.value; $("#qm").value = F.q; saveFilters(); renderList(); };
+$("#qm").oninput = e => { F.q = e.target.value; $("#q").value = F.q; saveFilters(); renderList(); };
+const openFilters = on => { document.body.classList.toggle("fopen", on); };
+$("#btnFilters").onclick = () => openFilters(true);
+$("#fClose").onclick = $("#fDone").onclick = () => { openFilters(false); window.scrollTo({ top: $("#tab-jobs").offsetTop - 8 }); };
 $("#sort").onchange = e => { F.sort = e.target.value; saveFilters(); renderList(); };
 $("#minPay").oninput = e => { F.minPay = e.target.value; saveFilters(); renderList(); };
 for (const k of ["onlySalary", "onlyNew", "showClosed"]) $("#" + k).onchange = e => { F[k] = e.target.checked; saveFilters(); buildChips(); renderList(); };

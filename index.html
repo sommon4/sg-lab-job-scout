@@ -2,7 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e7c86">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Lab Jobs SG">
 <title>Lab Job Scout · Singapore</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧫</text></svg>">
 <link rel="stylesheet" href="assets/style.css">
@@ -39,7 +42,8 @@
 <main>
   <!-- JOBS -->
   <section id="tab-jobs" class="tab on">
-    <aside class="filters">
+    <aside class="filters" id="filters">
+      <div class="fhead"><b>Filters</b><button id="fClose" class="ghost" aria-label="Close filters">✕</button></div>
       <input id="q" type="search" placeholder="Search title, employer, technique…">
       <label class="lbl">Sort</label>
       <select id="sort">
@@ -60,8 +64,10 @@
       <label class="chk"><input type="checkbox" id="onlyNew"> Only new (last 7 days)</label>
       <label class="chk"><input type="checkbox" id="showClosed"> Show closed jobs</label>
       <button id="clearF" class="ghost">Clear filters</button>
+      <button id="fDone" class="fdone">Show jobs</button>
     </aside>
     <div class="results">
+      <div class="mbar"><input id="qm" type="search" placeholder="Search jobs…" aria-label="Search jobs"><button id="btnFilters">⚙ Filters <span id="fCount" class="pill"></span></button></div>
       <div class="rhead"><span id="rcount"></span></div>
       <div id="list" class="list"></div>
     </div>
