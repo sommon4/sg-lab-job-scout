@@ -1,65 +1,31 @@
 {
- "updated": "2026-12-11T20:00+08:00",
- "today": "2026-12-11",
+ "updated": "2026-12-12T05:20+08:00",
+ "today": "2026-12-12",
  "counts": {
-  "active": 109,
-  "new_today": 5,
+  "active": 110,
+  "new_today": 1,
   "closed_today": 0,
-  "tracked": 109,
+  "tracked": 110,
   "ai_enriched_this_run": 0
  },
  "new_ids": [
-  "mcf-4c3c0dc53b6163b6fd4bf42ca9c88af8",
-  "mcf-8bc5deb8ebec8769a5cc1134556453fe",
-  "mcf-fdcabfdda7187443f44ff50a2f91f11a",
-  "nus-61464044",
-  "astar-59874344"
+  "mcf-54fd5ca07ffe042b24fbe96973397e7a"
  ],
  "closed_ids": [],
  "news": [
   {
    "type": "summary",
-   "text": "5 new job(s) today, 0 closed, 109 open in total."
+   "text": "1 new job(s) today, 0 closed, 110 open in total."
   },
   {
    "type": "new",
-   "id": "nus-61464044",
-   "text": "NEW: Research Assistant / Laboratory Executive - FACS Facility (Cancer Science Institute) – NUS"
-  },
-  {
-   "type": "new",
-   "id": "mcf-fdcabfdda7187443f44ff50a2f91f11a",
-   "text": "NEW: Research Assistant (Infectious Diseases TRP) – NUS"
-  },
-  {
-   "type": "new",
-   "id": "mcf-4c3c0dc53b6163b6fd4bf42ca9c88af8",
-   "text": "NEW: Research Assistant (Immunology TRP) – NUS"
-  },
-  {
-   "type": "new",
-   "id": "mcf-8bc5deb8ebec8769a5cc1134556453fe",
-   "text": "NEW: Bioengineering Specialist – Medeze Group Pte. Ltd."
-  },
-  {
-   "type": "new",
-   "id": "astar-59874344",
-   "text": "NEW: Data & Digital Operations Lead – A*STAR"
+   "id": "mcf-54fd5ca07ffe042b24fbe96973397e7a",
+   "text": "NEW: QC Microbiology Expert – Sanofi-Aventis Singapore Pte. Ltd."
   },
   {
    "type": "immuno",
-   "id": "nus-61464044",
-   "text": "Immunology: Research Assistant / Laboratory Executive - FACS Facility (Cancer Science Institute) – NUS"
-  },
-  {
-   "type": "immuno",
-   "id": "mcf-fdcabfdda7187443f44ff50a2f91f11a",
-   "text": "Immunology: Research Assistant (Infectious Diseases TRP) – NUS"
-  },
-  {
-   "type": "immuno",
-   "id": "mcf-4c3c0dc53b6163b6fd4bf42ca9c88af8",
-   "text": "Immunology: Research Assistant (Immunology TRP) – NUS"
+   "id": "mcf-54fd5ca07ffe042b24fbe96973397e7a",
+   "text": "Immunology: QC Microbiology Expert – Sanofi-Aventis Singapore Pte. Ltd."
   },
   {
    "type": "closing",
@@ -89,9 +55,9 @@
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 706,
+   "fetched": 678,
    "status": "ok",
-   "kept": 64
+   "kept": 65
   },
   "NUS Careers": {
    "fetched": 124,
@@ -99,17 +65,17 @@
    "kept": 15
   },
   "A*STAR Careers": {
-   "fetched": 118,
+   "fetched": 117,
    "status": "ok",
-   "kept": 17
+   "kept": 16
   },
   "SingHealth Careers": {
-   "fetched": 142,
+   "fetched": 144,
    "status": "ok",
    "kept": 8
   },
   "NHG Health Careers": {
-   "fetched": 128,
+   "fetched": 127,
    "status": "ok",
    "kept": 11
   },
@@ -120,7 +86,7 @@
  },
  "removed_for_degree": {
   "postdoc / research fellow title": 44,
-  "PhD required": 42
+  "PhD required": 43
  },
  "benchmarks": {
   "Research Assistant / Technician": {
@@ -148,10 +114,10 @@
    "max": 11850
   },
   "Other lab role": {
-   "n": 42,
-   "p25": 4012,
-   "median": 4975,
-   "p75": 6500,
+   "n": 43,
+   "p25": 4025,
+   "median": 5000,
+   "p75": 6750,
    "min": 2600,
    "max": 18250
   },
@@ -180,7 +146,7 @@
    "max": 7000
   }
  },
- "salary_pool_size": 118,
+ "salary_pool_size": 119,
  "quick_links": [
   {
    "name": "LinkedIn: immunology Singapore",
@@ -227,14 +193,14 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 511,
+ "run_seconds": 251,
  "log": [
-  "Run started 2026-12-11T20:00+08:00 SGT",
-  "MyCareersFuture: 706 unique postings from 30 searches",
+  "Run started 2026-12-12T05:20+08:00 SGT",
+  "MyCareersFuture: 678 unique postings from 30 searches",
   "NUS Careers: 124 unique postings",
-  "A*STAR Careers: 118 unique postings",
-  "SingHealth Careers: 142 unique postings",
-  "NHG Health Careers: 128 unique postings",
+  "A*STAR Careers: 117 unique postings",
+  "SingHealth Careers: 144 unique postings",
+  "NHG Health Careers: 127 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
  "ai_enabled": false
