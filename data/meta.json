@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T02:30+08:00",
+ "updated": "2026-12-11T10:02+08:00",
  "today": "2026-12-11",
  "counts": {
-  "active": 183,
+  "active": 104,
   "new_today": 0,
   "closed_today": 0,
-  "tracked": 183,
+  "tracked": 104,
   "ai_enriched_this_run": 0
  },
  "new_ids": [],
@@ -13,17 +13,11 @@
  "news": [
   {
    "type": "summary",
-   "text": "0 new job(s) today, 0 closed, 183 open in total."
+   "text": "0 new job(s) today, 0 closed, 104 open in total."
   },
   {
-   "type": "closing",
-   "id": "mcf-d4141586ea2e37bc8aee4eb3f93a5a46",
-   "text": "Closing 2026-12-11: Project Officer (Clinical Research) – NTU"
-  },
-  {
-   "type": "closing",
-   "id": "mcf-83f0430d308ce8c986bad5fb8b01baac",
-   "text": "Closing 2026-12-12: Dr Mookkan Prabakaran Group: Postdoctoral Position – Temasek Life Sciences Laboratory Limited"
+   "type": "summary",
+   "text": "MyCareersFuture did not answer today – its jobs are shown from the last good run."
   },
   {
    "type": "closing",
@@ -32,39 +26,58 @@
   },
   {
    "type": "closing",
-   "id": "mcf-dc70ebc70e039d2f81f6ff3b14b06291",
-   "text": "Closing 2026-12-12: Senior Scientist in Mid-size Molecule Unit – Chugai Pharmabody Research Pte. Ltd."
+   "id": "mcf-739e1d11e40b8392d3ce2fe91886c8d0",
+   "text": "Closing 2026-12-13: Research Assistant (Pharmacy and Pharmaceutical Sciences) – NUS"
+  },
+  {
+   "type": "closing",
+   "id": "mcf-4528e9566abc27f27c55bc1c5ceca59c",
+   "text": "Closing 2026-12-13: Scientist I/II - Cardiovascular & Metabolic Diseases Pharmacology (NATi) – A*STAR"
   },
   {
    "type": "closing",
    "id": "mcf-25c58641c4ded56efd2156b67befb931",
    "text": "Closing 2026-12-13: Senior Executive/ Product Specialist (Immunology/ Haematology – IVD Diagnostics) – Talent Trader Group Pte. Ltd."
+  },
+  {
+   "type": "closing",
+   "id": "mcf-1a6a3e48bfd2feca91d678880a6d352d",
+   "text": "Closing 2026-12-13: Lab Officer (Contract) – Novogeneait Genomics Singapore Pte. Ltd."
   }
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 680,
-   "kept": 96
+   "fetched": 0,
+   "status": "down"
   },
   "NUS Careers": {
-   "fetched": 120,
-   "kept": 28
+   "fetched": 117,
+   "status": "ok",
+   "kept": 14
   },
   "A*STAR Careers": {
-   "fetched": 119,
-   "kept": 45
+   "fetched": 121,
+   "status": "ok",
+   "kept": 16
   },
   "SingHealth Careers": {
-   "fetched": 135,
-   "kept": 13
+   "fetched": 134,
+   "status": "ok",
+   "kept": 8
   },
   "NHG Health Careers": {
-   "fetched": 126,
-   "kept": 13
+   "fetched": 127,
+   "status": "ok",
+   "kept": 11
   },
   "NTU Careers": {
-   "fetched": 0
+   "fetched": 0,
+   "status": "ok"
   }
+ },
+ "removed_for_degree": {
+  "postdoc / research fellow title": 22,
+  "PhD required": 28
  },
  "benchmarks": {
   "Research Assistant / Technician": {
@@ -74,14 +87,6 @@
    "p75": 4950,
    "min": 3000,
    "max": 5500
-  },
-  "Research Fellow / Postdoc": {
-   "n": 17,
-   "p25": 6300,
-   "median": 7100,
-   "p75": 8000,
-   "min": 6000,
-   "max": 9000
   },
   "Lab Technologist / Executive": {
    "n": 19,
@@ -115,14 +120,6 @@
    "min": 6500,
    "max": 14400
   },
-  "Senior Research Fellow": {
-   "n": 4,
-   "p25": 8406,
-   "median": 9148,
-   "p75": 9471,
-   "min": 6625,
-   "max": 10000
-  },
   "Senior / Principal Scientist": {
    "n": 8,
    "p25": 6350,
@@ -140,7 +137,7 @@
    "max": 7000
   }
  },
- "salary_pool_size": 132,
+ "salary_pool_size": 111,
  "quick_links": [
   {
    "name": "LinkedIn: immunology Singapore",
@@ -187,14 +184,14 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 106,
+ "run_seconds": 96,
  "log": [
-  "Run started 2026-12-11T02:30+08:00 SGT",
-  "MyCareersFuture: 680 unique postings from 30 searches",
-  "NUS Careers: 120 unique postings",
-  "A*STAR Careers: 119 unique postings",
-  "SingHealth Careers: 135 unique postings",
-  "NHG Health Careers: 126 unique postings",
+  "Run started 2026-12-11T10:02+08:00 SGT",
+  "  ! MyCareersFuture did not answer (ReadTimeout) – skipped today; its jobs are kept from the last good run",
+  "NUS Careers: 117 unique postings",
+  "A*STAR Careers: 121 unique postings",
+  "SingHealth Careers: 134 unique postings",
+  "NHG Health Careers: 127 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
  "ai_enabled": false

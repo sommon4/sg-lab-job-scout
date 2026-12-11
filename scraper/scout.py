@@ -253,7 +253,7 @@ def techniques(text: str) -> list[str]:
 def get(url, **kw):
     for attempt in range(3):
         try:
-            r = S.get(url, timeout=30, **kw)
+            r = S.get(url, timeout=20, **kw)
             if r.status_code == 429:
                 time.sleep(5 * (attempt + 1)); continue
             return r
@@ -262,7 +262,22 @@ def get(url, **kw):
     raise RuntimeError(f"GET failed {url}")
 
 
+class SourceDown(Exception):
+    pass
+
+
+def probe(url: str, name: str) -> None:
+    """One quick request; raise SourceDown if the site does not answer properly."""
+    try:
+        r = S.get(url, timeout=20)
+    except requests.RequestException as e:
+        raise SourceDown(f"{name} did not answer ({type(e).__name__})")
+    if r.status_code != 200:
+        raise SourceDown(f"{name} answered HTTP {r.status_code}")
+
+
 def fetch_mcf() -> list[dict]:
+    probe("https://api.mycareersfuture.gov.sg/v2/jobs?search=immunology&limit=1", "MyCareersFuture")
     out = {}
     for q in CFG["mcf_queries"]:
         try:
@@ -323,6 +338,7 @@ def fetch_mcf() -> list[dict]:
 
 
 def fetch_sf_rss(portal: dict) -> list[dict]:
+    probe(f"{portal['base']}/services/rss/job/?locale=en_GB&keywords=(immunology)", portal["name"])
     out = {}
     for q in CFG["portal_queries"]:
         url = f"{portal['base']}/services/rss/job/?locale=en_GB&keywords=({quote(q)})"
@@ -542,23 +558,40 @@ def main() -> int:
     pool = json.loads(POOL_FILE.read_text()) if POOL_FILE.exists() else {}
 
     raw: list[dict] = []
+    down_sources: set[str] = set()
     source_counts = {}
     for fn, arg, name in ([(fetch_mcf, None, "MyCareersFuture")] +
                           [(fetch_sf_rss, p, p["name"]) for p in CFG["portals"]] +
                           [(fetch_workday, w, w["name"]) for w in CFG["workday"]]):
+        status = "ok"
         try:
             got = fn(arg) if arg else fn()
+        except SourceDown as e:
+            log(f"  ! {e} – skipped today; its jobs are kept from the last good run"); got = []; status = "down"
         except Exception as e:  # noqa
-            log(f"  ! source {name} failed completely: {e}"); got = []
-        source_counts[name] = {"fetched": len(got)}
+            log(f"  ! source {name} failed completely: {e}"); got = []; status = "down"
+        if status == "ok" and not got and any(name in l and "failed" in l for l in LOG):
+            status = "down"
+        if status == "down":
+            down_sources.add(name)
+        source_counts[name] = {"fetched": len(got), "status": status}
         raw.extend(got)
 
     # enrich + filter
     kept: dict[str, dict] = {}
     removed_phd: dict[str, int] = {}
     # drop jobs tracked earlier that the current rules no longer allow (e.g. postdoc / PhD-only)
-    for jid in [k for k, v in old.items() if blocked_for_candidate(v["title"], v.get("description", ""))]:
-        old.pop(jid)
+    for jid in list(old):
+        v = old[jid]
+        sc0 = score_job(v["title"], v.get("description", ""))
+        if (blocked_for_candidate(v["title"], v.get("description", "")) or sc0["excluded_by"]
+                or not sc0["has_bio"] or sc0["score"] < CFG["min_score"]):
+            old.pop(jid)
+            continue
+        # refresh labels with the current rules (matters when a source is down and the job is carried over)
+        v.update({"score": sc0["score"], "focus": sc0["focus"], "hands_on": sc0["hands_on"],
+                  "role_family": role_family(v["title"]), "degree": parse_degree(v.get("description", "")),
+                  "techniques": techniques(v["title"] + "\n" + v.get("description", ""))})
     pool = {k: v for k, v in pool.items() if not blocked_for_candidate(v.get("title", ""), "")}
     for j in raw:
         emp, sector = employer_info(j.get("employer_raw", ""))
@@ -636,7 +669,7 @@ def main() -> int:
         jobs[jid] = j
 
     # jobs we had before but did not see today -> verify they are still open
-    checks = 0
+    checks, check_deadline = 0, time.time() + 8 * 60
     for jid, prev in old.items():
         if jid in jobs:
             continue
@@ -644,8 +677,11 @@ def main() -> int:
             if prev.get("closed_on", TODAY) >= (NOW.date() - dt.timedelta(days=CFG["keep_closed_days"])).isoformat():
                 jobs[jid] = prev
             continue
+        if prev["source"] in down_sources:      # source is down today: keep as it was
+            jobs[jid] = prev
+            continue
         state = None
-        if checks < 120:
+        if checks < 120 and time.time() < check_deadline:
             state = still_open(prev); checks += 1; time.sleep(0.3)
         if state is True or (state is None and prev.get("last_seen", TODAY) >= (NOW.date() - dt.timedelta(days=3)).isoformat()):
             prev["last_checked"] = TODAY
@@ -695,6 +731,8 @@ def main() -> int:
         news.append({"type": "summary", "text": f"{len(new_ids)} new job(s) today, {len(closed_today)} closed, {len(active)} open in total."})
     else:
         news.append({"type": "summary", "text": f"First run: {len(active)} matching open jobs found."})
+    for name in sorted(down_sources):
+        news.append({"type": "summary", "text": f"{name} did not answer today – its jobs are shown from the last good run."})
     for j in new_sorted[:8]:
         if old:
             news.append({"type": "new", "id": j["id"], "text": f"NEW: {j['title']} – {j['employer']}"})
