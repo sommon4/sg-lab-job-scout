@@ -1,6 +1,9 @@
 {
   "_comment": "Edit this file to change what the daily scout searches for. Weights add up to a relevance score; jobs below min_score are dropped.",
   "min_score": 12,
+  "_candidate": "Candidate has no PhD: postdoc / research-fellow titles and PhD-only posts are removed.",
+  "exclude_phd_only": true,
+  "exclude_titles": ["research fellow", "postdoc", "post-doc", "postdoctoral", "post doctoral", "senior research fellow", "principal investigator"],
   "keep_closed_days": 45,
   "max_llm_calls_per_run": 40,
   "llm_model": "claude-haiku-5-5",

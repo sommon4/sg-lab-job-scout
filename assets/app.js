@@ -207,7 +207,7 @@ function openJob(id) {
     const p = PINS[id], ai = j.ai, cd = closingDays(j);
     const facts = [
       ["Salary", j.salary ? payText(j.salary) + (j.salary.source ? ` <span class="muted">(${esc(j.salary.source)})</span>` : "") : "Not stated"],
-      ["Role level", esc(j.role_family)], ["Contract", esc(j.contract)], ["Degree asked", esc(j.degree)],
+      ["Role level", esc(j.role_family)], ["Contract", esc(j.contract)], ["Lowest degree accepted", esc(j.degree)],
       ["Experience", j.min_years != null ? `${j.min_years}+ years` : "Not stated"], ["Hands-on lab", esc(j.hands_on)],
       ["Posted", esc(j.posted || "?") + (j.original_posted && j.original_posted !== j.posted ? ` (first ${esc(j.original_posted)})` : "")],
       ["Closes", j.expiry ? esc(j.expiry.slice(0, 10)) + (cd != null ? ` (${cd} d)` : "") : "Not stated"],
@@ -303,6 +303,7 @@ function renderAbout() {
    <ol><li>Every day at about 07:10 Singapore time a GitHub Action runs <code>scraper/scout.py</code>.</li>
    <li>It searches MyCareersFuture, NUS, A*STAR, SingHealth, NHG Health and NTU with about 30 lab and immunology search words.</li>
    <li>It scores each post for immunology, molecular-biology techniques and hands-on lab words. Posts with a low score or a non-lab title are dropped.</li>
+   <li>Postdoc / Research Fellow jobs and jobs that accept <b>only a PhD</b> are removed${META.removed_for_degree ? ` (last run: ${Object.entries(META.removed_for_degree).map(([k, v]) => v + " × " + esc(k)).join(", ")})` : ""}. Jobs that accept a Bachelor or Master's degree stay, even if they mention a PhD.</li>
    <li>It reads salary (MyCareersFuture always shows it), contract, degree, experience and techniques, and compares the salary with similar posts.</li>
    <li>Jobs that disappear from the search are checked one by one. A job is marked <b>closed</b> only if its page is gone or expired.</li>
    <li>It saves the result to <code>data/jobs.json</code>; this page reads that file.</li></ol>

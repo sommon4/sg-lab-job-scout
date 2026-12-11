@@ -163,17 +163,40 @@ def parse_salary(text: str) -> dict | None:
     return {"min": round(lo), "max": round(hi), "source": "parsed from description" + (" (annual ÷ 12)" if annual else "")}
 
 
+PHD_RX = re.compile(r"\bph\.?\s?d\b|doctoral degree|doctorate", re.I)
+LOWER_DEGREE_RX = re.compile(r"\bbachelor|\bb\.?\s?sc\b|\bmasters?\b|master's|master’s|\bm\.?\s?sc\b|\bdiploma\b|honours|"
+                             r"undergraduate degree|\bdegree holders?\b", re.I)
+EXCL_TITLE_RX = [re.compile(r"(?<![a-z])" + re.escape(w.lower())) for w in CFG.get("exclude_titles", [])]
+
+
 def parse_degree(text: str) -> str:
+    """Lowest degree the post mentions (= the minimum it accepts)."""
     t = text.lower()
-    if re.search(r"\bph\.?\s?d\b|doctoral|doctorate", t):
-        return "PhD"
-    if re.search(r"\bmasters?\b|\bm\.?sc\b|master's", t):
-        return "Masters"
-    if re.search(r"\bbachelor|\bb\.?sc\b|degree in|honours", t):
-        return "Bachelor"
-    if re.search(r"diploma", t):
+    if re.search(r"\bdiploma\b", t):
         return "Diploma"
+    if re.search(r"\bbachelor|\bb\.?\s?sc\b|honours|undergraduate degree|\bdegree holders?\b", t):
+        return "Bachelor"
+    if re.search(r"\bmasters?\b|\bm\.?\s?sc\b|master's|master’s", t):
+        return "Masters"
+    if PHD_RX.search(t):
+        return "PhD only"
     return "Not stated"
+
+
+def phd_only(title: str, text: str) -> bool:
+    t = title + "\n" + text
+    return bool(PHD_RX.search(t)) and not LOWER_DEGREE_RX.search(t)
+
+
+def blocked_for_candidate(title: str, text: str) -> str | None:
+    """Reason a job is closed to the candidate (no PhD), or None."""
+    tl = title.lower()
+    for rx in EXCL_TITLE_RX:
+        if rx.search(tl):
+            return "postdoc / research fellow title"
+    if CFG.get("exclude_phd_only") and phd_only(title, text):
+        return "PhD required"
+    return None
 
 
 def parse_years(text: str) -> int | None:
@@ -489,8 +512,12 @@ def rule_pros_cons(j: dict, bm: dict) -> tuple[list[str], list[str]]:
             cons.append(f"High competition: {apps} applications already")
         elif apps <= 15:
             pros.append(f"Low competition so far: {apps} applications")
-    if j["degree"] == "PhD" and j["role_family"] not in ("Research Fellow / Postdoc", "Senior Research Fellow", "Senior / Principal Scientist", "Scientist"):
-        cons.append("Asks for a PhD")
+    if j["degree"] == "Masters":
+        cons.append("Asks for at least a Master's degree")
+    elif j["degree"] in ("Bachelor", "Diploma"):
+        pros.append(f"Open to {j['degree']} holders")
+    if PHD_RX.search(j["description"]):
+        cons.append("Mentions PhD (preferred or alternative) – check the exact wording")
     if j.get("min_years") and j["min_years"] >= 5:
         cons.append(f"Needs about {j['min_years']}+ years of experience")
     if "Animal work (in vivo)" in j["techniques"]:
@@ -528,17 +555,26 @@ def main() -> int:
 
     # enrich + filter
     kept: dict[str, dict] = {}
+    removed_phd: dict[str, int] = {}
+    # drop jobs tracked earlier that the current rules no longer allow (e.g. postdoc / PhD-only)
+    for jid in [k for k, v in old.items() if blocked_for_candidate(v["title"], v.get("description", ""))]:
+        old.pop(jid)
+    pool = {k: v for k, v in pool.items() if not blocked_for_candidate(v.get("title", ""), "")}
     for j in raw:
         emp, sector = employer_info(j.get("employer_raw", ""))
         j["employer"], j["sector"] = emp, sector
         sc = score_job(j["title"], j["description"])
         fam = role_family(j["title"])
         # salary pool for benchmarks: every MCF science/lab post with a salary, even if not kept
-        if j["source"] == "MyCareersFuture" and j.get("salary") and not j["salary"].get("unit") and not sc["excluded_by"] and sc["has_bio"] and \
+        blocked = blocked_for_candidate(j["title"], j["description"])
+        if j["source"] == "MyCareersFuture" and j.get("salary") and not j["salary"].get("unit") and not sc["excluded_by"] and sc["has_bio"] and not blocked and \
                 (any("Sciences" in c or "Healthcare" in c for c in j.get("categories", [])) or sc["score"] >= CFG["min_score"]):
             pool[j["id"]] = {"family": fam, "mid": (j["salary"]["min"] + j["salary"]["max"]) / 2, "seen": TODAY,
                              "title": j["title"][:80], "employer": emp}
         if sc["excluded_by"] or not sc["has_bio"] or sc["score"] < CFG["min_score"]:
+            continue
+        if blocked:
+            removed_phd[blocked] = removed_phd.get(blocked, 0) + 1
             continue
         txt = j["title"] + "\n" + j["description"]
         if not j.get("salary"):
@@ -681,7 +717,7 @@ def main() -> int:
         "counts": {"active": len(active), "new_today": len(new_ids), "closed_today": len(closed_today),
                    "tracked": len(out), "ai_enriched_this_run": llm_calls},
         "new_ids": new_ids, "closed_ids": closed_today, "news": news,
-        "sources": source_counts, "benchmarks": bm, "salary_pool_size": len(pool),
+        "sources": source_counts, "removed_for_degree": removed_phd, "benchmarks": bm, "salary_pool_size": len(pool),
         "quick_links": CFG["quick_links"], "run_seconds": round(time.time() - started), "log": LOG[-60:],
         "ai_enabled": bool(os.environ.get("ANTHROPIC_API_KEY")),
     }
