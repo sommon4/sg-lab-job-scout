@@ -1,28 +1,75 @@
 {
- "updated": "2026-12-11T10:05+08:00",
+ "updated": "2026-12-11T20:00+08:00",
  "today": "2026-12-11",
  "counts": {
-  "active": 104,
-  "new_today": 0,
+  "active": 109,
+  "new_today": 5,
   "closed_today": 0,
-  "tracked": 104,
+  "tracked": 109,
   "ai_enriched_this_run": 0
  },
- "new_ids": [],
+ "new_ids": [
+  "mcf-4c3c0dc53b6163b6fd4bf42ca9c88af8",
+  "mcf-8bc5deb8ebec8769a5cc1134556453fe",
+  "mcf-fdcabfdda7187443f44ff50a2f91f11a",
+  "nus-61464044",
+  "astar-59874344"
+ ],
  "closed_ids": [],
  "news": [
   {
    "type": "summary",
-   "text": "0 new job(s) today, 0 closed, 104 open in total."
+   "text": "5 new job(s) today, 0 closed, 109 open in total."
   },
   {
-   "type": "summary",
-   "text": "MyCareersFuture did not answer today – its jobs are shown from the last good run."
+   "type": "new",
+   "id": "nus-61464044",
+   "text": "NEW: Research Assistant / Laboratory Executive - FACS Facility (Cancer Science Institute) – NUS"
+  },
+  {
+   "type": "new",
+   "id": "mcf-fdcabfdda7187443f44ff50a2f91f11a",
+   "text": "NEW: Research Assistant (Infectious Diseases TRP) – NUS"
+  },
+  {
+   "type": "new",
+   "id": "mcf-4c3c0dc53b6163b6fd4bf42ca9c88af8",
+   "text": "NEW: Research Assistant (Immunology TRP) – NUS"
+  },
+  {
+   "type": "new",
+   "id": "mcf-8bc5deb8ebec8769a5cc1134556453fe",
+   "text": "NEW: Bioengineering Specialist – Medeze Group Pte. Ltd."
+  },
+  {
+   "type": "new",
+   "id": "astar-59874344",
+   "text": "NEW: Data & Digital Operations Lead – A*STAR"
+  },
+  {
+   "type": "immuno",
+   "id": "nus-61464044",
+   "text": "Immunology: Research Assistant / Laboratory Executive - FACS Facility (Cancer Science Institute) – NUS"
+  },
+  {
+   "type": "immuno",
+   "id": "mcf-fdcabfdda7187443f44ff50a2f91f11a",
+   "text": "Immunology: Research Assistant (Infectious Diseases TRP) – NUS"
+  },
+  {
+   "type": "immuno",
+   "id": "mcf-4c3c0dc53b6163b6fd4bf42ca9c88af8",
+   "text": "Immunology: Research Assistant (Immunology TRP) – NUS"
   },
   {
    "type": "closing",
    "id": "mcf-8951cdfdfddcf86ab7bc1aca4deaf394",
    "text": "Closing 2026-12-12: Protein Biotechnologist – Genscript Biotech (Singapore) Pte. Ltd."
+  },
+  {
+   "type": "closing",
+   "id": "mcf-25c58641c4ded56efd2156b67befb931",
+   "text": "Closing 2026-12-13: Senior Executive/ Product Specialist (Immunology/ Haematology – IVD Diagnostics) – Talent Trader Group Pte. Ltd."
   },
   {
    "type": "closing",
@@ -36,37 +83,33 @@
   },
   {
    "type": "closing",
-   "id": "mcf-25c58641c4ded56efd2156b67befb931",
-   "text": "Closing 2026-12-13: Senior Executive/ Product Specialist (Immunology/ Haematology – IVD Diagnostics) – Talent Trader Group Pte. Ltd."
-  },
-  {
-   "type": "closing",
    "id": "mcf-1a6a3e48bfd2feca91d678880a6d352d",
    "text": "Closing 2026-12-13: Lab Officer (Contract) – Novogeneait Genomics Singapore Pte. Ltd."
   }
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 0,
-   "status": "down"
+   "fetched": 706,
+   "status": "ok",
+   "kept": 64
   },
   "NUS Careers": {
-   "fetched": 117,
+   "fetched": 124,
    "status": "ok",
-   "kept": 14
+   "kept": 15
   },
   "A*STAR Careers": {
-   "fetched": 121,
+   "fetched": 118,
    "status": "ok",
-   "kept": 16
+   "kept": 17
   },
   "SingHealth Careers": {
-   "fetched": 134,
+   "fetched": 142,
    "status": "ok",
    "kept": 8
   },
   "NHG Health Careers": {
-   "fetched": 127,
+   "fetched": 128,
    "status": "ok",
    "kept": 11
   },
@@ -76,15 +119,15 @@
   }
  },
  "removed_for_degree": {
-  "postdoc / research fellow title": 22,
-  "PhD required": 28
+  "postdoc / research fellow title": 44,
+  "PhD required": 42
  },
  "benchmarks": {
   "Research Assistant / Technician": {
-   "n": 21,
-   "p25": 3700,
+   "n": 23,
+   "p25": 3708,
    "median": 4325,
-   "p75": 4950,
+   "p75": 4975,
    "min": 3000,
    "max": 5500
   },
@@ -105,9 +148,9 @@
    "max": 11850
   },
   "Other lab role": {
-   "n": 37,
-   "p25": 4050,
-   "median": 4950,
+   "n": 42,
+   "p25": 4012,
+   "median": 4975,
    "p75": 6500,
    "min": 2600,
    "max": 18250
@@ -137,7 +180,7 @@
    "max": 7000
   }
  },
- "salary_pool_size": 111,
+ "salary_pool_size": 118,
  "quick_links": [
   {
    "name": "LinkedIn: immunology Singapore",
@@ -184,14 +227,14 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 90,
+ "run_seconds": 511,
  "log": [
-  "Run started 2026-12-11T10:05+08:00 SGT",
-  "  ! MyCareersFuture did not answer (ReadTimeout) – skipped today; its jobs are kept from the last good run",
-  "NUS Careers: 117 unique postings",
-  "A*STAR Careers: 121 unique postings",
-  "SingHealth Careers: 134 unique postings",
-  "NHG Health Careers: 127 unique postings",
+  "Run started 2026-12-11T20:00+08:00 SGT",
+  "MyCareersFuture: 706 unique postings from 30 searches",
+  "NUS Careers: 124 unique postings",
+  "A*STAR Careers: 118 unique postings",
+  "SingHealth Careers: 142 unique postings",
+  "NHG Health Careers: 128 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
  "ai_enabled": false
