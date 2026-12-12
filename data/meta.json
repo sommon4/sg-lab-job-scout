@@ -1,47 +1,21 @@
 {
- "updated": "2026-12-12T20:18+08:00",
- "today": "2026-12-12",
+ "updated": "2026-12-13T04:00+08:00",
+ "today": "2026-12-13",
  "counts": {
-  "active": 112,
-  "new_today": 2,
-  "closed_today": 0,
+  "active": 111,
+  "new_today": 0,
+  "closed_today": 1,
   "tracked": 112,
   "ai_enriched_this_run": 0
  },
- "new_ids": [
-  "nus-59168944",
-  "astar-55361644"
+ "new_ids": [],
+ "closed_ids": [
+  "mcf-8951cdfdfddcf86ab7bc1aca4deaf394"
  ],
- "closed_ids": [],
  "news": [
   {
    "type": "summary",
-   "text": "2 new job(s) today, 0 closed, 112 open in total."
-  },
-  {
-   "type": "new",
-   "id": "astar-55361644",
-   "text": "NEW: Research Officer, RNA & DNA Technologies (GIS) – A*STAR"
-  },
-  {
-   "type": "new",
-   "id": "nus-59168944",
-   "text": "NEW: Senior/ Laboratory Executive (Cancer Science Institute, Spatial Biology Core) – NUS"
-  },
-  {
-   "type": "immuno",
-   "id": "astar-55361644",
-   "text": "Immunology: Research Officer, RNA & DNA Technologies (GIS) – A*STAR"
-  },
-  {
-   "type": "immuno",
-   "id": "nus-59168944",
-   "text": "Immunology: Senior/ Laboratory Executive (Cancer Science Institute, Spatial Biology Core) – NUS"
-  },
-  {
-   "type": "closing",
-   "id": "mcf-8951cdfdfddcf86ab7bc1aca4deaf394",
-   "text": "Closing 2026-12-12: Protein Biotechnologist – Genscript Biotech (Singapore) Pte. Ltd."
+   "text": "0 new job(s) today, 1 closed, 111 open in total."
   },
   {
    "type": "closing",
@@ -62,13 +36,18 @@
    "type": "closing",
    "id": "mcf-1a6a3e48bfd2feca91d678880a6d352d",
    "text": "Closing 2026-12-13: Lab Officer (Contract) – Novogeneait Genomics Singapore Pte. Ltd."
+  },
+  {
+   "type": "closing",
+   "id": "mcf-77c9d20c644451131888614cbaa8e7f6",
+   "text": "Closing 2026-12-14: Research Engineer I (Biomedical Engineering / Life Sciences) – NTU"
   }
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 680,
+   "fetched": 664,
    "status": "ok",
-   "kept": 65
+   "kept": 64
   },
   "NUS Careers": {
    "fetched": 122,
@@ -78,10 +57,10 @@
   "A*STAR Careers": {
    "fetched": 125,
    "status": "ok",
-   "kept": 17
+   "kept": 16
   },
   "SingHealth Careers": {
-   "fetched": 142,
+   "fetched": 144,
    "status": "ok",
    "kept": 8
   },
@@ -96,8 +75,8 @@
   }
  },
  "removed_for_degree": {
-  "postdoc / research fellow title": 44,
-  "PhD required": 43
+  "postdoc / research fellow title": 43,
+  "PhD required": 42
  },
  "benchmarks": {
   "Research Assistant / Technician": {
@@ -204,13 +183,13 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 267,
+ "run_seconds": 250,
  "log": [
-  "Run started 2026-12-12T20:18+08:00 SGT",
-  "MyCareersFuture: 680 unique postings from 30 searches",
+  "Run started 2026-12-13T04:00+08:00 SGT",
+  "MyCareersFuture: 664 unique postings from 30 searches",
   "NUS Careers: 122 unique postings",
   "A*STAR Careers: 125 unique postings",
-  "SingHealth Careers: 142 unique postings",
+  "SingHealth Careers: 144 unique postings",
   "NHG Health Careers: 127 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
