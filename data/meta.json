@@ -1,31 +1,42 @@
 {
- "updated": "2026-12-12T05:20+08:00",
+ "updated": "2026-12-12T20:18+08:00",
  "today": "2026-12-12",
  "counts": {
-  "active": 110,
-  "new_today": 1,
+  "active": 112,
+  "new_today": 2,
   "closed_today": 0,
-  "tracked": 110,
+  "tracked": 112,
   "ai_enriched_this_run": 0
  },
  "new_ids": [
-  "mcf-54fd5ca07ffe042b24fbe96973397e7a"
+  "nus-59168944",
+  "astar-55361644"
  ],
  "closed_ids": [],
  "news": [
   {
    "type": "summary",
-   "text": "1 new job(s) today, 0 closed, 110 open in total."
+   "text": "2 new job(s) today, 0 closed, 112 open in total."
   },
   {
    "type": "new",
-   "id": "mcf-54fd5ca07ffe042b24fbe96973397e7a",
-   "text": "NEW: QC Microbiology Expert – Sanofi-Aventis Singapore Pte. Ltd."
+   "id": "astar-55361644",
+   "text": "NEW: Research Officer, RNA & DNA Technologies (GIS) – A*STAR"
+  },
+  {
+   "type": "new",
+   "id": "nus-59168944",
+   "text": "NEW: Senior/ Laboratory Executive (Cancer Science Institute, Spatial Biology Core) – NUS"
   },
   {
    "type": "immuno",
-   "id": "mcf-54fd5ca07ffe042b24fbe96973397e7a",
-   "text": "Immunology: QC Microbiology Expert – Sanofi-Aventis Singapore Pte. Ltd."
+   "id": "astar-55361644",
+   "text": "Immunology: Research Officer, RNA & DNA Technologies (GIS) – A*STAR"
+  },
+  {
+   "type": "immuno",
+   "id": "nus-59168944",
+   "text": "Immunology: Senior/ Laboratory Executive (Cancer Science Institute, Spatial Biology Core) – NUS"
   },
   {
    "type": "closing",
@@ -55,22 +66,22 @@
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 678,
+   "fetched": 680,
    "status": "ok",
    "kept": 65
   },
   "NUS Careers": {
-   "fetched": 124,
-   "status": "ok",
-   "kept": 15
-  },
-  "A*STAR Careers": {
-   "fetched": 117,
+   "fetched": 122,
    "status": "ok",
    "kept": 16
   },
+  "A*STAR Careers": {
+   "fetched": 125,
+   "status": "ok",
+   "kept": 17
+  },
   "SingHealth Careers": {
-   "fetched": 144,
+   "fetched": 142,
    "status": "ok",
    "kept": 8
   },
@@ -193,13 +204,13 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 251,
+ "run_seconds": 267,
  "log": [
-  "Run started 2026-12-12T05:20+08:00 SGT",
-  "MyCareersFuture: 678 unique postings from 30 searches",
-  "NUS Careers: 124 unique postings",
-  "A*STAR Careers: 117 unique postings",
-  "SingHealth Careers: 144 unique postings",
+  "Run started 2026-12-12T20:18+08:00 SGT",
+  "MyCareersFuture: 680 unique postings from 30 searches",
+  "NUS Careers: 122 unique postings",
+  "A*STAR Careers: 125 unique postings",
+  "SingHealth Careers: 142 unique postings",
   "NHG Health Careers: 127 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],

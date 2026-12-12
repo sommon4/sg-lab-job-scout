@@ -18,7 +18,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 54,
-  "views": 482,
+  "views": 489,
   "vacancies": 2,
   "skills": [
    "Microbiology",
@@ -547,7 +547,7 @@
   "position_level": "Professional",
   "min_years": 2,
   "applications": 48,
-  "views": 459,
+  "views": 465,
   "vacancies": 1,
   "skills": [
    "Liaising with cross functional teams",
@@ -641,7 +641,7 @@
   "position_level": "Professional",
   "min_years": 0,
   "applications": 34,
-  "views": 333,
+  "views": 335,
   "vacancies": 1,
   "skills": [
    "Problem Solving",
@@ -910,8 +910,8 @@
   "employment_type": "Permanent",
   "position_level": "Executive",
   "min_years": 3,
-  "applications": 18,
-  "views": 225,
+  "applications": 19,
+  "views": 228,
   "vacancies": 2,
   "skills": [
    "Pharmacokinetics",
@@ -1117,7 +1117,7 @@
   "position_level": "Professional",
   "min_years": 9,
   "applications": 9,
-  "views": 144,
+  "views": 145,
   "vacancies": 1,
   "skills": [
    "Drug Metabolism",
@@ -1392,8 +1392,8 @@
   "employment_type": "Permanent",
   "position_level": "Junior Executive",
   "min_years": 3,
-  "applications": 33,
-  "views": 303,
+  "applications": 35,
+  "views": 307,
   "vacancies": 2,
   "skills": [
    "Biochemistry",
@@ -1479,7 +1479,7 @@
   "position_level": "Professional",
   "min_years": 0,
   "applications": 2,
-  "views": 50,
+  "views": 53,
   "vacancies": 1,
   "skills": [
    "Internships",
@@ -1570,7 +1570,7 @@
   "position_level": "Executive",
   "min_years": 3,
   "applications": 6,
-  "views": 108,
+  "views": 114,
   "vacancies": 1,
   "skills": [
    "Clinical Research Organization",
@@ -1646,6 +1646,66 @@
   "cons": []
  },
  {
+  "id": "astar-55361644",
+  "source": "A*STAR Careers",
+  "title": "Research Officer, RNA & DNA Technologies (GIS)",
+  "url": "https://careers.a-star.edu.sg/job/Research-Officer%2C-RNA-&-DNA-Technologies-%28GIS%29/55361644/",
+  "description": "Description\n\n Job duties & Responsibilities: \n\n This role requires an individual passionate about developing innovative rapid single-molecule point-of-care detection and sequencing technologies. The RO will be able to:\n\n• Conduct wet lab experiments involving protein purification and assays using various techniques such as fluorescence microscopy and nanopore sequencing;\n\n• Prepare research findings for publications, reports, and presentations;\n\n• Undertake the day-to-day running of the project and collaborate with team members in supporting lab operation;\n\n• Daily lab management tasks such as taking inventory and ordering;\n\n• Conduct literature searches and analyse data, as well as assist in preparing progress reports;\n\n• Maintain the highest standard of professional conduct and record keeping in accordance with policies and procedures;\n\n• Assist with any other duties of a similar nature that are delegated by the PI.\n\n• Experience with techniques related to microscopy, nanopore sequencing and nanopore data analysis, yeast display and FACS is a plus but not required.\n\n Job Requirements (Qualifications/Skills etc): \n\n The applicant should:\n\n• Bachelor’s or Master’s degree in Molecular Biology, Biochemistry or a related field.\n\n• Prior experience in laboratory research involving yeast display, FACS, enzyme and DNA assays, protein expression and purification, nanopores or microscopy is preferred.\n\n• Proficiency in routine molecular and cell biology techniques such as PCR, DNA/RNA extraction, sequencing, fluorescence microscopy, and cloning.\n\n• Strong data analysis and presentation skills.\n\n• Excellent verbal and written communication, able to prepare clear research documentation and contribute to team discussions.\n\n• Highly organised, detail-oriented, with the ability to work both independently and collaboratively in a team-oriented environment",
+  "posted": "2026-12-12",
+  "expiry": null,
+  "salary": null,
+  "employment_type": null,
+  "location": "SG",
+  "employer": "A*STAR",
+  "sector": "Research institute",
+  "score": 22.5,
+  "focus": [
+   "Immunology",
+   "Molecular biology",
+   "Cell biology"
+  ],
+  "hands_on": "High",
+  "immuno_terms": [
+   "facs"
+  ],
+  "role_family": "Research Associate / Officer",
+  "techniques": [
+   "Flow cytometry",
+   "PCR / qPCR",
+   "Molecular cloning",
+   "Western blot / protein",
+   "Sequencing / NGS",
+   "Microscopy / imaging"
+  ],
+  "degree": "Bachelor",
+  "contract": "Not stated",
+  "min_years": null,
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "active": true,
+  "last_checked": "2026-12-12",
+  "salary_compare": {
+   "family": "Research Associate / Officer",
+   "n": 11,
+   "p25": 4488,
+   "median": 4650,
+   "p75": 4750,
+   "min": 3500,
+   "max": 7000,
+   "label": "Not stated – typical range shown"
+  },
+  "pros": [
+   "Immunology focus",
+   "Strong hands-on wet-lab content",
+   "Broad technique exposure: Flow cytometry, PCR / qPCR, Molecular cloning, Western blot / protein",
+   "Open to Bachelor holders",
+   "Academic / institute setting: publications and training"
+  ],
+  "cons": [
+   "Salary is not stated in the post"
+  ]
+ },
+ {
   "id": "astar-61698944",
   "source": "A*STAR Careers",
   "title": "Senior Research Officer, Project Management, BTI",
@@ -1719,7 +1779,7 @@
   "position_level": "Executive",
   "min_years": 5,
   "applications": 2,
-  "views": 42,
+  "views": 50,
   "vacancies": 3,
   "skills": [
    "Results analysis",
@@ -1865,8 +1925,8 @@
   "employment_type": "Contract",
   "position_level": "Professional",
   "min_years": 1,
-  "applications": 0,
-  "views": 15,
+  "applications": 1,
+  "views": 25,
   "vacancies": 2,
   "skills": [
    "Ethics",
@@ -1921,7 +1981,7 @@
   "pros": [
    "Pay is about 16% above the median for Research Assistant / Technician posts",
    "Immunology focus",
-   "Low competition so far: 0 applications",
+   "Low competition so far: 1 applications",
    "Open to Bachelor holders",
    "Academic / institute setting: publications and training"
   ],
@@ -2182,7 +2242,7 @@
   "position_level": "Senior Executive",
   "min_years": 5,
   "applications": 33,
-  "views": 340,
+  "views": 347,
   "vacancies": 1,
   "skills": [
    "qPCR",
@@ -2272,8 +2332,8 @@
   "employment_type": "Contract",
   "position_level": "Executive",
   "min_years": 4,
-  "applications": 141,
-  "views": 993,
+  "applications": 142,
+  "views": 998,
   "vacancies": 1,
   "skills": [
    "Communication",
@@ -2343,7 +2403,63 @@
   ],
   "cons": [
    "Contract – check renewal and grant funding",
-   "High competition: 141 applications already"
+   "High competition: 142 applications already"
+  ]
+ },
+ {
+  "id": "nus-59168944",
+  "source": "NUS Careers",
+  "title": "Senior/ Laboratory Executive (Cancer Science Institute, Spatial Biology Core)",
+  "url": "https://careers.nus.edu.sg/NUS/job/SPECIALTY-RESEARCH-INSTCTRS-Senior-Laboratory-Executive-%28Cancer-Science-Institute%2C-Spatial-Biology-Core%29-Kent/59168944/",
+  "description": "Job Description \n\n The Spatial Biology Core is a core facility within the Cancer Science Institute of Singapore. It provides end-to-end solutions for tissue-based research through access to advanced platforms, expert consultation and specialised services that support the research needs of CSI Singapore and the wider NUS ecosystem. The Core’s capabilities span two key areas: bioimaging and spatial biology.\n\n We are seeking a meticulous, service-oriented and technically capable Senior/ Laboratory Executive to support the day-to-day operations of the spatial biology arm of the Spatial Biology Core. The successful candidate will deliver end-to-end spatial biology services across spatial proteomics and spatial transcriptomics, including sample processing, assay execution, imaging and image analysis. The role also includes administrative responsibilities such as purchasing, billing support, service documentation and maintenance of safety records. Strong multitasking ability is essential, as the position requires managing concurrent technical, administrative and user-support responsibilities.\n\n Current spatial biology platforms available at the Spatial Biology Core include: Bruker Digital Spatial Profiler and nCounter; Quanterix PhenoCycler and PhenoImager; and multiplexed immunohistochemistry using Opal-TSA technology and Leica Bond autostainers. Additional platforms may be introduced as the Core expands.\n\n Key Responsibilities \n\n Technical Responsibilities \n\n• Serve as the primary operator for spatial transcriptomics services, including the Digital Spatial Profiler and nCounter platforms.\n\n• Assist with PhenoCycler and multiplexed immunohistochemistry services, including image analysis, when required.\n\n• Work closely with the Facility Manager to evaluate, incorporate and optimise workflows for new spatial transcriptomics platforms.\n\n• Prepare, update and maintain technical documentation, protocols and workflow guides.\n\n• Provide user training and technical support where appropriate.\n\n• Support troubleshooting, quality control and continuous improvement of spatial biology workflows.\n\n Administrative Responsibilities \n\n• Coordinate and renew service contracts for spatial biology equipment.\n\n• Assist with the purchasing of reagents, consumables and equipment for the Spatial Biology Core.\n\n• Prepare and maintain safety documentation, standard operating procedures and risk assessments for the spatial biology section.\n\n• Maintain accurate and systematic records of services rendered, equipment usage and related documentation.\n\n• Support billing and other facility administration processes where required.\n\n• Perform other ad hoc duties as assigned.\n\n Qualifications \n\n Education \n\n• Applicants should have at least a Bachelor’s Degree in Life Sciences, Biomedical Sciences, Biochemistry, Pharmaceutical Sciences or a related discipline from an accredited university.\n\n Required Skills and Experience \n\n• Good understanding of immunology, molecular biology, cancer biology, medicine, bioinformatics or a related field.\n\n• Experience with traditional spatial biology techniques such as immunohistochemistry, RNAscope or related tissue-based assays.\n\n• Familiarity with basic histology workflows, including FFPE block preparation and tissue sectioning.\n\n• Experience with advanced spatial biology platforms such as Bruker Digital Spatial Profiler, Quanterix PhenoCycler / PhenoImager, or 10x Genomics Visium / Xenium / other comparable platforms will be a strong advantage.\n\n• Experience with image analysis software such as inForm, Visiopharm or QuPath will be highly regarded.\n\n• Knowledge or training in histology and/or anatomy will be favourably considered.\n\n• Good written and verbal communication skills.\n\n• Proficiency in Microsoft Word, Excel and PowerPoint.\n\n• Experience using AI tools for documentation, data analysis, image analysis or workflow optimisation would be advantageous.\n\n• Prior experience supporting users, training junior staff or working in a shared research facility will be favourably considered.\n\n Personal Attributes \n\n• Excellent multitasking ability is essential, with the capacity to manage multiple projects, service requests, documentation tasks and operational priorities concurrently.\n\n• Meticulous, organised and service-oriented.\n\n• Able to work independently as well as collaboratively within a team.\n\n• Adaptable and responsive to the evolving needs of a shared research facility.\n\n• Able to perform effectively under pressure while maintaining attention to detail.\n\n• Good interpersonal and communication skills.\n\n• Positive work attitude, with enthusiasm and willingness to learn on the job.",
+  "posted": "2026-11-20",
+  "expiry": null,
+  "salary": null,
+  "employment_type": null,
+  "location": "SPECIALTY RESEARCH INST/CTRS, Kent Ridge Campus, SG",
+  "employer": "NUS",
+  "sector": "University",
+  "score": 19.5,
+  "focus": [
+   "Immunology",
+   "Molecular biology",
+   "Cancer biology"
+  ],
+  "hands_on": "Medium",
+  "immuno_terms": [
+   "immunolog"
+  ],
+  "role_family": "Lab Technologist / Executive",
+  "techniques": [
+   "Microscopy / imaging",
+   "Histology / IHC",
+   "Mass spec / proteomics"
+  ],
+  "degree": "Bachelor",
+  "contract": "Contract",
+  "min_years": null,
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "active": true,
+  "last_checked": "2026-12-12",
+  "salary_compare": {
+   "family": "Lab Technologist / Executive",
+   "n": 19,
+   "p25": 3075,
+   "median": 3750,
+   "p75": 4850,
+   "min": 12,
+   "max": 5550,
+   "label": "Not stated – typical range shown"
+  },
+  "pros": [
+   "Immunology focus",
+   "Open to Bachelor holders",
+   "Academic / institute setting: publications and training"
+  ],
+  "cons": [
+   "Salary is not stated in the post",
+   "Contract – check renewal and grant funding"
   ]
  },
  {
@@ -2532,8 +2648,8 @@
   "employment_type": "Permanent",
   "position_level": "Executive",
   "min_years": 3,
-  "applications": 17,
-  "views": 249,
+  "applications": 18,
+  "views": 251,
   "vacancies": 2,
   "skills": [
    "GLP (Good Laboratory Practice)",
@@ -2616,7 +2732,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 1,
-  "views": 60,
+  "views": 67,
   "vacancies": 1,
   "skills": [
    "Internships",
@@ -2703,7 +2819,7 @@
   "position_level": "Junior Executive",
   "min_years": 2,
   "applications": 54,
-  "views": 588,
+  "views": 593,
   "vacancies": 3,
   "skills": [
    "Standard Operating Procedures",
@@ -2784,7 +2900,7 @@
   "position_level": "Senior Executive",
   "min_years": 1,
   "applications": 54,
-  "views": 307,
+  "views": 314,
   "vacancies": 1,
   "skills": [
    "Cell",
@@ -2866,7 +2982,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 30,
-  "views": 449,
+  "views": 452,
   "vacancies": 2,
   "skills": [
    "media techniques",
@@ -3395,7 +3511,7 @@
   "position_level": "Senior Executive",
   "min_years": 7,
   "applications": 0,
-  "views": 7,
+  "views": 12,
   "vacancies": 1,
   "skills": [
    "Liaising with cross functional teams",
@@ -3486,7 +3602,7 @@
   "position_level": "Professional",
   "min_years": 2,
   "applications": 6,
-  "views": 239,
+  "views": 243,
   "vacancies": 1,
   "skills": [
    "Microsoft Excel",
@@ -3627,7 +3743,7 @@
   "position_level": "Junior Executive",
   "min_years": 1,
   "applications": 16,
-  "views": 133,
+  "views": 142,
   "vacancies": 1,
   "skills": [
    "Analytical Chemistry",
@@ -3713,7 +3829,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 1,
   "applications": 45,
-  "views": 407,
+  "views": 418,
   "vacancies": 1,
   "skills": [
    "Genomics",
@@ -3795,8 +3911,8 @@
   "employment_type": "Full Time",
   "position_level": "Professional",
   "min_years": 3,
-  "applications": 95,
-  "views": 881,
+  "applications": 96,
+  "views": 888,
   "vacancies": 1,
   "skills": [
    "Lab Testing",
@@ -3877,7 +3993,7 @@
   "position_level": "Professional",
   "min_years": 2,
   "applications": 26,
-  "views": 306,
+  "views": 309,
   "vacancies": 1,
   "skills": [
    "Biochemistry",
@@ -4063,8 +4179,8 @@
   "employment_type": "Contract",
   "position_level": "Professional",
   "min_years": 1,
-  "applications": 0,
-  "views": 14,
+  "applications": 1,
+  "views": 26,
   "vacancies": 2,
   "skills": [
    "Communication",
@@ -4115,7 +4231,7 @@
   "pros": [
    "Pay is about 16% above the median for Research Assistant / Technician posts",
    "Immunology focus",
-   "Low competition so far: 0 applications",
+   "Low competition so far: 1 applications",
    "Open to Bachelor holders",
    "Academic / institute setting: publications and training"
   ],
@@ -4143,7 +4259,7 @@
   "position_level": "Professional",
   "min_years": 5,
   "applications": 1,
-  "views": 38,
+  "views": 45,
   "vacancies": 1,
   "skills": [
    "Liaising with cross functional teams",
@@ -4234,7 +4350,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 16,
-  "views": 295,
+  "views": 298,
   "vacancies": 3,
   "skills": [
    "Literacy",
@@ -4314,7 +4430,7 @@
   "position_level": "Executive",
   "min_years": 3,
   "applications": 3,
-  "views": 87,
+  "views": 88,
   "vacancies": 1,
   "skills": [
    "Sales & Marketing",
@@ -4398,8 +4514,8 @@
   "employment_type": "Contract, Full Time",
   "position_level": "Executive",
   "min_years": 1,
-  "applications": 13,
-  "views": 192,
+  "applications": 15,
+  "views": 202,
   "vacancies": 1,
   "skills": [
    "Fish biology",
@@ -4460,7 +4576,7 @@
   "pros": [
    "Broad technique exposure: Cell culture, PCR / qPCR, Sequencing / NGS, Microbiology",
    "Permanent / full-time role",
-   "Low competition so far: 13 applications",
+   "Low competition so far: 15 applications",
    "Open to Bachelor holders",
    "Academic / institute setting: publications and training"
   ],
@@ -4487,7 +4603,7 @@
   "position_level": "Executive",
   "min_years": 1,
   "applications": 26,
-  "views": 244,
+  "views": 250,
   "vacancies": 1,
   "skills": [
    "Fish biology",
@@ -4571,7 +4687,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 54,
-  "views": 319,
+  "views": 337,
   "vacancies": 1,
   "skills": [
    "Molecular Diagnostics",
@@ -4653,7 +4769,7 @@
   "position_level": "Executive",
   "min_years": 1,
   "applications": 2,
-  "views": 86,
+  "views": 88,
   "vacancies": 1,
   "skills": [
    "Biochemistry",
@@ -4735,7 +4851,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 20,
-  "views": 417,
+  "views": 419,
   "vacancies": 2,
   "skills": [
    "Biochemistry",
@@ -4810,7 +4926,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 4,
-  "views": 155,
+  "views": 158,
   "vacancies": 1,
   "skills": [
    "Sampling",
@@ -4897,8 +5013,8 @@
   "employment_type": "Full Time",
   "position_level": "Executive",
   "min_years": 2,
-  "applications": 30,
-  "views": 258,
+  "applications": 32,
+  "views": 260,
   "vacancies": 3,
   "skills": [
    "Operational Requirements",
@@ -4985,7 +5101,7 @@
   "position_level": "Executive",
   "min_years": 1,
   "applications": 72,
-  "views": 449,
+  "views": 451,
   "vacancies": 1,
   "skills": [
    "Affinity Chromatography",
@@ -5383,7 +5499,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 139,
-  "views": 839,
+  "views": 845,
   "vacancies": 2,
   "skills": [
    "Release Testing",
@@ -5467,8 +5583,8 @@
   "employment_type": "Full Time",
   "position_level": "Professional",
   "min_years": 3,
-  "applications": 143,
-  "views": 908,
+  "applications": 144,
+  "views": 911,
   "vacancies": 2,
   "skills": [
    "Release Testing",
@@ -5531,7 +5647,7 @@
    "Academic / institute setting: publications and training"
   ],
   "cons": [
-   "High competition: 143 applications already"
+   "High competition: 144 applications already"
   ]
  },
  {
@@ -5602,7 +5718,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 1,
   "applications": 29,
-  "views": 397,
+  "views": 403,
   "vacancies": 2,
   "skills": [
    "Cancer Research",
@@ -5685,7 +5801,7 @@
   "position_level": "Senior Executive",
   "min_years": 2,
   "applications": 20,
-  "views": 278,
+  "views": 281,
   "vacancies": 1,
   "skills": [
    "Internal Audit Function Management",
@@ -5767,7 +5883,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 0,
-  "views": 9,
+  "views": 13,
   "vacancies": 1,
   "skills": [
    "Scientific Writing and Communication",
@@ -5853,7 +5969,7 @@
   "position_level": "Non-executive",
   "min_years": 5,
   "applications": 4,
-  "views": 46,
+  "views": 49,
   "vacancies": 1,
   "skills": [
    "Constructability",
@@ -5986,7 +6102,7 @@
   "position_level": "Senior Executive",
   "min_years": 5,
   "applications": 3,
-  "views": 90,
+  "views": 93,
   "vacancies": 2,
   "skills": [
    "Enquiries From Patients",
@@ -6068,7 +6184,7 @@
   "position_level": "Executive",
   "min_years": 1,
   "applications": 109,
-  "views": 873,
+  "views": 874,
   "vacancies": 2,
   "skills": [
    "Enquiries From Patients",
@@ -6149,7 +6265,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 0,
   "applications": 4,
-  "views": 96,
+  "views": 98,
   "vacancies": 10,
   "skills": [
    "Biochemistry",
@@ -6233,7 +6349,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 2,
-  "views": 39,
+  "views": 42,
   "vacancies": 2,
   "skills": [
    "Deep Learning",
@@ -6311,8 +6427,8 @@
   "employment_type": "Permanent, Full Time",
   "position_level": "Junior Executive",
   "min_years": 1,
-  "applications": 90,
-  "views": 615,
+  "applications": 93,
+  "views": 626,
   "vacancies": 1,
   "skills": [
    "Environmental Monitoring",
@@ -6392,7 +6508,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 0,
   "applications": 11,
-  "views": 129,
+  "views": 136,
   "vacancies": 1,
   "skills": [
    "Manufacturing Operations Management",
@@ -6479,7 +6595,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 11,
-  "views": 161,
+  "views": 166,
   "vacancies": 2,
   "skills": [
    "Manufacturing Operations Management",
@@ -6566,7 +6682,7 @@
   "position_level": "Senior Executive",
   "min_years": 3,
   "applications": 6,
-  "views": 43,
+  "views": 49,
   "vacancies": 1,
   "skills": [
    "Clinical Management",
@@ -6703,7 +6819,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 9,
-  "views": 357,
+  "views": 358,
   "vacancies": 5,
   "skills": [
    "Biochemistry",
@@ -6790,7 +6906,7 @@
   "position_level": "Senior Executive",
   "min_years": 5,
   "applications": 7,
-  "views": 116,
+  "views": 119,
   "vacancies": 1,
   "skills": [
    "Applications",
@@ -6870,7 +6986,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 8,
-  "views": 110,
+  "views": 112,
   "vacancies": 1,
   "skills": [
    "Biochemistry",
@@ -6954,7 +7070,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 3,
-  "views": 126,
+  "views": 127,
   "vacancies": 1,
   "skills": [
    "Biochemistry",
@@ -7038,7 +7154,7 @@
   "position_level": "Junior Executive",
   "min_years": 1,
   "applications": 42,
-  "views": 378,
+  "views": 382,
   "vacancies": 2,
   "skills": [
    "Iso Accreditation",
@@ -7119,7 +7235,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 0,
   "applications": 118,
-  "views": 880,
+  "views": 885,
   "vacancies": 1,
   "skills": [
    "GMP Environment",
@@ -7204,7 +7320,7 @@
   "position_level": "Non-executive",
   "min_years": 1,
   "applications": 11,
-  "views": 354,
+  "views": 357,
   "vacancies": 2,
   "skills": [
    "Communication",
@@ -7284,7 +7400,7 @@
   "position_level": "Non-executive",
   "min_years": 1,
   "applications": 3,
-  "views": 110,
+  "views": 113,
   "vacancies": 2,
   "skills": [
    "Microsoft Office",
@@ -7365,7 +7481,7 @@
   "position_level": "Professional",
   "min_years": 5,
   "applications": 3,
-  "views": 149,
+  "views": 152,
   "vacancies": 1,
   "skills": [
    "Requirement Specification",
@@ -7450,7 +7566,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 0,
   "applications": 5,
-  "views": 112,
+  "views": 120,
   "vacancies": 1,
   "skills": [
    "NMR",
@@ -7528,7 +7644,7 @@
   "position_level": "Junior Executive",
   "min_years": 1,
   "applications": 32,
-  "views": 296,
+  "views": 304,
   "vacancies": 2,
   "skills": [
    "CGMP manufacturing",
@@ -7607,8 +7723,8 @@
   "employment_type": "Contract, Permanent, Full Time",
   "position_level": "Executive",
   "min_years": 2,
-  "applications": 62,
-  "views": 542,
+  "applications": 64,
+  "views": 552,
   "vacancies": 1,
   "skills": [
    "Troubleshooting",
@@ -7851,8 +7967,8 @@
     "url": "https://www.mycareersfuture.gov.sg/job/healthcare/research-technologist-national-cancer-centre-singapore-f017aafcb8507cdf5c7b1dd2c40c9ae5"
    }
   ],
-  "applications": 22,
-  "views": 131,
+  "applications": 23,
+  "views": 138,
   "skills": [
    "Genomics",
    "Cell",
@@ -7912,7 +8028,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 0,
   "applications": 1,
-  "views": 51,
+  "views": 53,
   "vacancies": 1,
   "skills": [
    "Spirometry",
