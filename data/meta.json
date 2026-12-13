@@ -1,21 +1,19 @@
 {
- "updated": "2026-12-13T04:00+08:00",
+ "updated": "2026-12-13T17:59+08:00",
  "today": "2026-12-13",
  "counts": {
   "active": 111,
   "new_today": 0,
-  "closed_today": 1,
+  "closed_today": 0,
   "tracked": 112,
   "ai_enriched_this_run": 0
  },
  "new_ids": [],
- "closed_ids": [
-  "mcf-8951cdfdfddcf86ab7bc1aca4deaf394"
- ],
+ "closed_ids": [],
  "news": [
   {
    "type": "summary",
-   "text": "0 new job(s) today, 1 closed, 111 open in total."
+   "text": "0 new job(s) today, 0 closed, 111 open in total."
   },
   {
    "type": "closing",
@@ -50,22 +48,22 @@
    "kept": 64
   },
   "NUS Careers": {
-   "fetched": 122,
+   "fetched": 123,
    "status": "ok",
-   "kept": 16
+   "kept": 15
   },
   "A*STAR Careers": {
-   "fetched": 125,
+   "fetched": 118,
    "status": "ok",
    "kept": 16
   },
   "SingHealth Careers": {
-   "fetched": 144,
+   "fetched": 146,
    "status": "ok",
    "kept": 8
   },
   "NHG Health Careers": {
-   "fetched": 127,
+   "fetched": 129,
    "status": "ok",
    "kept": 11
   },
@@ -76,7 +74,7 @@
  },
  "removed_for_degree": {
   "postdoc / research fellow title": 43,
-  "PhD required": 42
+  "PhD required": 41
  },
  "benchmarks": {
   "Research Assistant / Technician": {
@@ -183,14 +181,14 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 250,
+ "run_seconds": 303,
  "log": [
-  "Run started 2026-12-13T04:00+08:00 SGT",
+  "Run started 2026-12-13T17:59+08:00 SGT",
   "MyCareersFuture: 664 unique postings from 30 searches",
-  "NUS Careers: 122 unique postings",
-  "A*STAR Careers: 125 unique postings",
-  "SingHealth Careers: 144 unique postings",
-  "NHG Health Careers: 127 unique postings",
+  "NUS Careers: 123 unique postings",
+  "A*STAR Careers: 118 unique postings",
+  "SingHealth Careers: 146 unique postings",
+  "NHG Health Careers: 129 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
  "ai_enabled": false
