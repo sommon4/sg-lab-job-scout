@@ -1,82 +1,59 @@
 {
- "updated": "2026-12-14T03:27+08:00",
+ "updated": "2026-12-14T18:42+08:00",
  "today": "2026-12-14",
  "counts": {
-  "active": 114,
-  "new_today": 7,
-  "closed_today": 4,
-  "tracked": 119,
+  "active": 118,
+  "new_today": 4,
+  "closed_today": 0,
+  "tracked": 123,
   "ai_enriched_this_run": 0
  },
  "new_ids": [
-  "ntu-R00026629",
-  "ntu-R00026598-1",
-  "ntu-R00026564",
-  "ntu-R00026332",
-  "ntu-R00026389",
-  "ntu-R00026385-1",
-  "ntu-R00026264-1"
+  "astar-59875344",
+  "astar-59892644",
+  "astar-59875044",
+  "singhealth-59890644"
  ],
- "closed_ids": [
-  "mcf-739e1d11e40b8392d3ce2fe91886c8d0",
-  "mcf-4528e9566abc27f27c55bc1c5ceca59c",
-  "mcf-25c58641c4ded56efd2156b67befb931",
-  "mcf-1a6a3e48bfd2feca91d678880a6d352d"
- ],
+ "closed_ids": [],
  "news": [
   {
    "type": "summary",
-   "text": "7 new job(s) today, 4 closed, 114 open in total."
+   "text": "4 new job(s) today, 0 closed, 118 open in total."
   },
   {
    "type": "new",
-   "id": "ntu-R00026598-1",
-   "text": "NEW: Research Assistant (Single-molecule biophysics) – NTU"
+   "id": "astar-59892644",
+   "text": "NEW: Research Officer (RP Lab), IMCB – A*STAR"
   },
   {
    "type": "new",
-   "id": "ntu-R00026264-1",
-   "text": "NEW: Research Associate [LKCMedicine] – NTU"
+   "id": "singhealth-59890644",
+   "text": "NEW: Research Coordinator (Cancer Survivorship and Wellness) – National Cancer Centre Singapore"
   },
   {
    "type": "new",
-   "id": "ntu-R00026564",
-   "text": "NEW: Research Assistant [LKCMedicine] – NTU"
+   "id": "astar-59875344",
+   "text": "NEW: Research Officer, Bioinformatics (Institute for Human Development & Potential A*STAR) – A*STAR"
   },
   {
    "type": "new",
-   "id": "ntu-R00026389",
-   "text": "NEW: Research Assistant/Associate, Microbiology/Molecular Biology [LKCMedicine] – NTU"
-  },
-  {
-   "type": "new",
-   "id": "ntu-R00026629",
-   "text": "NEW: Research Assistant (Bioinformatics and AI) – NTU"
-  },
-  {
-   "type": "new",
-   "id": "ntu-R00026332",
-   "text": "NEW: Research Engineer I (Biomedical Engineering / Life Sciences) – NTU"
-  },
-  {
-   "type": "new",
-   "id": "ntu-R00026385-1",
-   "text": "NEW: Research Assistant/Associate [LKCMedicine] – NTU"
+   "id": "astar-59875044",
+   "text": "NEW: Senior Research Officer II (Institute for Human Development & Potential A*STAR) – A*STAR"
   },
   {
    "type": "immuno",
-   "id": "ntu-R00026598-1",
-   "text": "Immunology: Research Assistant (Single-molecule biophysics) – NTU"
+   "id": "astar-59875344",
+   "text": "Immunology: Research Officer, Bioinformatics (Institute for Human Development & Potential A*STAR) – A*STAR"
   },
   {
    "type": "immuno",
-   "id": "ntu-R00026264-1",
-   "text": "Immunology: Research Associate [LKCMedicine] – NTU"
+   "id": "astar-59875044",
+   "text": "Immunology: Senior Research Officer II (Institute for Human Development & Potential A*STAR) – A*STAR"
   },
   {
-   "type": "immuno",
-   "id": "ntu-R00026564",
-   "text": "Immunology: Research Assistant [LKCMedicine] – NTU"
+   "type": "closing",
+   "id": "mcf-77c9d20c644451131888614cbaa8e7f6",
+   "text": "Closing 2026-12-14: Research Engineer I (Biomedical Engineering / Life Sciences) – NTU"
   },
   {
    "type": "closing",
@@ -86,11 +63,6 @@
   {
    "type": "closing",
    "id": "ntu-R00026332",
-   "text": "Closing 2026-12-14: Research Engineer I (Biomedical Engineering / Life Sciences) – NTU"
-  },
-  {
-   "type": "closing",
-   "id": "mcf-77c9d20c644451131888614cbaa8e7f6",
    "text": "Closing 2026-12-14: Research Engineer I (Biomedical Engineering / Life Sciences) – NTU"
   },
   {
@@ -106,39 +78,38 @@
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 642,
+   "fetched": 664,
    "status": "ok",
-   "kept": 60
+   "kept": 59
   },
   "NUS Careers": {
-   "fetched": 123,
+   "fetched": 126,
    "status": "ok",
-   "kept": 15
+   "kept": 14
   },
   "A*STAR Careers": {
-   "fetched": 121,
+   "fetched": 111,
    "status": "ok",
-   "kept": 16
+   "kept": 17
   },
   "SingHealth Careers": {
-   "fetched": 146,
+   "fetched": 142,
    "status": "ok",
-   "kept": 8
+   "kept": 9
   },
   "NHG Health Careers": {
-   "fetched": 131,
+   "fetched": 129,
    "status": "ok",
    "kept": 11
   },
   "NTU Careers": {
-   "fetched": 80,
-   "status": "ok",
-   "kept": 7
+   "fetched": 0,
+   "status": "ok"
   }
  },
  "removed_for_degree": {
-  "postdoc / research fellow title": 51,
-  "PhD required": 39
+  "postdoc / research fellow title": 42,
+  "PhD required": 37
  },
  "benchmarks": {
   "Research Assistant / Technician": {
@@ -245,15 +216,15 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 313,
+ "run_seconds": 267,
  "log": [
-  "Run started 2026-12-14T03:27+08:00 SGT",
-  "MyCareersFuture: 642 unique postings from 30 searches",
-  "NUS Careers: 123 unique postings",
-  "A*STAR Careers: 121 unique postings",
-  "SingHealth Careers: 146 unique postings",
-  "NHG Health Careers: 131 unique postings",
-  "NTU Careers: 104 unique postings"
+  "Run started 2026-12-14T18:42+08:00 SGT",
+  "MyCareersFuture: 664 unique postings from 30 searches",
+  "NUS Careers: 126 unique postings",
+  "A*STAR Careers: 111 unique postings",
+  "SingHealth Careers: 142 unique postings",
+  "NHG Health Careers: 129 unique postings",
+  "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
  "ai_enabled": false
 }

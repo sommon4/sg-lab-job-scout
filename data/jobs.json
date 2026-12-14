@@ -17,8 +17,8 @@
   "employment_type": "Contract",
   "position_level": "Professional",
   "min_years": 1,
-  "applications": 54,
-  "views": 496,
+  "applications": 56,
+  "views": 506,
   "vacancies": 2,
   "skills": [
    "Microbiology",
@@ -416,6 +416,61 @@
   ]
  },
  {
+  "id": "nhghealth-60836544",
+  "source": "NHG Health Careers",
+  "title": "Research Sr/Medical Laboratory Technologist (Contract)",
+  "url": "https://careers.nhghealth.com.sg/job/Research-SrMedical-Laboratory-Technologist-%28Contract%29/60836544/",
+  "description": "Research Medical Laboratory Technologist (2 year contract)\n Department of Rheumatology, Allergy & Immunology \n\n We are looking for a motivated and organised laboratory professional to support translational immunology and allergy research in a dynamic clinical research environment.\n\n Responsibilities \n\n• Work together with research assistants and coordinate day-to-day laboratory workflow, scheduling and inventory management\n\n• Oversee equipment maintenance, calibration and vendor liaison; maintain SOPs, logs and documentation\n\n• Receive, process and store clinical research specimens, including serum/plasma separation and PBMC isolation from blood samples\n\n• Perform mammalian cell culture, ELISpot (PBMC-based and whole-blood), ELISA and other immunological assays\n\n• Contribute to assay development, optimisation, validation and troubleshooting\n\n• Maintain accurate experimental records; organise data and prepare figures to support research reports, presentations and manuscripts\n\n• Uphold biosafety, research governance and laboratory safety standards\n\n Requirements \n\n• A degree in Biomedical Science, Life Sciences, Immunology or a related discipline, with hands-on experience in a biomedical or research laboratory.\n\n• Familiarity with human blood sample processing, mammalian cell culture, ELISpot and ELISA assays is advantageous.\n\n• Prior experience coordinating laboratory operations preferred. \n\n• Detail-oriented, able to manage concurrent activities, and comfortable working both independently and collaboratively alongside clinicians and research scientists.",
+  "posted": "2026-11-19",
+  "expiry": null,
+  "salary": null,
+  "employment_type": null,
+  "location": "SG",
+  "employer": "NHG Health",
+  "sector": "Hospital / healthcare",
+  "score": 30.5,
+  "focus": [
+   "Immunology",
+   "Cell biology"
+  ],
+  "hands_on": "High",
+  "immuno_terms": [
+   "immunolog",
+   "elispot",
+   "allerg"
+  ],
+  "role_family": "Lab Technologist / Executive",
+  "techniques": [
+   "ELISA / immunoassay",
+   "Cell culture"
+  ],
+  "degree": "Not stated",
+  "contract": "Contract (2-year)",
+  "min_years": null,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-14",
+  "active": true,
+  "last_checked": "2026-12-14",
+  "salary_compare": {
+   "family": "Lab Technologist / Executive",
+   "n": 19,
+   "p25": 3075,
+   "median": 3750,
+   "p75": 4850,
+   "min": 12,
+   "max": 5550,
+   "label": "Not stated – typical range shown"
+  },
+  "pros": [
+   "Immunology focus",
+   "Strong hands-on wet-lab content"
+  ],
+  "cons": [
+   "Salary is not stated in the post",
+   "Contract (2-year) – check renewal and grant funding"
+  ]
+ },
+ {
   "id": "astar-58187144",
   "source": "A*STAR Careers",
   "title": "Scientist, Immunology Diagnostics | Diagnostics Development Hub (DxD) | A*STAR",
@@ -474,61 +529,6 @@
   ]
  },
  {
-  "id": "nhghealth-60836544",
-  "source": "NHG Health Careers",
-  "title": "Research Sr/Medical Laboratory Technologist (Contract)",
-  "url": "https://careers.nhghealth.com.sg/job/Research-SrMedical-Laboratory-Technologist-%28Contract%29/60836544/",
-  "description": "Research Medical Laboratory Technologist (2 year contract)\n Department of Rheumatology, Allergy & Immunology \n\n We are looking for a motivated and organised laboratory professional to support translational immunology and allergy research in a dynamic clinical research environment.\n\n Responsibilities \n\n• Work together with research assistants and coordinate day-to-day laboratory workflow, scheduling and inventory management\n\n• Oversee equipment maintenance, calibration and vendor liaison; maintain SOPs, logs and documentation\n\n• Receive, process and store clinical research specimens, including serum/plasma separation and PBMC isolation from blood samples\n\n• Perform mammalian cell culture, ELISpot (PBMC-based and whole-blood), ELISA and other immunological assays\n\n• Contribute to assay development, optimisation, validation and troubleshooting\n\n• Maintain accurate experimental records; organise data and prepare figures to support research reports, presentations and manuscripts\n\n• Uphold biosafety, research governance and laboratory safety standards\n\n Requirements \n\n• A degree in Biomedical Science, Life Sciences, Immunology or a related discipline, with hands-on experience in a biomedical or research laboratory.\n\n• Familiarity with human blood sample processing, mammalian cell culture, ELISpot and ELISA assays is advantageous.\n\n• Prior experience coordinating laboratory operations preferred. \n\n• Detail-oriented, able to manage concurrent activities, and comfortable working both independently and collaboratively alongside clinicians and research scientists.",
-  "posted": "2026-11-19",
-  "expiry": null,
-  "salary": null,
-  "employment_type": null,
-  "location": "SG",
-  "employer": "NHG Health",
-  "sector": "Hospital / healthcare",
-  "score": 30.5,
-  "focus": [
-   "Immunology",
-   "Cell biology"
-  ],
-  "hands_on": "High",
-  "immuno_terms": [
-   "immunolog",
-   "elispot",
-   "allerg"
-  ],
-  "role_family": "Lab Technologist / Executive",
-  "techniques": [
-   "ELISA / immunoassay",
-   "Cell culture"
-  ],
-  "degree": "Not stated",
-  "contract": "Contract (2-year)",
-  "min_years": null,
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-14",
-  "active": true,
-  "last_checked": "2026-12-14",
-  "salary_compare": {
-   "family": "Lab Technologist / Executive",
-   "n": 19,
-   "p25": 3075,
-   "median": 3750,
-   "p75": 4850,
-   "min": 12,
-   "max": 5550,
-   "label": "Not stated – typical range shown"
-  },
-  "pros": [
-   "Immunology focus",
-   "Strong hands-on wet-lab content"
-  ],
-  "cons": [
-   "Salary is not stated in the post",
-   "Contract (2-year) – check renewal and grant funding"
-  ]
- },
- {
   "id": "mcf-b53228254ed898939f6dc798db87b68b",
   "source": "MyCareersFuture",
   "title": "Scientist, Preclinical",
@@ -547,7 +547,7 @@
   "position_level": "Professional",
   "min_years": 2,
   "applications": 49,
-  "views": 487,
+  "views": 509,
   "vacancies": 1,
   "skills": [
    "Liaising with cross functional teams",
@@ -623,6 +623,65 @@
   ]
  },
  {
+  "id": "nus-59875244",
+  "source": "NUS Careers",
+  "title": "Research Assistant/Research Associate, Emerging Infectious Diseases",
+  "url": "https://careers.nus.edu.sg/DukeNUS/job/DUKE-NUS-MEDICAL-SCHOOL-Research-AssistantResearch-Associate%2C-Emerging-Infectious-Diseases-Outr/59875244/",
+  "description": "Job Description \n\n The Signature Research Programme in Emerging Infectious Diseases (“EID”) aims to pioneer our understanding of emerging infections through world-class research that integrates immunology, infection biology, pathogen genomics, and computational approaches. This integration drives comprehensive studies of host–pathogen interactions across molecular, individual, and population scales to address emerging health challenges.\n\nWe are seeking a motivated Research Assistant / Research Assistant (Senior) to support a multidisciplinary One Health research project investigating zoonotic disease risks at the human–animal interface in Singapore. The project integrates field epidemiology, laboratory diagnostics, environmental biosurveillance, behavioural research and pathogen genomics to better understand zoonotic spillover risks.\n\n Key Responsibilities \n\n• Coordinate and conduct biological and environmental sample collection from high-risk interfaces.\n\n• Assist with fieldwork including collecting biological samples from various animals and environmental samples including air, wastewater, soil, and surface sampling at various locations across Singapore.\n\n• Support laboratory processing of samples, including molecular assays, serological testing, nucleic acid extraction, PCR/RT-qPCR, and preparation for metagenomic sequencing.\n\n• Assist with data entry, sample tracking, database management, and maintenance of accurate research records.\n\n• Support administration of knowledge, attitudes, and practices (KAP) surveys and participant recruitment activities.\n\n• Ensure compliance with biosafety, animal ethics, and human research protocols.\n\n• Contribute to data analysis, report writing, literature reviews, and preparation of presentations and manuscripts.\n\n• Liaise with collaborators, government agencies, and research partners.\n\n• Perform other related duties incidental to the work described therein.\n\n Job Requirements \n\n• Bachelor’s Degree in Zoology, Veterinary science, Life sciences, Microbiology, Public Health, Epidemiology, Biomedical Science, or a related field.\n\n• Prior experience in laboratory techniques such as PCR, molecular biology, microbiology, or serology is preferred.\n\n• Prior experience with field sampling, environmental surveillance, or animal handling would be advantageous.\n\n• Have strong organisational skills and attention to detail.\n\n• Able to work independently and as part of a multidisciplinary team.\n\n• Willingness to conduct fieldwork at multiple sites across Singapore and potentially outside standard working hours.\n\n• Familiarity with zoonotic diseases, One Health research, or infectious disease surveillance is preferred but not required.\n\n• Experience with data analysis software, survey tools, or bioinformatics pipelines is preferred but not required.\n\n We regret that only shortlisted candidates will be notified.",
+  "posted": "2026-12-14",
+  "expiry": null,
+  "salary": null,
+  "employment_type": null,
+  "location": "DUKE-NUS MEDICAL SCHOOL, Outram Campus, SG",
+  "employer": "NUS",
+  "sector": "University",
+  "score": 29.0,
+  "focus": [
+   "Immunology",
+   "Molecular biology",
+   "Infection / microbiology"
+  ],
+  "hands_on": "Medium",
+  "immuno_terms": [
+   "immunolog",
+   "infectious disease"
+  ],
+  "role_family": "Research Associate / Officer",
+  "techniques": [
+   "PCR / qPCR",
+   "Sequencing / NGS",
+   "Animal work (in vivo)",
+   "Microbiology"
+  ],
+  "degree": "Bachelor",
+  "contract": "Not stated",
+  "min_years": null,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-14",
+  "active": true,
+  "last_checked": "2026-12-14",
+  "salary_compare": {
+   "family": "Research Associate / Officer",
+   "n": 11,
+   "p25": 4488,
+   "median": 4650,
+   "p75": 4750,
+   "min": 3500,
+   "max": 7000,
+   "label": "Not stated – typical range shown"
+  },
+  "pros": [
+   "Immunology focus",
+   "Broad technique exposure: PCR / qPCR, Sequencing / NGS, Animal work (in vivo), Microbiology",
+   "Open to Bachelor holders",
+   "Academic / institute setting: publications and training"
+  ],
+  "cons": [
+   "Salary is not stated in the post",
+   "Includes animal work (in vivo) – note if this matters to you"
+  ]
+ },
+ {
   "id": "nus-61439444",
   "source": "NUS Careers",
   "title": "Research Assistant (Pharmacy and Pharmaceutical Sciences)",
@@ -679,65 +738,6 @@
   "cons": [
    "Salary is not stated in the post",
    "Mentions PhD (preferred or alternative) – check the exact wording"
-  ]
- },
- {
-  "id": "nus-59875244",
-  "source": "NUS Careers",
-  "title": "Research Assistant/Research Associate, Emerging Infectious Diseases",
-  "url": "https://careers.nus.edu.sg/DukeNUS/job/DUKE-NUS-MEDICAL-SCHOOL-Research-AssistantResearch-Associate%2C-Emerging-Infectious-Diseases-Outr/59875244/",
-  "description": "Job Description \n\n The Signature Research Programme in Emerging Infectious Diseases (“EID”) aims to pioneer our understanding of emerging infections through world-class research that integrates immunology, infection biology, pathogen genomics, and computational approaches. This integration drives comprehensive studies of host–pathogen interactions across molecular, individual, and population scales to address emerging health challenges.\n\nWe are seeking a motivated Research Assistant / Research Assistant (Senior) to support a multidisciplinary One Health research project investigating zoonotic disease risks at the human–animal interface in Singapore. The project integrates field epidemiology, laboratory diagnostics, environmental biosurveillance, behavioural research and pathogen genomics to better understand zoonotic spillover risks.\n\n Key Responsibilities \n\n• Coordinate and conduct biological and environmental sample collection from high-risk interfaces.\n\n• Assist with fieldwork including collecting biological samples from various animals and environmental samples including air, wastewater, soil, and surface sampling at various locations across Singapore.\n\n• Support laboratory processing of samples, including molecular assays, serological testing, nucleic acid extraction, PCR/RT-qPCR, and preparation for metagenomic sequencing.\n\n• Assist with data entry, sample tracking, database management, and maintenance of accurate research records.\n\n• Support administration of knowledge, attitudes, and practices (KAP) surveys and participant recruitment activities.\n\n• Ensure compliance with biosafety, animal ethics, and human research protocols.\n\n• Contribute to data analysis, report writing, literature reviews, and preparation of presentations and manuscripts.\n\n• Liaise with collaborators, government agencies, and research partners.\n\n• Perform other related duties incidental to the work described therein.\n\n Job Requirements \n\n• Bachelor’s Degree in Zoology, Veterinary science, Life sciences, Microbiology, Public Health, Epidemiology, Biomedical Science, or a related field.\n\n• Prior experience in laboratory techniques such as PCR, molecular biology, microbiology, or serology is preferred.\n\n• Prior experience with field sampling, environmental surveillance, or animal handling would be advantageous.\n\n• Have strong organisational skills and attention to detail.\n\n• Able to work independently and as part of a multidisciplinary team.\n\n• Willingness to conduct fieldwork at multiple sites across Singapore and potentially outside standard working hours.\n\n• Familiarity with zoonotic diseases, One Health research, or infectious disease surveillance is preferred but not required.\n\n• Experience with data analysis software, survey tools, or bioinformatics pipelines is preferred but not required.\n\n We regret that only shortlisted candidates will be notified.",
-  "posted": "2026-11-15",
-  "expiry": null,
-  "salary": null,
-  "employment_type": null,
-  "location": "DUKE-NUS MEDICAL SCHOOL, Outram Campus, SG",
-  "employer": "NUS",
-  "sector": "University",
-  "score": 29.0,
-  "focus": [
-   "Immunology",
-   "Molecular biology",
-   "Infection / microbiology"
-  ],
-  "hands_on": "Medium",
-  "immuno_terms": [
-   "immunolog",
-   "infectious disease"
-  ],
-  "role_family": "Research Associate / Officer",
-  "techniques": [
-   "PCR / qPCR",
-   "Sequencing / NGS",
-   "Animal work (in vivo)",
-   "Microbiology"
-  ],
-  "degree": "Bachelor",
-  "contract": "Not stated",
-  "min_years": null,
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-14",
-  "active": true,
-  "last_checked": "2026-12-14",
-  "salary_compare": {
-   "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
-   "max": 7000,
-   "label": "Not stated – typical range shown"
-  },
-  "pros": [
-   "Immunology focus",
-   "Broad technique exposure: PCR / qPCR, Sequencing / NGS, Animal work (in vivo), Microbiology",
-   "Open to Bachelor holders",
-   "Academic / institute setting: publications and training"
-  ],
-  "cons": [
-   "Salary is not stated in the post",
-   "Includes animal work (in vivo) – note if this matters to you"
   ]
  },
  {
@@ -824,7 +824,7 @@
   "position_level": "Executive",
   "min_years": 3,
   "applications": 19,
-  "views": 243,
+  "views": 251,
   "vacancies": 2,
   "skills": [
    "Pharmacokinetics",
@@ -1211,7 +1211,7 @@
   "position_level": "Junior Executive",
   "min_years": 3,
   "applications": 36,
-  "views": 314,
+  "views": 318,
   "vacancies": 2,
   "skills": [
    "Biochemistry",
@@ -1297,7 +1297,7 @@
   "position_level": "Professional",
   "min_years": 0,
   "applications": 2,
-  "views": 55,
+  "views": 58,
   "vacancies": 1,
   "skills": [
    "Internships",
@@ -1388,7 +1388,7 @@
   "position_level": "Executive",
   "min_years": 3,
   "applications": 6,
-  "views": 121,
+  "views": 131,
   "vacancies": 1,
   "skills": [
    "Clinical Research Organization",
@@ -1712,7 +1712,7 @@
   "position_level": "Executive",
   "min_years": 5,
   "applications": 2,
-  "views": 63,
+  "views": 66,
   "vacancies": 3,
   "skills": [
    "Results analysis",
@@ -1858,8 +1858,8 @@
   "employment_type": "Contract",
   "position_level": "Professional",
   "min_years": 1,
-  "applications": 1,
-  "views": 38,
+  "applications": 4,
+  "views": 50,
   "vacancies": 2,
   "skills": [
    "Ethics",
@@ -1914,66 +1914,11 @@
   "pros": [
    "Pay is about 16% above the median for Research Assistant / Technician posts",
    "Immunology focus",
-   "Low competition so far: 1 applications",
+   "Low competition so far: 4 applications",
    "Open to Bachelor holders",
    "Academic / institute setting: publications and training"
   ],
   "cons": [
-   "Contract (1-year) – check renewal and grant funding",
-   "Includes animal work (in vivo) – note if this matters to you"
-  ]
- },
- {
-  "id": "nus-62243644",
-  "source": "NUS Careers",
-  "title": "Research Assistant (Infectious Diseases TRP)",
-  "url": "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Research-Assistant-%28Infectious-Diseases-TRP%29-Kent/62243644/",
-  "description": "Job Description \n\n The National University of Singapore invites applications for Research Assistant for Professor Sylvie Alonso’s Lab in the Infectious Diseases Translational Research Programme (IDTRP), Yong Loo Lin School of Medicine ( https://medicine.nus.edu.sg/trp/infectious-diseases/ ). IDTRP hosts research intensive laboratories that aim to provide a holistic, patient-centric approach to infectious diseases that are relevant to Singapore and Asia.\n\n Appointments will be made on a 1-year contract basis in the first instance, with the possibility of extension.\n\n Purpose of the post \n\n The Research Assistant will support ongoing research projects spanning RNA virology, vaccinology and animal work.\n\n Main duties and responsibilities \n\n The Research Assistant will work under the direct guidance of a senior research lab member. The RA will be able to:\n\n• Complete occupational health requirement, biosafety and chemical safety courses and animal ethics certification;\n\n• Execute experiments safely and timely, with accuracy and reproducibility;\n\n• Adjust working hours depending on experimental needs;\n\n• Contribute to the lab duty roster and other lab duties;\n\n• Assist with any administrative tasks (procurement, etc) when needed.\n\n Qualifications \n\n The applicant should:\n\n• Hold a bachelor’s degree in Life Sciences with honors or related disciplines;\n\n• Have relevant research lab experience of min 1 year\n\n• Be highly organized, meticulous and able to multitask\n\n• Be highly motivated\n\n• Be a team Player\n\n• Be able to communicate well (oral and written) English\n\n• Have previous experience working with mice (preferably)\n\n• Have scientific publications (preferably)\n\n Remuneration will be commensurate with the candidate’s qualifications and experience.\n\n Only shortlisted candidates will be notified.",
-  "posted": "2026-12-10",
-  "expiry": null,
-  "salary": null,
-  "employment_type": null,
-  "location": "YONG LOO LIN SCH OF MEDICINE, Kent Ridge Campus, SG",
-  "employer": "NUS",
-  "sector": "University",
-  "score": 21.0,
-  "focus": [
-   "Immunology",
-   "Infection / microbiology"
-  ],
-  "hands_on": "Medium",
-  "immuno_terms": [
-   "infectious disease"
-  ],
-  "role_family": "Research Assistant / Technician",
-  "techniques": [
-   "Animal work (in vivo)",
-   "Virology / BSL-2+"
-  ],
-  "degree": "Bachelor",
-  "contract": "Contract (1-year)",
-  "min_years": null,
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-14",
-  "active": true,
-  "last_checked": "2026-12-14",
-  "salary_compare": {
-   "family": "Research Assistant / Technician",
-   "n": 23,
-   "p25": 3708,
-   "median": 4325,
-   "p75": 4975,
-   "min": 3000,
-   "max": 5500,
-   "label": "Not stated – typical range shown"
-  },
-  "pros": [
-   "Immunology focus",
-   "Open to Bachelor holders",
-   "Academic / institute setting: publications and training"
-  ],
-  "cons": [
-   "Salary is not stated in the post",
    "Contract (1-year) – check renewal and grant funding",
    "Includes animal work (in vivo) – note if this matters to you"
   ]
@@ -2038,6 +1983,61 @@
   ],
   "cons": [
    "Salary is not stated in the post"
+  ]
+ },
+ {
+  "id": "nus-62243644",
+  "source": "NUS Careers",
+  "title": "Research Assistant (Infectious Diseases TRP)",
+  "url": "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Research-Assistant-%28Infectious-Diseases-TRP%29-Kent/62243644/",
+  "description": "Job Description \n\n The National University of Singapore invites applications for Research Assistant for Professor Sylvie Alonso’s Lab in the Infectious Diseases Translational Research Programme (IDTRP), Yong Loo Lin School of Medicine ( https://medicine.nus.edu.sg/trp/infectious-diseases/ ). IDTRP hosts research intensive laboratories that aim to provide a holistic, patient-centric approach to infectious diseases that are relevant to Singapore and Asia.\n\n Appointments will be made on a 1-year contract basis in the first instance, with the possibility of extension.\n\n Purpose of the post \n\n The Research Assistant will support ongoing research projects spanning RNA virology, vaccinology and animal work.\n\n Main duties and responsibilities \n\n The Research Assistant will work under the direct guidance of a senior research lab member. The RA will be able to:\n\n• Complete occupational health requirement, biosafety and chemical safety courses and animal ethics certification;\n\n• Execute experiments safely and timely, with accuracy and reproducibility;\n\n• Adjust working hours depending on experimental needs;\n\n• Contribute to the lab duty roster and other lab duties;\n\n• Assist with any administrative tasks (procurement, etc) when needed.\n\n Qualifications \n\n The applicant should:\n\n• Hold a bachelor’s degree in Life Sciences with honors or related disciplines;\n\n• Have relevant research lab experience of min 1 year\n\n• Be highly organized, meticulous and able to multitask\n\n• Be highly motivated\n\n• Be a team Player\n\n• Be able to communicate well (oral and written) English\n\n• Have previous experience working with mice (preferably)\n\n• Have scientific publications (preferably)\n\n Remuneration will be commensurate with the candidate’s qualifications and experience.\n\n Only shortlisted candidates will be notified.",
+  "posted": "2026-12-10",
+  "expiry": null,
+  "salary": null,
+  "employment_type": null,
+  "location": "YONG LOO LIN SCH OF MEDICINE, Kent Ridge Campus, SG",
+  "employer": "NUS",
+  "sector": "University",
+  "score": 21.0,
+  "focus": [
+   "Immunology",
+   "Infection / microbiology"
+  ],
+  "hands_on": "Medium",
+  "immuno_terms": [
+   "infectious disease"
+  ],
+  "role_family": "Research Assistant / Technician",
+  "techniques": [
+   "Animal work (in vivo)",
+   "Virology / BSL-2+"
+  ],
+  "degree": "Bachelor",
+  "contract": "Contract (1-year)",
+  "min_years": null,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-14",
+  "active": true,
+  "last_checked": "2026-12-14",
+  "salary_compare": {
+   "family": "Research Assistant / Technician",
+   "n": 23,
+   "p25": 3708,
+   "median": 4325,
+   "p75": 4975,
+   "min": 3000,
+   "max": 5500,
+   "label": "Not stated – typical range shown"
+  },
+  "pros": [
+   "Immunology focus",
+   "Open to Bachelor holders",
+   "Academic / institute setting: publications and training"
+  ],
+  "cons": [
+   "Salary is not stated in the post",
+   "Contract (1-year) – check renewal and grant funding",
+   "Includes animal work (in vivo) – note if this matters to you"
   ]
  },
  {
@@ -2293,7 +2293,7 @@
   "position_level": "Senior Executive",
   "min_years": 5,
   "applications": 34,
-  "views": 365,
+  "views": 385,
   "vacancies": 1,
   "skills": [
    "qPCR",
@@ -2384,7 +2384,7 @@
   "position_level": "Executive",
   "min_years": 4,
   "applications": 143,
-  "views": 1028,
+  "views": 1038,
   "vacancies": 1,
   "skills": [
    "Communication",
@@ -2699,8 +2699,8 @@
   "employment_type": "Permanent",
   "position_level": "Executive",
   "min_years": 3,
-  "applications": 18,
-  "views": 265,
+  "applications": 19,
+  "views": 273,
   "vacancies": 2,
   "skills": [
    "GLP (Good Laboratory Practice)",
@@ -2783,7 +2783,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 1,
-  "views": 79,
+  "views": 82,
   "vacancies": 1,
   "skills": [
    "Internships",
@@ -2870,7 +2870,7 @@
   "position_level": "Junior Executive",
   "min_years": 2,
   "applications": 58,
-  "views": 614,
+  "views": 629,
   "vacancies": 3,
   "skills": [
    "Standard Operating Procedures",
@@ -2951,7 +2951,7 @@
   "position_level": "Senior Executive",
   "min_years": 1,
   "applications": 56,
-  "views": 330,
+  "views": 336,
   "vacancies": 1,
   "skills": [
    "Cell",
@@ -3032,8 +3032,8 @@
   "employment_type": "Full Time",
   "position_level": "Professional",
   "min_years": 3,
-  "applications": 32,
-  "views": 467,
+  "applications": 34,
+  "views": 478,
   "vacancies": 2,
   "skills": [
    "media techniques",
@@ -3614,7 +3614,7 @@
   "position_level": "Senior Executive",
   "min_years": 7,
   "applications": 0,
-  "views": 23,
+  "views": 33,
   "vacancies": 1,
   "skills": [
    "Liaising with cross functional teams",
@@ -3684,6 +3684,95 @@
   "cons": [
    "Little hands-on lab work is mentioned",
    "Needs about 7+ years of experience"
+  ]
+ },
+ {
+  "id": "mcf-77c9d20c644451131888614cbaa8e7f6",
+  "source": "MyCareersFuture",
+  "title": "Research Engineer I (Biomedical Engineering / Life Sciences)",
+  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-engineer-nanyang-technological-university-77c9d20c644451131888614cbaa8e7f6",
+  "api_url": "https://api.mycareersfuture.gov.sg/v2/jobs/77c9d20c644451131888614cbaa8e7f6",
+  "description": "The School of Mechanical & Aerospace Engineering (MAE) is a robust, dynamic and multi-disciplinary international research community comprising of world-class scientists and bright students. MAE prides itself in its excellent research capabilities in areas including advanced manufacturing, aerospace, biomedical, energy, industrial engineering, maritime engineering, robotics, etc. The school is equipped with state-of-the-art research infrastructure, housing a comprehensive range of cluster laboratories, test bedding facilities, research centres/institutes and corporate laboratories. Cutting-edge research in MAE addresses the immediate needs of our industries and supports the nation’s long-term development strategies. In the new era of industrial 4.0 and sustainable living, MAE is rigorous in developing new competencies to support the growth and competitiveness of our engineering sector in the global landscape. MAE has grown to be leader in Engineering Research, ranking amongst the top engineering schools in the world.\n\n For more details, please view https://www.ntu.edu.sg/mae/research .\n\n• To develop novel microfluidics tools for nanoscale bioparticles (extracellular vesicles, virus and organelle) detection.\n\n Key Responsibilities:\n\n• Validate microfluidic sorting technologies for the separation and characterization of organelles, extracellular vesicles, viruses, and other nanoscale bioparticles.\n\n• Assist in the general upkeep of laboratory needs, maintain safety protocols, risk assessments, lab audits and management of inventories\n\n• Provide administrative project support including budget tracking, laboratory item purchases and new staff and students trainings\n\n Job Requirements:\n\n• Bachelor’s in biomedical engineering/Life Sciences with 2 years of research experience (entry level with interest and relevant internship or project experience are welcome to apply).\n\n• Demonstrated knowledge, skills, and expertise in supporting various research activities including extracellular vesicles/virus/cell organelles/cell culture research.\n\n• Experience in cell culture, flow cytometry and molecular biology will be an advantage.\n\n We regret to inform that only shortlisted candidates will be notified.",
+  "posted": "2026-11-30",
+  "original_posted": "2026-11-30",
+  "expiry": "2026-12-14",
+  "salary": {
+   "min": 3300,
+   "max": 6600,
+   "source": "stated on MyCareersFuture"
+  },
+  "employment_type": "Contract, Full Time",
+  "position_level": "Professional",
+  "min_years": 2,
+  "applications": 8,
+  "views": 265,
+  "vacancies": 1,
+  "skills": [
+   "Microsoft Excel",
+   "Laboratory Safety",
+   "Risk Assessment",
+   "Interpersonal Skills",
+   "Laboratory Management",
+   "Cell Culture",
+   "Scientific Expertise",
+   "Economics",
+   "Virology",
+   "IT knowledge",
+   "Microfluidics",
+   "Flow Cytometry",
+   "Budget Tracking",
+   "Data Science",
+   "Life Sciences"
+  ],
+  "categories": [
+   "Sciences / Laboratory / R&D"
+  ],
+  "location": "NANYANG TECHNOLOGICAL UNIVERSITY, NANYANG AVENUE",
+  "district": "D22 Jurong, Jurong Island, Tuas",
+  "employer": "NTU",
+  "sector": "University",
+  "score": 17.5,
+  "focus": [
+   "Immunology",
+   "Molecular biology",
+   "Cell biology",
+   "Bioprocess / GMP"
+  ],
+  "hands_on": "Medium",
+  "immuno_terms": [
+   "flow cytometr"
+  ],
+  "role_family": "Research Associate / Officer",
+  "techniques": [
+   "Flow cytometry",
+   "Cell culture"
+  ],
+  "degree": "Bachelor",
+  "contract": "Contract, Full Time",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-14",
+  "active": true,
+  "last_checked": "2026-12-14",
+  "salary_compare": {
+   "family": "Research Associate / Officer",
+   "n": 11,
+   "p25": 4488,
+   "median": 4650,
+   "p75": 4750,
+   "min": 3500,
+   "max": 7000,
+   "diff_pct": 6,
+   "label": "Around market"
+  },
+  "pros": [
+   "Immunology focus",
+   "Permanent / full-time role",
+   "Low competition so far: 8 applications",
+   "Open to Bachelor holders",
+   "Academic / institute setting: publications and training"
+  ],
+  "cons": [
+   "Contract, Full Time – check renewal and grant funding"
   ]
  },
  {
@@ -3824,95 +3913,6 @@
   "cons": []
  },
  {
-  "id": "mcf-77c9d20c644451131888614cbaa8e7f6",
-  "source": "MyCareersFuture",
-  "title": "Research Engineer I (Biomedical Engineering / Life Sciences)",
-  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-engineer-nanyang-technological-university-77c9d20c644451131888614cbaa8e7f6",
-  "api_url": "https://api.mycareersfuture.gov.sg/v2/jobs/77c9d20c644451131888614cbaa8e7f6",
-  "description": "The School of Mechanical & Aerospace Engineering (MAE) is a robust, dynamic and multi-disciplinary international research community comprising of world-class scientists and bright students. MAE prides itself in its excellent research capabilities in areas including advanced manufacturing, aerospace, biomedical, energy, industrial engineering, maritime engineering, robotics, etc. The school is equipped with state-of-the-art research infrastructure, housing a comprehensive range of cluster laboratories, test bedding facilities, research centres/institutes and corporate laboratories. Cutting-edge research in MAE addresses the immediate needs of our industries and supports the nation’s long-term development strategies. In the new era of industrial 4.0 and sustainable living, MAE is rigorous in developing new competencies to support the growth and competitiveness of our engineering sector in the global landscape. MAE has grown to be leader in Engineering Research, ranking amongst the top engineering schools in the world.\n\n For more details, please view https://www.ntu.edu.sg/mae/research .\n\n• To develop novel microfluidics tools for nanoscale bioparticles (extracellular vesicles, virus and organelle) detection.\n\n Key Responsibilities:\n\n• Validate microfluidic sorting technologies for the separation and characterization of organelles, extracellular vesicles, viruses, and other nanoscale bioparticles.\n\n• Assist in the general upkeep of laboratory needs, maintain safety protocols, risk assessments, lab audits and management of inventories\n\n• Provide administrative project support including budget tracking, laboratory item purchases and new staff and students trainings\n\n Job Requirements:\n\n• Bachelor’s in biomedical engineering/Life Sciences with 2 years of research experience (entry level with interest and relevant internship or project experience are welcome to apply).\n\n• Demonstrated knowledge, skills, and expertise in supporting various research activities including extracellular vesicles/virus/cell organelles/cell culture research.\n\n• Experience in cell culture, flow cytometry and molecular biology will be an advantage.\n\n We regret to inform that only shortlisted candidates will be notified.",
-  "posted": "2026-11-30",
-  "original_posted": "2026-11-30",
-  "expiry": "2026-12-14",
-  "salary": {
-   "min": 3300,
-   "max": 6600,
-   "source": "stated on MyCareersFuture"
-  },
-  "employment_type": "Contract, Full Time",
-  "position_level": "Professional",
-  "min_years": 2,
-  "applications": 7,
-  "views": 256,
-  "vacancies": 1,
-  "skills": [
-   "Microsoft Excel",
-   "Laboratory Safety",
-   "Risk Assessment",
-   "Interpersonal Skills",
-   "Laboratory Management",
-   "Cell Culture",
-   "Scientific Expertise",
-   "Economics",
-   "Virology",
-   "IT knowledge",
-   "Microfluidics",
-   "Flow Cytometry",
-   "Budget Tracking",
-   "Data Science",
-   "Life Sciences"
-  ],
-  "categories": [
-   "Sciences / Laboratory / R&D"
-  ],
-  "location": "NANYANG TECHNOLOGICAL UNIVERSITY, NANYANG AVENUE",
-  "district": "D22 Jurong, Jurong Island, Tuas",
-  "employer": "NTU",
-  "sector": "University",
-  "score": 17.5,
-  "focus": [
-   "Immunology",
-   "Molecular biology",
-   "Cell biology",
-   "Bioprocess / GMP"
-  ],
-  "hands_on": "Medium",
-  "immuno_terms": [
-   "flow cytometr"
-  ],
-  "role_family": "Research Associate / Officer",
-  "techniques": [
-   "Flow cytometry",
-   "Cell culture"
-  ],
-  "degree": "Bachelor",
-  "contract": "Contract, Full Time",
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-14",
-  "active": true,
-  "last_checked": "2026-12-14",
-  "salary_compare": {
-   "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
-   "max": 7000,
-   "diff_pct": 6,
-   "label": "Around market"
-  },
-  "pros": [
-   "Immunology focus",
-   "Permanent / full-time role",
-   "Low competition so far: 7 applications",
-   "Open to Bachelor holders",
-   "Academic / institute setting: publications and training"
-  ],
-  "cons": [
-   "Contract, Full Time – check renewal and grant funding"
-  ]
- },
- {
   "id": "mcf-ebf098079772110a70f20028f90e5b3d",
   "source": "MyCareersFuture",
   "title": "Research Officer (BD-MED)",
@@ -3931,7 +3931,7 @@
   "position_level": "Junior Executive",
   "min_years": 1,
   "applications": 18,
-  "views": 156,
+  "views": 169,
   "vacancies": 1,
   "skills": [
    "Analytical Chemistry",
@@ -4017,7 +4017,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 1,
   "applications": 45,
-  "views": 424,
+  "views": 432,
   "vacancies": 1,
   "skills": [
    "Genomics",
@@ -4099,8 +4099,8 @@
   "employment_type": "Full Time",
   "position_level": "Professional",
   "min_years": 3,
-  "applications": 97,
-  "views": 902,
+  "applications": 98,
+  "views": 912,
   "vacancies": 1,
   "skills": [
    "Lab Testing",
@@ -4180,8 +4180,8 @@
   "employment_type": "Full Time",
   "position_level": "Professional",
   "min_years": 2,
-  "applications": 26,
-  "views": 318,
+  "applications": 28,
+  "views": 322,
   "vacancies": 1,
   "skills": [
    "Biochemistry",
@@ -4368,7 +4368,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 3,
-  "views": 39,
+  "views": 43,
   "vacancies": 2,
   "skills": [
    "Communication",
@@ -4446,8 +4446,8 @@
   "employment_type": "Full Time",
   "position_level": "Professional",
   "min_years": 5,
-  "applications": 5,
-  "views": 62,
+  "applications": 6,
+  "views": 68,
   "vacancies": 1,
   "skills": [
    "Liaising with cross functional teams",
@@ -4510,7 +4510,7 @@
    "Pay is about 60% above the median for Other lab role posts",
    "Immunology focus",
    "Permanent / full-time role",
-   "Low competition so far: 5 applications",
+   "Low competition so far: 6 applications",
    "Open to Bachelor holders",
    "Industry setting: often better pay progression"
   ],
@@ -4537,8 +4537,8 @@
   "employment_type": "Contract",
   "position_level": "Professional",
   "min_years": 1,
-  "applications": 16,
-  "views": 305,
+  "applications": 18,
+  "views": 307,
   "vacancies": 3,
   "skills": [
    "Literacy",
@@ -4617,8 +4617,8 @@
   "employment_type": "Contract, Full Time",
   "position_level": "Executive",
   "min_years": 1,
-  "applications": 16,
-  "views": 220,
+  "applications": 17,
+  "views": 234,
   "vacancies": 1,
   "skills": [
    "Fish biology",
@@ -4705,7 +4705,7 @@
   "position_level": "Executive",
   "min_years": 1,
   "applications": 26,
-  "views": 270,
+  "views": 279,
   "vacancies": 1,
   "skills": [
    "Fish biology",
@@ -4789,7 +4789,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 58,
-  "views": 371,
+  "views": 389,
   "vacancies": 1,
   "skills": [
    "Molecular Diagnostics",
@@ -4871,7 +4871,7 @@
   "position_level": "Executive",
   "min_years": 1,
   "applications": 2,
-  "views": 93,
+  "views": 97,
   "vacancies": 1,
   "skills": [
    "Biochemistry",
@@ -4953,7 +4953,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 20,
-  "views": 423,
+  "views": 427,
   "vacancies": 2,
   "skills": [
    "Biochemistry",
@@ -5027,8 +5027,8 @@
   "employment_type": "Full Time",
   "position_level": "Executive",
   "min_years": 2,
-  "applications": 4,
-  "views": 162,
+  "applications": 5,
+  "views": 174,
   "vacancies": 1,
   "skills": [
    "Sampling",
@@ -5091,7 +5091,7 @@
   "pros": [
    "Immunology focus",
    "Permanent / full-time role",
-   "Low competition so far: 4 applications",
+   "Low competition so far: 5 applications",
    "Open to Diploma holders",
    "Industry setting: often better pay progression"
   ],
@@ -5116,7 +5116,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 32,
-  "views": 270,
+  "views": 276,
   "vacancies": 3,
   "skills": [
    "Operational Requirements",
@@ -5236,63 +5236,12 @@
   ]
  },
  {
-  "id": "nus-61381944",
-  "source": "NUS Careers",
-  "title": "Research Assistant (iPSC biology and/or RNA biochemistry)",
-  "url": "https://careers.nus.edu.sg/NUS/job/SPECIALTY-RESEARCH-INSTCTRS-Research-Assistant-%28iPSC-biology-andor-RNA-biochemistry%29-Kent/61381944/",
-  "description": "Job Description \n\n We are seeking Research Assistants to join as Molecular Biologists interested in RNA metabolism and transcriptional dynamics in the Patani lab at NUS. The Patani lab has played a pioneering role in neurodegenerative disease modeling focused on RNA metabolism and cellular autonomy using human patient-derived iPSC neuronal cultures. The lab is looking for creative and driven cellular and molecular biologists with experience in iPSC biology and/or RNA biochemistry to join the group. \n\nBeyond the wet lab personnel, the lab currently comprises dry lab scientists with whom the Research Assistant is expected to collaborate closely. This provides the opportunity to be involved in projects from experimental design through to target prioritization, validation, and mechanistic deconvolution.\n\nThe Research Assistant will have the opportunity to develop key projects focused on the role of deregulated RNA metabolism across different neurodegenerative disorders, where the lab has published significant papers. Specific project details will be developed in close discussion with Prof. Patani.\n\n Job Responsibilities: \n\nThe post holder will join a dedicated research team studying neurodegeneration using human induced pluripotent stem cells. They will investigate molecular causes of neuronal and glial dysfunction, focusing on RNA metabolism. The role involves advanced molecular methods and sequencing to examine aberrant splicing and cellular imbalance. This opportunity allows contribution to impactful research within a diverse scientific community. Key responsibilities are: \n\n • Designing and managing research programmes to meet objectives.\n• Collaborating with experimental and data scientists to ensure progress.\n• Overseeing experiment setup and execution with proper supervision.\n• Ensuring timely recording, analysis, and documentation of results.\n• Preparing and presenting research findings to colleagues.\n• Submitting papers to journals and presenting at conferences.\n• Training and supervising students and staff on techniques and protocols.\n\n Teaching, Research and Development \n• Delivering teaching on relevant topics as directed by the line manager.\n• Contributing to multidisciplinary research aligned with department strategy.\n• Preparing and analyzing data for publications and presentations at conferences and meetings.\n\n General Duties \n• Maintaining accurate, complete, and up-to-date records with strict confidentiality.\n• Participating in Departmental, Institutional, and other meetings.\n• Upholding professional standards in all research activities.\n• Supporting NUS’ Sustainability Strategy and policies.\n• Complying with Department, Institute, and NUS policies and regulations.\n\nThe above description is not exhaustive, and the post holder will be required to undertake any other duties reasonably requested within the scope, spirit, and purpose of the post. \n\n Qualifications \n\n• Possess a minimum of Bachelor Degree in the following field: Biochemistry, Biomedical Sciences\n\n• Demonstrable prior experience in molecular biology, esp. probing RNA-protein interactions e.g. RIP, CLIP, RBPome capture methods (Required)\n\n• Prior experience investigating transcriptional, splicing and/or post-transcriptional mechanisms of disease (Required).\n\n• Demonstrable experience working in a research environment conducting rigorous/thorough investigations (Required).\n\n• Prior experience working with iPSCs and directed differentiation (Desired).\n\n• Some knowledge/interest in molecular biology and neuroscience (Desired).",
-  "posted": "2026-12-09",
-  "expiry": null,
-  "salary": null,
-  "employment_type": null,
-  "location": "SPECIALTY RESEARCH INST/CTRS, Kent Ridge Campus, SG",
-  "employer": "NUS",
-  "sector": "University",
-  "score": 15.5,
-  "focus": [
-   "Molecular biology",
-   "Cell biology"
-  ],
-  "hands_on": "Low",
-  "immuno_terms": [],
-  "role_family": "Research Assistant / Technician",
-  "techniques": [
-   "Sequencing / NGS",
-   "Organoids / stem cells"
-  ],
-  "degree": "Bachelor",
-  "contract": "Not stated",
-  "min_years": null,
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-14",
-  "active": true,
-  "last_checked": "2026-12-14",
-  "salary_compare": {
-   "family": "Research Assistant / Technician",
-   "n": 23,
-   "p25": 3708,
-   "median": 4325,
-   "p75": 4975,
-   "min": 3000,
-   "max": 5500,
-   "label": "Not stated – typical range shown"
-  },
-  "pros": [
-   "Open to Bachelor holders",
-   "Academic / institute setting: publications and training"
-  ],
-  "cons": [
-   "Salary is not stated in the post",
-   "Little hands-on lab work is mentioned"
-  ]
- },
- {
-  "id": "astar-58804944",
+  "id": "astar-59892644",
   "source": "A*STAR Careers",
-  "title": "Research Officer (Skin Health & Ageing), A*SRL",
-  "url": "https://careers.a-star.edu.sg/job/Research-Officer-%28Skin-Health-&-Ageing%29%2C-ASRL/58804944/",
-  "description": "Job Summary \n\n The A*STAR Skin Research Labs is seeking a highly motivated Research Officer to join our team, focusing on the cell and molecular biology of pigment cells and pigmentary disorders. The primary goal of this role is to deepen our understanding of fundamental melanocyte biology, signaling pathways, and cellular interactions that drive pigmentary conditions. The candidate will help drive a cutting-edge skin biology project, utilizing advanced in-vitro and ex-vivo models to dissect these mechanisms and evaluate targeted therapeutic strategies\n\n Roles and Responsibilities: \n\n• Perform 2D and 3D cell culture.\n\n• Perform routine assays/experiments, including cellular biochemical assays, histology, immunohistostaining etc.\n\n• Participate and provide support in laboratory management and organization including inventory, housekeeping, data management and risk assessments etc.\n\n• Collaborate actively with lab members as well as other external stakeholders.\n\n Requirements: \n\n• Bachelor’s degree in biomedical science/life sciences, or related fields.\n\n• Experience in cell culture and molecular assays.\n\n• Experience in skin biology is preferred but not required.\n\n• Strong written and verbal communication skills.\n\n• Ability to work as part of a dynamic team, and with limited supervision.",
-  "posted": "2026-12-07",
+  "title": "Research Officer (RP Lab), IMCB",
+  "url": "https://careers.a-star.edu.sg/job/Research-Officer-%28RP-Lab%29%2C-IMCB/59892644/",
+  "description": "The Institute of Molecular and Cell Biology (IMCB) is a research institute under Singapore’s Agency for Science, Technology and Research (A*STAR). IMCB conducts fundamental and translational biomedical research across areas including neuroscience, cell biology, disease modelling and therapeutic discovery. The institute provides a collaborative environment with access to multidisciplinary expertise, advanced research platforms and partnerships across academia, healthcare and industry.\n\n The Institute of Molecular and Cell Biology (IMCB) is a research institute under Singapore’s Agency for Science, Technology and Research (A*STAR). IMCB conducts fundamental and translational biomedical research across areas including neuroscience, cell biology, disease modelling and therapeutic discovery. The institute provides a collaborative environment with access to multidisciplinary expertise, advanced research platforms and partnerships across academia, healthcare and industry.\n\n We are looking for a Research Officer to support the development human induced pluripotent stem cell (iPSC)-based models to study glial cell biology in neurological and neurodegenerative diseases in the Patani lab at A*STAR IMCB. The Patani lab has played a pioneering role in neurodegenerative disease modelling focused on ALS using human patient derived iPSCs neuronal cultures. With the beginning of this new chapter in A*STAR, the lab is looking for a biologist to join the group. This means that the candidate has the opportunity to be involved in projects starting from experimental design through to target prioritisation, validation and mechanistic deconvolution. \n\n The candidate will have the opportunity to support key projects focused on the role of glia in ALS, and specifically on the role of deregulated RNA metabolism in motor neuron disease (ALS), where the lab has published some key papers (for example: Luisier et al Nature Communications 2018; Tyzack et al Brain 2021; Ziff et al Nature Communications 2023; Ziff et al Neuron 2023; Neeves et al Science Advances 2025) and reviews (for example: Petrić Howe et al Trends in Neuroscience 2023; Patani et al Nature Reviews Neurology 2023; Balendra et al Lancet Neurology 2025).\n\n Key Responsibilities\n\n• Culture, maintain and bank human iPSC lines, including routine quality control and documentation.\n\n• Perform differentiation of iPSCs into neural and glial cell types, including astrocytes, microglia, oligodendrocyte-lineage cells and neurons.\n\n• Support the establishment and maintenance of disease-relevant cellular models, including co-culture and organoid systems.\n\n• Perform routine molecular, cellular, imaging and functional assays to characterise cellular phenotypes.\n\n• Support generation and characterisation of genetically modified or isogenic iPSC lines using CRISPR or related techniques.\n\n• Collect, organise and perform basic analysis of experimental data and maintain accurate experimental records.\n\n• Assist with optimisation and troubleshooting of experimental protocols.\n\n• Support general laboratory operations, including reagent preparation, inventory management and maintenance of laboratory equipment.\n\n• Work closely with scientists and other research staff to support ongoing research projects.\n\n• Maintain high standards of laboratory safety, experimental reproducibility and good research practices.\n\n Job Requirements\n\n• Bachelor’s or Master’s degree in biological sciences, biomedical sciences, biotechnology, neuroscience, cell biology or a related discipline.\n\n• Prior laboratory experience in mammalian cell culture is preferred.\n\n• Experience with human pluripotent stem cell culture or differentiation would be advantageous.\n\n• Familiarity with molecular biology techniques, immunostaining, microscopy or cellular assays would be beneficial.\n\n• Experience with CRISPR or neural/glial cell models would be an advantage but is not essential.\n\n• Good laboratory organisation, record-keeping and troubleshooting skills.\n\n• Careful and consistent in performing experimental procedures and maintaining cell cultures.\n\n• Able to work effectively both independently and as part of a research team.",
+  "posted": "2026-12-14",
   "expiry": null,
   "salary": null,
   "employment_type": null,
@@ -5309,12 +5258,14 @@
   "role_family": "Research Associate / Officer",
   "techniques": [
    "Cell culture",
-   "Histology / IHC"
+   "CRISPR / gene editing",
+   "Microscopy / imaging",
+   "Organoids / stem cells"
   ],
   "degree": "Bachelor",
   "contract": "Not stated",
   "min_years": null,
-  "first_seen": "2026-12-11",
+  "first_seen": "2026-12-14",
   "last_seen": "2026-12-14",
   "active": true,
   "last_checked": "2026-12-14",
@@ -5329,6 +5280,7 @@
    "label": "Not stated – typical range shown"
   },
   "pros": [
+   "Broad technique exposure: Cell culture, CRISPR / gene editing, Microscopy / imaging, Organoids / stem cells",
    "Open to Bachelor holders",
    "Academic / institute setting: publications and training"
   ],
@@ -5498,6 +5450,107 @@
   ]
  },
  {
+  "id": "nus-61381944",
+  "source": "NUS Careers",
+  "title": "Research Assistant (iPSC biology and/or RNA biochemistry)",
+  "url": "https://careers.nus.edu.sg/NUS/job/SPECIALTY-RESEARCH-INSTCTRS-Research-Assistant-%28iPSC-biology-andor-RNA-biochemistry%29-Kent/61381944/",
+  "description": "Job Description \n\n We are seeking Research Assistants to join as Molecular Biologists interested in RNA metabolism and transcriptional dynamics in the Patani lab at NUS. The Patani lab has played a pioneering role in neurodegenerative disease modeling focused on RNA metabolism and cellular autonomy using human patient-derived iPSC neuronal cultures. The lab is looking for creative and driven cellular and molecular biologists with experience in iPSC biology and/or RNA biochemistry to join the group. \n\nBeyond the wet lab personnel, the lab currently comprises dry lab scientists with whom the Research Assistant is expected to collaborate closely. This provides the opportunity to be involved in projects from experimental design through to target prioritization, validation, and mechanistic deconvolution.\n\nThe Research Assistant will have the opportunity to develop key projects focused on the role of deregulated RNA metabolism across different neurodegenerative disorders, where the lab has published significant papers. Specific project details will be developed in close discussion with Prof. Patani.\n\n Job Responsibilities: \n\nThe post holder will join a dedicated research team studying neurodegeneration using human induced pluripotent stem cells. They will investigate molecular causes of neuronal and glial dysfunction, focusing on RNA metabolism. The role involves advanced molecular methods and sequencing to examine aberrant splicing and cellular imbalance. This opportunity allows contribution to impactful research within a diverse scientific community. Key responsibilities are: \n\n • Designing and managing research programmes to meet objectives.\n• Collaborating with experimental and data scientists to ensure progress.\n• Overseeing experiment setup and execution with proper supervision.\n• Ensuring timely recording, analysis, and documentation of results.\n• Preparing and presenting research findings to colleagues.\n• Submitting papers to journals and presenting at conferences.\n• Training and supervising students and staff on techniques and protocols.\n\n Teaching, Research and Development \n• Delivering teaching on relevant topics as directed by the line manager.\n• Contributing to multidisciplinary research aligned with department strategy.\n• Preparing and analyzing data for publications and presentations at conferences and meetings.\n\n General Duties \n• Maintaining accurate, complete, and up-to-date records with strict confidentiality.\n• Participating in Departmental, Institutional, and other meetings.\n• Upholding professional standards in all research activities.\n• Supporting NUS’ Sustainability Strategy and policies.\n• Complying with Department, Institute, and NUS policies and regulations.\n\nThe above description is not exhaustive, and the post holder will be required to undertake any other duties reasonably requested within the scope, spirit, and purpose of the post. \n\n Qualifications \n\n• Possess a minimum of Bachelor Degree in the following field: Biochemistry, Biomedical Sciences\n\n• Demonstrable prior experience in molecular biology, esp. probing RNA-protein interactions e.g. RIP, CLIP, RBPome capture methods (Required)\n\n• Prior experience investigating transcriptional, splicing and/or post-transcriptional mechanisms of disease (Required).\n\n• Demonstrable experience working in a research environment conducting rigorous/thorough investigations (Required).\n\n• Prior experience working with iPSCs and directed differentiation (Desired).\n\n• Some knowledge/interest in molecular biology and neuroscience (Desired).",
+  "posted": "2026-12-09",
+  "expiry": null,
+  "salary": null,
+  "employment_type": null,
+  "location": "SPECIALTY RESEARCH INST/CTRS, Kent Ridge Campus, SG",
+  "employer": "NUS",
+  "sector": "University",
+  "score": 15.5,
+  "focus": [
+   "Molecular biology",
+   "Cell biology"
+  ],
+  "hands_on": "Low",
+  "immuno_terms": [],
+  "role_family": "Research Assistant / Technician",
+  "techniques": [
+   "Sequencing / NGS",
+   "Organoids / stem cells"
+  ],
+  "degree": "Bachelor",
+  "contract": "Not stated",
+  "min_years": null,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-14",
+  "active": true,
+  "last_checked": "2026-12-14",
+  "salary_compare": {
+   "family": "Research Assistant / Technician",
+   "n": 23,
+   "p25": 3708,
+   "median": 4325,
+   "p75": 4975,
+   "min": 3000,
+   "max": 5500,
+   "label": "Not stated – typical range shown"
+  },
+  "pros": [
+   "Open to Bachelor holders",
+   "Academic / institute setting: publications and training"
+  ],
+  "cons": [
+   "Salary is not stated in the post",
+   "Little hands-on lab work is mentioned"
+  ]
+ },
+ {
+  "id": "astar-58804944",
+  "source": "A*STAR Careers",
+  "title": "Research Officer (Skin Health & Ageing), A*SRL",
+  "url": "https://careers.a-star.edu.sg/job/Research-Officer-%28Skin-Health-&-Ageing%29%2C-ASRL/58804944/",
+  "description": "Job Summary \n\n The A*STAR Skin Research Labs is seeking a highly motivated Research Officer to join our team, focusing on the cell and molecular biology of pigment cells and pigmentary disorders. The primary goal of this role is to deepen our understanding of fundamental melanocyte biology, signaling pathways, and cellular interactions that drive pigmentary conditions. The candidate will help drive a cutting-edge skin biology project, utilizing advanced in-vitro and ex-vivo models to dissect these mechanisms and evaluate targeted therapeutic strategies\n\n Roles and Responsibilities: \n\n• Perform 2D and 3D cell culture.\n\n• Perform routine assays/experiments, including cellular biochemical assays, histology, immunohistostaining etc.\n\n• Participate and provide support in laboratory management and organization including inventory, housekeeping, data management and risk assessments etc.\n\n• Collaborate actively with lab members as well as other external stakeholders.\n\n Requirements: \n\n• Bachelor’s degree in biomedical science/life sciences, or related fields.\n\n• Experience in cell culture and molecular assays.\n\n• Experience in skin biology is preferred but not required.\n\n• Strong written and verbal communication skills.\n\n• Ability to work as part of a dynamic team, and with limited supervision.",
+  "posted": "2026-12-07",
+  "expiry": null,
+  "salary": null,
+  "employment_type": null,
+  "location": "SG",
+  "employer": "A*STAR",
+  "sector": "Research institute",
+  "score": 15.5,
+  "focus": [
+   "Molecular biology",
+   "Cell biology"
+  ],
+  "hands_on": "Medium",
+  "immuno_terms": [],
+  "role_family": "Research Associate / Officer",
+  "techniques": [
+   "Cell culture",
+   "Histology / IHC"
+  ],
+  "degree": "Bachelor",
+  "contract": "Not stated",
+  "min_years": null,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-14",
+  "active": true,
+  "last_checked": "2026-12-14",
+  "salary_compare": {
+   "family": "Research Associate / Officer",
+   "n": 11,
+   "p25": 4488,
+   "median": 4650,
+   "p75": 4750,
+   "min": 3500,
+   "max": 7000,
+   "label": "Not stated – typical range shown"
+  },
+  "pros": [
+   "Open to Bachelor holders",
+   "Academic / institute setting: publications and training"
+  ],
+  "cons": [
+   "Salary is not stated in the post"
+  ]
+ },
+ {
   "id": "mcf-78b180ef146c48a7a81847b83f66c090",
   "source": "MyCareersFuture",
   "title": "PCR Laboratory Technician",
@@ -5516,7 +5569,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 142,
-  "views": 849,
+  "views": 852,
   "vacancies": 2,
   "skills": [
    "Release Testing",
@@ -5601,7 +5654,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 146,
-  "views": 915,
+  "views": 921,
   "vacancies": 2,
   "skills": [
    "Release Testing",
@@ -5771,89 +5824,6 @@
   ]
  },
  {
-  "id": "mcf-c3fb2021c0505092343c135b3af12e7e",
-  "source": "MyCareersFuture",
-  "title": "Research Coordinator (Cancer Survivorship and Wellness)",
-  "url": "https://www.mycareersfuture.gov.sg/job/healthcare/research-coordinator-national-cancer-centre-singapore-c3fb2021c0505092343c135b3af12e7e",
-  "api_url": "https://api.mycareersfuture.gov.sg/v2/jobs/c3fb2021c0505092343c135b3af12e7e",
-  "description": "The Department of Cancer Survivorship and Wellness is conducting research projects to improve the health and well-being in cancer survivors. The Research Coordinator will perform a variety of research activities including but not limited to the following:\n Key Responsibilities \n 1.Participant recruitment\n\n• Screen potential participants who are legally able to provide consent according to the inclusion/ exclusion criteria from the study protocol, and identify subjects who may be vulnerable in a special population.\n\n• Obtain informed consent from eligible participants.\n 2. Sample Processing and Logistics\n\n• Collection and processing of biological samples (e.g. Blood or Saliva) \n\n• Maintain proper tracking of samples, updating of inventories and databases for respective studies\n\n• Process patients’ biological samples, including extraction of plasma or serum, as well as nuclei acid extraction from biological samples.\n\n• Coordinate the submission of biological samples to external partners as needed\n\n• Prepare samples to perform analysis with tools including ELISA, Multiplex, or LC/MS\n 3. Research project management\n\n• Ensure compliance with institutional, IRB and regulatory authority requirements for managing all types of clinical research studies.\n\n• Support research study processes, including submissions requirements by both IRB and/ or regulatory authorities, protocol requirements to assess potential challenges of the study, and rationale/ purpose of each essential document filed in the investigator site file.\n\n• Identify and escalate ethical, safety, or regulatory issues in the study conduct to study leadership for timely resolution.\n\n• Support lab and administrative duties in lab operations, e.g. procurement, equipment maintenance, inventories and lab maintenance etc\n\n• Support and maintain safety documentation and compliance of the lab\n\n• Lead and mentor junior staff and students in sample processing, experiments, data analysis, and database updates (Senior Research Coordinator)\n 4. Perform tasks and support all aspects of the research project\n\n• Perform literature reviews when required\n\n• Plan and execute experiments for the assigned studies \n\n• Monitor and document accurate records of experimental data and observations\n\n• Evaluate and interpret collected data for oral presentations and scientific manuscripts \n\n• Report and summarize experimental results and research findings in meetings\n 5. Perform other related duties\n\n• Other ad-hoc duties as assigned\n Key Requirements: \n\n• Bachelor’s/Master of Science degree in related technical discipline (biology, cell biology, biological science, pharmaceutical sciences, biomedical science, biochemistry or molecular biology)\n\n• Experience with wet-lab handling of patient-derived samples\n\n• Strong technical and wet lab skills\n\n• Comfortable with screening and recruiting participants to the study\n\n• Prior experience with obtaining informed consent will be advantageous\n\n• Team player with excellent communication skills and the ability to work independently\n\n• Responsible, diligent, possess initiative to complete tasks and projects assigned\n\n• Highly motivated to learn with a genuine interest in cancer research \n\n• Able to undertake independent research progressively",
-  "posted": "2026-11-25",
-  "original_posted": "2026-10-22",
-  "expiry": "2026-12-25",
-  "salary": {
-   "min": 3650,
-   "max": 5000,
-   "source": "stated on MyCareersFuture"
-  },
-  "employment_type": "Contract, Full Time",
-  "position_level": "Fresh/entry level",
-  "min_years": 1,
-  "applications": 29,
-  "views": 415,
-  "vacancies": 2,
-  "skills": [
-   "Cancer Research",
-   "Informed Consent",
-   "Office Applications",
-   "maintaining quality documentation",
-   "Interpersonal Skills",
-   "Oncology",
-   "ELISA",
-   "Questionnaires",
-   "Specimen Handling",
-   "Cell Biology",
-   "Laboratory Skills",
-   "Multiplexing",
-   "Clinical Documentation",
-   "Regulatory Documentation",
-   "Biomedical Research"
-  ],
-  "categories": [
-   "Healthcare / Pharmaceutical",
-   "Sciences / Laboratory / R&D"
-  ],
-  "location": "NATIONAL CANCER CENTRE SINGAPORE, HOSPITAL BOULEVARD",
-  "district": "D03 Queenstown, Bukit Merah, Tiong Bahru",
-  "employer": "National Cancer Centre Singapore",
-  "sector": "Hospital / healthcare",
-  "score": 14.5,
-  "focus": [
-   "Molecular biology",
-   "Cell biology",
-   "Cancer biology"
-  ],
-  "hands_on": "Medium",
-  "immuno_terms": [],
-  "role_family": "Research Assistant / Technician",
-  "techniques": [
-   "ELISA / immunoassay"
-  ],
-  "degree": "Bachelor",
-  "contract": "Contract, Full Time",
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-14",
-  "active": true,
-  "last_checked": "2026-12-14",
-  "salary_compare": {
-   "family": "Research Assistant / Technician",
-   "n": 23,
-   "p25": 3708,
-   "median": 4325,
-   "p75": 4975,
-   "min": 3000,
-   "max": 5500,
-   "diff_pct": 0,
-   "label": "Around market"
-  },
-  "pros": [
-   "Permanent / full-time role",
-   "Open to Bachelor holders"
-  ],
-  "cons": [
-   "Contract, Full Time – check renewal and grant funding"
-  ]
- },
- {
   "id": "mcf-c3da8b8fcc8e263bd9cef7ecda0bcd0f",
   "source": "MyCareersFuture",
   "title": "Senior Medical Technologist",
@@ -5872,7 +5842,7 @@
   "position_level": "Senior Executive",
   "min_years": 2,
   "applications": 20,
-  "views": 285,
+  "views": 290,
   "vacancies": 1,
   "skills": [
    "Internal Audit Function Management",
@@ -5954,7 +5924,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 0,
-  "views": 19,
+  "views": 24,
   "vacancies": 1,
   "skills": [
    "Scientific Writing and Communication",
@@ -6039,8 +6009,8 @@
   "employment_type": "Full Time",
   "position_level": "Non-executive",
   "min_years": 5,
-  "applications": 4,
-  "views": 54,
+  "applications": 5,
+  "views": 56,
   "vacancies": 1,
   "skills": [
    "Constructability",
@@ -6095,12 +6065,173 @@
   },
   "pros": [
    "Permanent / full-time role",
-   "Low competition so far: 4 applications",
+   "Low competition so far: 5 applications",
    "Open to Diploma holders",
    "Industry setting: often better pay progression"
   ],
   "cons": [
    "Needs about 5+ years of experience"
+  ]
+ },
+ {
+  "id": "singhealth-59890644",
+  "source": "SingHealth Careers",
+  "title": "Research Coordinator (Cancer Survivorship and Wellness)",
+  "url": "https://careers.singhealth.com.sg/NCCS/job/Singapore-Research-Coordinator-%28Cancer-Survivorship-and-Wellness%29-Sing/59890644/",
+  "description": "The Department of Cancer Survivorship and Wellness is conducting research projects to improve the health and well-being in cancer survivors. The candidate will perform a variety of research activities including but not limited to the following. \n\n Key Responsibilities: \n\n 1.Participant recruitment\n\n• Screen potential participants who are legally able to provide consent according to the inclusion/ exclusion criteria from the study protocol, and identify subjects who may be vulnerable in a special population.\n\n• Obtain informed consent from eligible participants.\n\n 2. Sample Processing and Logistics\n\n• Collection and processing of biological samples (e.g. Blood or Saliva) \n\n• Maintain proper tracking of samples, updating of inventories and databases for respective studies\n\n• Process patients’ biological samples, including extraction of plasma or serum, as well as nuclei acid extraction from biological samples.\n\n• Coordinate the submission of biological samples to external partners as needed\n\n• Prepare samples to perform analysis with tools including ELISA, Multiplex, or LC/MS\n\n 3. Research project management\n\n• Ensure compliance with institutional, IRB and regulatory authority requirements for managing all types of clinical research studies.\n\n• Support research study processes, including submissions requirements by both IRB and/ or regulatory authorities, protocol requirements to assess potential challenges of the study, and rationale/ purpose of each essential document filed in the investigator site file.\n\n• Identify and escalate ethical, safety, or regulatory issues in the study conduct to study leadership for timely resolution.\n\n• Support lab and administrative duties in lab operations, e.g. procurement, equipment maintenance, inventories and lab maintenance etc\n\n• Support and maintain safety documentation and compliance of the lab\n\n• Lead and mentor junior staff and students in sample processing, experiments, data analysis, and database updates (Senior Research Officer)\n\n 4. Perform tasks and support all aspects of the research project\n\n• Perform literature reviews when required\n\n• Plan and execute experiments for the assigned studies \n\n• Monitor and document accurate records of experimental data and observations\n\n• Evaluate and interpret collected data for oral presentations and scientific manuscripts \n\n• Report and summarize experimental results and research findings in meetings\n\n 5. Perform other related duties\n\n• Other ad-hoc duties as assigned\n\n Key Requirements: \n\n• Bachelor’s/Master of Science degree in related technical discipline (biology, cell biology, biological science, pharmaceutical sciences, biomedical science, biochemistry or molecular biology)\n\n• Experience with wet-lab handling of patient-derived samples \n\n• Strong technical and wet lab skills\n\n• Team player with excellent communication skills and the ability to work independently\n\n• Responsible, diligent, possess initiative to complete tasks and projects assigned\n\n• Highly motivated to learn with a genuine interest in cancer research \n\n• Able to undertake independent research progressively",
+  "posted": "2026-12-14",
+  "expiry": "2026-12-25",
+  "salary": {
+   "min": 3650,
+   "max": 5000,
+   "source": "stated on MyCareersFuture"
+  },
+  "employment_type": null,
+  "location": "Singapore, Singapore, SG",
+  "employer": "National Cancer Centre Singapore",
+  "sector": "Hospital / healthcare",
+  "score": 14.5,
+  "focus": [
+   "Molecular biology",
+   "Cell biology",
+   "Cancer biology"
+  ],
+  "hands_on": "Medium",
+  "immuno_terms": [],
+  "role_family": "Research Assistant / Technician",
+  "techniques": [
+   "ELISA / immunoassay"
+  ],
+  "degree": "Bachelor",
+  "contract": "Not stated",
+  "min_years": 1,
+  "also_on": [
+   {
+    "source": "MyCareersFuture",
+    "url": "https://www.mycareersfuture.gov.sg/job/healthcare/research-coordinator-national-cancer-centre-singapore-c3fb2021c0505092343c135b3af12e7e"
+   }
+  ],
+  "applications": 32,
+  "views": 419,
+  "skills": [
+   "Cancer Research",
+   "Informed Consent",
+   "Office Applications",
+   "maintaining quality documentation",
+   "Interpersonal Skills",
+   "Oncology",
+   "ELISA",
+   "Questionnaires",
+   "Specimen Handling",
+   "Cell Biology",
+   "Laboratory Skills",
+   "Multiplexing",
+   "Clinical Documentation",
+   "Regulatory Documentation",
+   "Biomedical Research"
+  ],
+  "vacancies": 2,
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "active": true,
+  "last_checked": "2026-12-14",
+  "salary_compare": {
+   "family": "Research Assistant / Technician",
+   "n": 23,
+   "p25": 3708,
+   "median": 4325,
+   "p75": 4975,
+   "min": 3000,
+   "max": 5500,
+   "diff_pct": 0,
+   "label": "Around market"
+  },
+  "pros": [
+   "Open to Bachelor holders"
+  ],
+  "cons": []
+ },
+ {
+  "id": "mcf-c3fb2021c0505092343c135b3af12e7e",
+  "source": "MyCareersFuture",
+  "title": "Research Coordinator (Cancer Survivorship and Wellness)",
+  "url": "https://www.mycareersfuture.gov.sg/job/healthcare/research-coordinator-national-cancer-centre-singapore-c3fb2021c0505092343c135b3af12e7e",
+  "api_url": "https://api.mycareersfuture.gov.sg/v2/jobs/c3fb2021c0505092343c135b3af12e7e",
+  "description": "The Department of Cancer Survivorship and Wellness is conducting research projects to improve the health and well-being in cancer survivors. The Research Coordinator will perform a variety of research activities including but not limited to the following:\n Key Responsibilities \n 1.Participant recruitment\n\n• Screen potential participants who are legally able to provide consent according to the inclusion/ exclusion criteria from the study protocol, and identify subjects who may be vulnerable in a special population.\n\n• Obtain informed consent from eligible participants.\n 2. Sample Processing and Logistics\n\n• Collection and processing of biological samples (e.g. Blood or Saliva) \n\n• Maintain proper tracking of samples, updating of inventories and databases for respective studies\n\n• Process patients’ biological samples, including extraction of plasma or serum, as well as nuclei acid extraction from biological samples.\n\n• Coordinate the submission of biological samples to external partners as needed\n\n• Prepare samples to perform analysis with tools including ELISA, Multiplex, or LC/MS\n 3. Research project management\n\n• Ensure compliance with institutional, IRB and regulatory authority requirements for managing all types of clinical research studies.\n\n• Support research study processes, including submissions requirements by both IRB and/ or regulatory authorities, protocol requirements to assess potential challenges of the study, and rationale/ purpose of each essential document filed in the investigator site file.\n\n• Identify and escalate ethical, safety, or regulatory issues in the study conduct to study leadership for timely resolution.\n\n• Support lab and administrative duties in lab operations, e.g. procurement, equipment maintenance, inventories and lab maintenance etc\n\n• Support and maintain safety documentation and compliance of the lab\n\n• Lead and mentor junior staff and students in sample processing, experiments, data analysis, and database updates (Senior Research Coordinator)\n 4. Perform tasks and support all aspects of the research project\n\n• Perform literature reviews when required\n\n• Plan and execute experiments for the assigned studies \n\n• Monitor and document accurate records of experimental data and observations\n\n• Evaluate and interpret collected data for oral presentations and scientific manuscripts \n\n• Report and summarize experimental results and research findings in meetings\n 5. Perform other related duties\n\n• Other ad-hoc duties as assigned\n Key Requirements: \n\n• Bachelor’s/Master of Science degree in related technical discipline (biology, cell biology, biological science, pharmaceutical sciences, biomedical science, biochemistry or molecular biology)\n\n• Experience with wet-lab handling of patient-derived samples\n\n• Strong technical and wet lab skills\n\n• Comfortable with screening and recruiting participants to the study\n\n• Prior experience with obtaining informed consent will be advantageous\n\n• Team player with excellent communication skills and the ability to work independently\n\n• Responsible, diligent, possess initiative to complete tasks and projects assigned\n\n• Highly motivated to learn with a genuine interest in cancer research \n\n• Able to undertake independent research progressively",
+  "posted": "2026-11-25",
+  "original_posted": "2026-10-22",
+  "expiry": "2026-12-25",
+  "salary": {
+   "min": 3650,
+   "max": 5000,
+   "source": "stated on MyCareersFuture"
+  },
+  "employment_type": "Contract, Full Time",
+  "position_level": "Fresh/entry level",
+  "min_years": 1,
+  "applications": 29,
+  "views": 415,
+  "vacancies": 2,
+  "skills": [
+   "Cancer Research",
+   "Informed Consent",
+   "Office Applications",
+   "maintaining quality documentation",
+   "Interpersonal Skills",
+   "Oncology",
+   "ELISA",
+   "Questionnaires",
+   "Specimen Handling",
+   "Cell Biology",
+   "Laboratory Skills",
+   "Multiplexing",
+   "Clinical Documentation",
+   "Regulatory Documentation",
+   "Biomedical Research"
+  ],
+  "categories": [
+   "Healthcare / Pharmaceutical",
+   "Sciences / Laboratory / R&D"
+  ],
+  "location": "NATIONAL CANCER CENTRE SINGAPORE, HOSPITAL BOULEVARD",
+  "district": "D03 Queenstown, Bukit Merah, Tiong Bahru",
+  "employer": "National Cancer Centre Singapore",
+  "sector": "Hospital / healthcare",
+  "score": 14.5,
+  "focus": [
+   "Molecular biology",
+   "Cell biology",
+   "Cancer biology"
+  ],
+  "hands_on": "Medium",
+  "immuno_terms": [],
+  "role_family": "Research Assistant / Technician",
+  "techniques": [
+   "ELISA / immunoassay"
+  ],
+  "degree": "Bachelor",
+  "contract": "Contract, Full Time",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-14",
+  "active": true,
+  "last_checked": "2026-12-14",
+  "salary_compare": {
+   "family": "Research Assistant / Technician",
+   "n": 23,
+   "p25": 3708,
+   "median": 4325,
+   "p75": 4975,
+   "min": 3000,
+   "max": 5500,
+   "diff_pct": 0,
+   "label": "Around market"
+  },
+  "pros": [
+   "Permanent / full-time role",
+   "Open to Bachelor holders"
+  ],
+  "cons": [
+   "Contract, Full Time – check renewal and grant funding"
   ]
  },
  {
@@ -6173,7 +6304,7 @@
   "position_level": "Senior Executive",
   "min_years": 5,
   "applications": 4,
-  "views": 97,
+  "views": 100,
   "vacancies": 2,
   "skills": [
    "Enquiries From Patients",
@@ -6255,7 +6386,7 @@
   "position_level": "Executive",
   "min_years": 1,
   "applications": 109,
-  "views": 883,
+  "views": 889,
   "vacancies": 2,
   "skills": [
    "Enquiries From Patients",
@@ -6335,8 +6466,8 @@
   "employment_type": "Contract, Permanent",
   "position_level": "Fresh/entry level",
   "min_years": 0,
-  "applications": 4,
-  "views": 105,
+  "applications": 5,
+  "views": 110,
   "vacancies": 10,
   "skills": [
    "Biochemistry",
@@ -6393,7 +6524,7 @@
   },
   "pros": [
    "Permanent / full-time role",
-   "Low competition so far: 4 applications",
+   "Low competition so far: 5 applications",
    "Open to Bachelor holders"
   ],
   "cons": [
@@ -6420,7 +6551,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 2,
-  "views": 56,
+  "views": 59,
   "vacancies": 2,
   "skills": [
    "Deep Learning",
@@ -6499,7 +6630,7 @@
   "position_level": "Junior Executive",
   "min_years": 1,
   "applications": 94,
-  "views": 642,
+  "views": 665,
   "vacancies": 1,
   "skills": [
    "Environmental Monitoring",
@@ -6578,8 +6709,8 @@
   "employment_type": "Full Time",
   "position_level": "Fresh/entry level",
   "min_years": 0,
-  "applications": 11,
-  "views": 163,
+  "applications": 14,
+  "views": 189,
   "vacancies": 1,
   "skills": [
    "Manufacturing Operations Management",
@@ -6639,7 +6770,7 @@
   "pros": [
    "Immunology focus",
    "Permanent / full-time role",
-   "Low competition so far: 11 applications",
+   "Low competition so far: 14 applications",
    "Open to Diploma holders",
    "Industry setting: often better pay progression"
   ],
@@ -6665,8 +6796,8 @@
   "employment_type": "Full Time",
   "position_level": "Executive",
   "min_years": 2,
-  "applications": 11,
-  "views": 170,
+  "applications": 13,
+  "views": 178,
   "vacancies": 2,
   "skills": [
    "Manufacturing Operations Management",
@@ -6726,7 +6857,7 @@
   "pros": [
    "Immunology focus",
    "Permanent / full-time role",
-   "Low competition so far: 11 applications",
+   "Low competition so far: 13 applications",
    "Open to Diploma holders",
    "Industry setting: often better pay progression"
   ],
@@ -6752,8 +6883,8 @@
   "employment_type": "Full Time",
   "position_level": "Senior Executive",
   "min_years": 3,
-  "applications": 8,
-  "views": 69,
+  "applications": 9,
+  "views": 75,
   "vacancies": 1,
   "skills": [
    "Clinical Management",
@@ -6811,11 +6942,62 @@
   "pros": [
    "Immunology focus",
    "Permanent / full-time role",
-   "Low competition so far: 8 applications",
+   "Low competition so far: 9 applications",
    "Industry setting: often better pay progression"
   ],
   "cons": [
    "Pay is about 28% below the median for Other lab role posts",
+   "Little hands-on lab work is mentioned"
+  ]
+ },
+ {
+  "id": "astar-59875344",
+  "source": "A*STAR Careers",
+  "title": "Research Officer, Bioinformatics (Institute for Human Development & Potential A*STAR)",
+  "url": "https://careers.a-star.edu.sg/job/Research-Officer%2C-Bioinformatics-%28Institute-for-Human-Development-&-Potential-ASTAR%29/59875344/",
+  "description": "The A*STAR Institute for Human Development and Potential (A*STAR IHDP) focuses on research to improve and impact the health and well-being of Singaporeans across the life course. IHDP conducts research on developmental cohorts as well as related studies in metabolic health, mental health, environmental nutrition, metabolism, allergy and neurocognition and environmental influences on human development. \n\n Job Description: \n\n The successful candidate will join a collaborative, multidisciplinary team supporting data preprocessing, cleaning, analysis, and machine learning. Projects focus on wearable lifestyle data, cardiovascular diseases, and genetic/molecular epidemiology. This role is well-suited for early-career researchers and fresh graduates seeking hands-on experience in multi-omics data analytics.\n\n Job Responsibilities \n\n• Apply advanced statistical and computational methods to analyse large datasets spanning longitudinal lifestyle markers, genomics, and cardiovascular disease markers.\n\n• Implement effective data management and analysis pipelines across clinical, multi-omics, and wearable data within a hybrid AWS cloud environment.\n\n• Identify patterns, correlations, and predictive insights to assess patient risk stratification and disease progression.\n\n• Contribute to progress reports, presentations, and manuscript preparation.\n\n• Present research findings in conferences.\n\n• Collaborate closely with the wider research team to ensure high-quality, timely project delivery.\n\n Job Requirements \n\n• Bachelor’s or master’s degree in bioinformatics, Biomedical Engineering, Data Science, Statistics, Mathematics, Computer Science, Physics, or a related field.\n\n• 0 to 2 years of experience in related field.\n\n• Prior exposure to statistical modelling using human health cohorts is an advantage.\n\n• Proficiency in Python, R, or related programming languages; familiarity with cloud computing (AWS) and prompt engineering.\n\n• Proactive mindset with a strong drive to learn and implement emerging statistical methods.\n\n• Excellent organizational abilities, sharp attention to detail, and strong interpersonal and communication skills.",
+  "posted": "2026-12-14",
+  "expiry": null,
+  "salary": null,
+  "employment_type": null,
+  "location": "SG",
+  "employer": "A*STAR",
+  "sector": "Research institute",
+  "score": 13.5,
+  "focus": [
+   "Immunology",
+   "Molecular biology"
+  ],
+  "hands_on": "Low",
+  "immuno_terms": [
+   "allerg"
+  ],
+  "role_family": "Research Associate / Officer",
+  "techniques": [],
+  "degree": "Bachelor",
+  "contract": "Not stated",
+  "min_years": 2,
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "active": true,
+  "last_checked": "2026-12-14",
+  "salary_compare": {
+   "family": "Research Associate / Officer",
+   "n": 11,
+   "p25": 4488,
+   "median": 4650,
+   "p75": 4750,
+   "min": 3500,
+   "max": 7000,
+   "label": "Not stated – typical range shown"
+  },
+  "pros": [
+   "Immunology focus",
+   "Open to Bachelor holders",
+   "Academic / institute setting: publications and training"
+  ],
+  "cons": [
+   "Salary is not stated in the post",
    "Little hands-on lab work is mentioned"
   ]
  },
@@ -6890,7 +7072,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 9,
-  "views": 365,
+  "views": 366,
   "vacancies": 5,
   "skills": [
    "Biochemistry",
@@ -6977,7 +7159,7 @@
   "position_level": "Senior Executive",
   "min_years": 5,
   "applications": 7,
-  "views": 128,
+  "views": 130,
   "vacancies": 1,
   "skills": [
    "Applications",
@@ -7057,7 +7239,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 8,
-  "views": 117,
+  "views": 118,
   "vacancies": 1,
   "skills": [
    "Biochemistry",
@@ -7141,7 +7323,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 3,
-  "views": 131,
+  "views": 134,
   "vacancies": 1,
   "skills": [
    "Biochemistry",
@@ -7225,7 +7407,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 0,
   "applications": 120,
-  "views": 896,
+  "views": 904,
   "vacancies": 1,
   "skills": [
    "GMP Environment",
@@ -7310,7 +7492,7 @@
   "position_level": "Non-executive",
   "min_years": 1,
   "applications": 11,
-  "views": 363,
+  "views": 365,
   "vacancies": 2,
   "skills": [
    "Communication",
@@ -7390,7 +7572,7 @@
   "position_level": "Non-executive",
   "min_years": 1,
   "applications": 3,
-  "views": 118,
+  "views": 120,
   "vacancies": 2,
   "skills": [
    "Microsoft Office",
@@ -7471,7 +7653,7 @@
   "position_level": "Professional",
   "min_years": 5,
   "applications": 3,
-  "views": 158,
+  "views": 166,
   "vacancies": 1,
   "skills": [
    "Requirement Specification",
@@ -7538,84 +7720,6 @@
   ]
  },
  {
-  "id": "mcf-721dde15bba9e3779d05345dcf13edc1",
-  "source": "MyCareersFuture",
-  "title": "Research Assistant in Mid-size Molecule Chemistry Unit",
-  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-assistant-mid-size-molecule-chemistry-unit-chugai-pharmabody-research-721dde15bba9e3779d05345dcf13edc1",
-  "api_url": "https://api.mycareersfuture.gov.sg/v2/jobs/721dde15bba9e3779d05345dcf13edc1",
-  "description": "Overview \n CPR is seeking a motivated Research Assistant with a strong interest in small and Mid-Size molecule research. This position offers the opportunity to contribute to drug discovery through compound and peptide synthesis, purification and analytical activities.\n Key Responsibilities \n\n• Perform peptide synthesis using solid-phase and liquid-phase synthesis methods. \n\n• Conduct compound synthesis, including amino acids, nucleotide derivatives and tool compounds. \n\n• Perform peptide purification using preparative LC.\n\n• Conduct peptide and small-molecule analysis using techniques such as LCMS, UPLC and NMR. \n\n• Support general laboratory management and daily laboratory operations.\n Requirements \n\n• Degree in Organic Chemistry, MedicinalChemistry, Biochemistry, Chemical Biology, or a related discipline with 0 – 2years of relevant work experience.\n\n• Fresh graduates arewelcome to apply.\n\n• Demonstrated hands-on experience inorganic synthesis in at least one of the following: small molecules, mid-size molecules, DNA, or RNA.\n\n• Familiar with basic laboratory procedures.\n Preferred Requirements \n\n• Experience in:\n- Solid phase synthesis.\n- Medicinal chemistry.\n- Analysis of small molecules or mid-size molecules.\n Interested applicants are invited to email their detailed resume, as well as their qualifications, availability, current and expected salary to: recruitment@chugai-pharmabody.com \n For more information regarding our Company, you may refer to our website at: http://chugai-pharmabody.com/ \n We regret that only short-listed candidates will be notified",
-  "posted": "2026-12-01",
-  "original_posted": "2026-12-01",
-  "expiry": "2026-12-31",
-  "salary": {
-   "min": 3600,
-   "max": 4000,
-   "source": "stated on MyCareersFuture"
-  },
-  "employment_type": "Permanent, Full Time",
-  "position_level": "Fresh/entry level",
-  "min_years": 0,
-  "applications": 6,
-  "views": 124,
-  "vacancies": 1,
-  "skills": [
-   "NMR",
-   "Peptides",
-   "Solid-Phase Peptide Synthesis",
-   "DNA",
-   "Protein Purification",
-   "Laboratory Management",
-   "LCMS",
-   "Small Molecules",
-   "Medicinal Chemistry",
-   "Chemical Synthesis",
-   "Organic Chemistry",
-   "Laboratory Procedures",
-   "RNA",
-   "Nucleotide"
-  ],
-  "categories": [
-   "Sciences / Laboratory / R&D"
-  ],
-  "location": "GENEO, SCIENCE PARK DRIVE",
-  "district": "D05 Pasir Panjang, Hong Leong Garden, Clementi New Town",
-  "employer": "Chugai Pharmabody Research Pte. Ltd.",
-  "sector": "Research institute",
-  "score": 13.0,
-  "focus": [
-   "General life science"
-  ],
-  "hands_on": "Medium",
-  "immuno_terms": [],
-  "role_family": "Research Assistant / Technician",
-  "techniques": [],
-  "degree": "Not stated",
-  "contract": "Permanent, Full Time",
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-14",
-  "active": true,
-  "last_checked": "2026-12-14",
-  "salary_compare": {
-   "family": "Research Assistant / Technician",
-   "n": 23,
-   "p25": 3708,
-   "median": 4325,
-   "p75": 4975,
-   "min": 3000,
-   "max": 5500,
-   "diff_pct": -12,
-   "label": "Below market"
-  },
-  "pros": [
-   "Permanent / full-time role",
-   "Low competition so far: 6 applications",
-   "Academic / institute setting: publications and training"
-  ],
-  "cons": [
-   "Pay is about 12% below the median for Research Assistant / Technician posts"
-  ]
- },
- {
   "id": "mcf-10940a6955036fcc6be81e3e81c1929b",
   "source": "MyCareersFuture",
   "title": "MSAT Specialist",
@@ -7634,7 +7738,7 @@
   "position_level": "Junior Executive",
   "min_years": 1,
   "applications": 33,
-  "views": 349,
+  "views": 370,
   "vacancies": 2,
   "skills": [
    "CGMP manufacturing",
@@ -7714,7 +7818,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 64,
-  "views": 564,
+  "views": 575,
   "vacancies": 1,
   "skills": [
    "Troubleshooting",
@@ -7872,12 +7976,90 @@
   ]
  },
  {
+  "id": "mcf-721dde15bba9e3779d05345dcf13edc1",
+  "source": "MyCareersFuture",
+  "title": "Research Assistant in Mid-size Molecule Chemistry Unit",
+  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-assistant-mid-size-molecule-chemistry-unit-chugai-pharmabody-research-721dde15bba9e3779d05345dcf13edc1",
+  "api_url": "https://api.mycareersfuture.gov.sg/v2/jobs/721dde15bba9e3779d05345dcf13edc1",
+  "description": "Overview \n CPR is seeking a motivated Research Assistant with a strong interest in small and Mid-Size molecule research. This position offers the opportunity to contribute to drug discovery through compound and peptide synthesis, purification and analytical activities.\n Key Responsibilities \n\n• Perform peptide synthesis using solid-phase and liquid-phase synthesis methods. \n\n• Conduct compound synthesis, including amino acids, nucleotide derivatives and tool compounds. \n\n• Perform peptide purification using preparative LC.\n\n• Conduct peptide and small-molecule analysis using techniques such as LCMS, UPLC and NMR. \n\n• Support general laboratory management and daily laboratory operations.\n Requirements \n\n• Degree in Organic Chemistry, MedicinalChemistry, Biochemistry, Chemical Biology, or a related discipline with 0 – 2years of relevant work experience.\n\n• Fresh graduates arewelcome to apply.\n\n• Demonstrated hands-on experience inorganic synthesis in at least one of the following: small molecules, mid-size molecules, DNA, or RNA.\n\n• Familiar with basic laboratory procedures.\n Preferred Requirements \n\n• Experience in:\n- Solid phase synthesis.\n- Medicinal chemistry.\n- Analysis of small molecules or mid-size molecules.\n Interested applicants are invited to email their detailed resume, as well as their qualifications, availability, current and expected salary to: recruitment@chugai-pharmabody.com \n For more information regarding our Company, you may refer to our website at: http://chugai-pharmabody.com/ \n We regret that only short-listed candidates will be notified",
+  "posted": "2026-12-01",
+  "original_posted": "2026-12-01",
+  "expiry": "2026-12-31",
+  "salary": {
+   "min": 3600,
+   "max": 4000,
+   "source": "stated on MyCareersFuture"
+  },
+  "employment_type": "Permanent, Full Time",
+  "position_level": "Fresh/entry level",
+  "min_years": 0,
+  "applications": 6,
+  "views": 124,
+  "vacancies": 1,
+  "skills": [
+   "NMR",
+   "Peptides",
+   "Solid-Phase Peptide Synthesis",
+   "DNA",
+   "Protein Purification",
+   "Laboratory Management",
+   "LCMS",
+   "Small Molecules",
+   "Medicinal Chemistry",
+   "Chemical Synthesis",
+   "Organic Chemistry",
+   "Laboratory Procedures",
+   "RNA",
+   "Nucleotide"
+  ],
+  "categories": [
+   "Sciences / Laboratory / R&D"
+  ],
+  "location": "GENEO, SCIENCE PARK DRIVE",
+  "district": "D05 Pasir Panjang, Hong Leong Garden, Clementi New Town",
+  "employer": "Chugai Pharmabody Research Pte. Ltd.",
+  "sector": "Research institute",
+  "score": 13.0,
+  "focus": [
+   "General life science"
+  ],
+  "hands_on": "Medium",
+  "immuno_terms": [],
+  "role_family": "Research Assistant / Technician",
+  "techniques": [],
+  "degree": "Not stated",
+  "contract": "Permanent, Full Time",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-14",
+  "active": true,
+  "last_checked": "2026-12-14",
+  "salary_compare": {
+   "family": "Research Assistant / Technician",
+   "n": 23,
+   "p25": 3708,
+   "median": 4325,
+   "p75": 4975,
+   "min": 3000,
+   "max": 5500,
+   "diff_pct": -12,
+   "label": "Below market"
+  },
+  "pros": [
+   "Permanent / full-time role",
+   "Low competition so far: 6 applications",
+   "Academic / institute setting: publications and training"
+  ],
+  "cons": [
+   "Pay is about 12% below the median for Research Assistant / Technician posts"
+  ]
+ },
+ {
   "id": "astar-59874344",
   "source": "A*STAR Careers",
   "title": "Data & Digital Operations Lead",
   "url": "https://careers.a-star.edu.sg/job/Data-&-Digital-Operations-Lead/59874344/",
   "description": "About NATi \n\n The Nucleic Acid Therapeutics Initiative (NATi), hosted by A*STAR, is Singapore’s national platform dedicated to advancing RNA-based medicines and revolutionizing drug and vaccine development. NATi’s mission is to establish Singapore as a globally recognized hub of excellence in nucleic acid therapeutics research, clinical translation, and commercialization.\n\n NATi focuses on key RNA modalities such as antisense oligonucleotides (ASOs), small interfering RNA (siRNA), and messenger RNA (mRNA). To drive this vision, NATi is building a biotech-like translational engine focused on asset and technology development spanning discovery to clinical development.\n\n Joining NATi offers a rare opportunity to build and scale the data and digital capabilities that support a national R&D platform. We are looking for individuals who thrive in dynamic environments, enjoy creating solutions from the ground up, and are motivated by the opportunity to enable world-class science through technology, data and innovation.\n\n Position Overview \n\n Help build the data and digital foundations of Singapore’s national platform for RNA medicines. Working closely with NATi senior management, the Data & Digital Operations Lead supports scientists, keeps data secure and compliant, and helps teams work more productively. The position is fully hands-on.\n\n The role suits people who enjoy variety and learning new skills, while building deep expertise in a few areas. The ideal candidate can redesign a workflow, put the fix in place, and explain the change clearly. A baseline understanding of the science is enough to work well with scientists. On joining, practical skills matter more than knowledge of compliance rules.\n\n The first priorities are the electronic laboratory notebook, the flow of scientific data from laboratory equipment, and supercomputing access. From the start, the role follows existing data controls and raises risks early. Over time, with support from central legal, data protection, and IT security teams, the role will lead data compliance and data sharing with collaborators.\n\n Key Responsibilities \n\n 1. R&D Support: Data Platforms & Computing \n\n• Own NATi’s electronic laboratory notebook (ELN), currently Benchling, as the expert administrator, managing users, access rights, data structures, and templates.\n\n• Keep the ELN secure and reliable, work with scientists to improve the system, and train users, with a lead user in each team.\n\n• Own the flow of scientific data from laboratory equipment and computers into NATi’s data systems, resolving issues with scientists, vendors, and central IT.\n\n• Work with scientists to map their computing needs, recommend options, and set up the chosen solutions with central IT, supercomputing providers, and vendors.\n\n• Oversee scientists’ access to supercomputing, cloud resources, and scientific software, risk-assessing and whitelisting new software with central IT.\n\n• Manage procurement, budgets, and vendors for data platforms, computing, and digital tools.\n\n 2. Data Compliance & Data Sharing with Collaborators \n\n• Follow existing data controls, and identify and raise risks in scientific and corporate data.\n\n• Help review how scientific data is handled, fix the most important gaps with central legal and IT teams, and work with scientists on how their data is cleaned and organised.\n\n• Organise how corporate data is stored and accessed, keeping corporate and scientific data separate on shared systems such as SharePoint while keeping those systems easy to use.\n\n• Propose data rules for NATi senior management’s approval, help staff and vendors apply the rules, and coordinate responses to data incidents through central channels.\n\n• Over time, lead NATi’s data compliance work and data sharing with collaborators, making sure collaborators are limited to legally agreed access.\n\n 3. Digital Productivity \n\n• Understand how teams work and choose the right digital tools, from AI to corporate software, risk-assessing and whitelisting new software with central IT.\n\n• Deliver improvements and automation where useful and practical, with compliance built in, and contribute to other projects as NATi’s needs change.\n\n• Help colleagues use digital tools well, including AI, through workshops and drop-in support, and share ideas with central teams.\n\n What Success Looks Like in Year One \n\n• The ELN runs reliably, users are trained, and administrator training is complete.\n\n• Scientific data flows reliably from laboratory equipment into NATi’s data systems.\n\n• Scientists’ computing needs are mapped, and supercomputing access is in place.\n\n• Key risks in data workflows are identified, raised, and addressed with central teams.\n\n Qualifications & Professional Attributes \n\n Minimum Requirements \n\n• Degree with 4+ years, or diploma with 6+ years, of relevant experience in laboratory data systems, R&D data, IT support for scientists, or digital operations.\n\n• Familiarity with R&D settings, how scientists use data, and the risks involved.\n\n• Experience administering an ELN or similar platform, and readiness to train on Benchling.\n\n• Experience coordinating computing support for scientists with IT teams and vendors, and a working knowledge of cybersecurity and software risk assessment.\n\n• Track record of redesigning workflows and using AI tools responsibly.\n\n• Sound judgement in weighing issues, knowing when to escalate, and recommending action.\n\n• Ability to understand colleagues’ needs and choose the right tools, with communication skills shown through workshops and change management.\n\n• Proven ability to work independently and proactively in a small, fast-moving team.\n\n Desirable Experience \n\n• Experience administering Benchling.\n\n• Knowledge of Singapore’s data protection and human research rules, such as the Personal Data Protection Act and Human Biomedical Research Act.\n\n• Experience sharing data with collaborators or supporting scientists on supercomputing.\n\n• Experience in public-sector procurement and workflow automation.\n\n• Track record of leading organisation-wide change and data compliance reviews.\n\n Candidates who meet the minimum requirements do not need all the desirable experience. We value hands-on ability, sound judgement, and a track record of taking ownership. Other skills can be built on the job and through training, as priorities and resources allow.\n\n Growing Local Talent & Competitive Compensation \n\n NATi is building a strong local team to grow Singapore’s capabilities in RNA medicines. We especially welcome applications from Singapore Citizens and Permanent Residents, including those returning from overseas. The role is mainly on-site at Biopolis and Science Park, with competitive pay and benefits and approved training relevant to the role. Join us in making Singapore a world-class hub for RNA medicines.",
-  "posted": "2026-11-15",
+  "posted": "2026-12-14",
   "expiry": null,
   "salary": null,
   "employment_type": null,
@@ -7957,8 +8139,8 @@
     "url": "https://www.mycareersfuture.gov.sg/job/healthcare/research-technologist-national-cancer-centre-singapore-f017aafcb8507cdf5c7b1dd2c40c9ae5"
    }
   ],
-  "applications": 28,
-  "views": 158,
+  "applications": 29,
+  "views": 168,
   "skills": [
    "Genomics",
    "Cell",
@@ -8018,7 +8200,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 0,
   "applications": 1,
-  "views": 57,
+  "views": 58,
   "vacancies": 1,
   "skills": [
    "Spirometry",
@@ -8079,6 +8261,56 @@
    "Pay is about 100% below the median for Lab Technologist / Executive posts",
    "Little hands-on lab work is mentioned",
    "Contract – check renewal and grant funding"
+  ]
+ },
+ {
+  "id": "astar-59875044",
+  "source": "A*STAR Careers",
+  "title": "Senior Research Officer II (Institute for Human Development & Potential A*STAR)",
+  "url": "https://careers.a-star.edu.sg/job/Senior-Research-Officer-II-%28Institute-for-Human-Development-&-Potential-ASTAR%29/59875044/",
+  "description": "The A*STAR Institute for Human Development and Potential (A*STAR IHDP) focuses on research to improve and impact the health and well-being of Singaporeans across the life course. IHDP conducts research on developmental cohorts as well as related studies in metabolic health, mental health, environmental nutrition, metabolism, allergy and neurocognition and environmental influences on human development. \n\n Job Description \n\n The A*STAR Institute for Human Development and Potential (IHDP) is seeking a highly motivated Project Manager to lead end-to-end project planning, coordination and successful delivery of research initiatives. The successful candidate will also contribute towards governance matters in the Project Management Office (PMO) and continuous improvement of project management processes. Other responsibilities and duties include managing multi-stakeholder projects from project initiation to completion, and driving project management process and tools optimisation to strengthen project management practices, quality and reporting across IHDP. \n\n Key Responsibilities \n\n• Lead and manage the full life cycle of R&D projects, from project initiation to completion. This includes working with the scientific team to ensure successful delivery of project scope and deliverables while proactively managing project risk, issues, quality, scope, schedule, and budget. \n\n• Partner with internal and external stakeholders to establish communication plans, plan project schedules and establish clear project deliverables and milestones. \n\n• Track project tasks, milestones, monitor project risks, resource and budget utilisation to ensure the smooth execution of the research project. \n\n• Prepare, analyse and present project progress reports to support PI and stakeholders review and decision-making. \n\n• Manage project change control and delivery interventions to keep projects on track and achieve project outcomes. \n\n• Manage engagement channels to raise awareness of project management practices and compliance. \n\n• Compile and maintain project management dashboards and governance reporting for leadership decision making. Manage project billings and budget projections. \n\n• Establish project lifecycle management procedures and best practices to ensure project teams maintain discipline needed to successfully complete their projects. \n\n• Any ad-hoc duties as assigned by reporting officer. \n\n Requirements \n\n• Bachelor or Master’s degree in Business, Life Sciences, or a related discipline. \n\n• A minimum of 5 years of project management experience in a related field (R&D, research projects), with a good level of understanding of translational research programmes. \n\n• Proven track record of successful project execution and demonstrated capabilities in planning, risk management, status reporting, budget tracking, stakeholder management, and resource management. \n\n• Prior experience in engaging multiple stakeholders across internal teams and external partners. \n\n• Strong problem-solving mindset with ability to navigate operational challenges. \n\n• Excellent organisational skills and attention to detail with the ability to prioritise project deliverables and prepare progress reports for reporting. \n\n• Effective communicator with good interpersonal skills and a proactive team player. \n\n• Good business acumen, driven to deliver project requirements and balance practicality to meet project deadlines and stakeholder needs. \n\n• PMP (or equivalent) certification is an advantage. \n\n• Knowledge of local research landscape and biomedical ethics regulations is an advantage.",
+  "posted": "2026-12-14",
+  "expiry": null,
+  "salary": null,
+  "employment_type": null,
+  "location": "SG",
+  "employer": "A*STAR",
+  "sector": "Research institute",
+  "score": 12.0,
+  "focus": [
+   "Immunology"
+  ],
+  "hands_on": "Low",
+  "immuno_terms": [
+   "allerg"
+  ],
+  "role_family": "Research Associate / Officer",
+  "techniques": [],
+  "degree": "Bachelor",
+  "contract": "Not stated",
+  "min_years": null,
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "active": true,
+  "last_checked": "2026-12-14",
+  "salary_compare": {
+   "family": "Research Associate / Officer",
+   "n": 11,
+   "p25": 4488,
+   "median": 4650,
+   "p75": 4750,
+   "min": 3500,
+   "max": 7000,
+   "label": "Not stated – typical range shown"
+  },
+  "pros": [
+   "Immunology focus",
+   "Open to Bachelor holders",
+   "Academic / institute setting: publications and training"
+  ],
+  "cons": [
+   "Salary is not stated in the post",
+   "Little hands-on lab work is mentioned"
   ]
  },
  {
