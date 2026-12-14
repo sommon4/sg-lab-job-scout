@@ -1,69 +1,23 @@
 {
- "updated": "2026-12-14T18:42+08:00",
- "today": "2026-12-14",
+ "updated": "2026-12-15T05:30+08:00",
+ "today": "2026-12-15",
  "counts": {
-  "active": 118,
-  "new_today": 4,
-  "closed_today": 0,
+  "active": 115,
+  "new_today": 0,
+  "closed_today": 3,
   "tracked": 123,
   "ai_enriched_this_run": 0
  },
- "new_ids": [
-  "astar-59875344",
-  "astar-59892644",
-  "astar-59875044",
-  "singhealth-59890644"
+ "new_ids": [],
+ "closed_ids": [
+  "mcf-77c9d20c644451131888614cbaa8e7f6",
+  "mcf-10940a6955036fcc6be81e3e81c1929b",
+  "ntu-R00026332"
  ],
- "closed_ids": [],
  "news": [
   {
    "type": "summary",
-   "text": "4 new job(s) today, 0 closed, 118 open in total."
-  },
-  {
-   "type": "new",
-   "id": "astar-59892644",
-   "text": "NEW: Research Officer (RP Lab), IMCB – A*STAR"
-  },
-  {
-   "type": "new",
-   "id": "singhealth-59890644",
-   "text": "NEW: Research Coordinator (Cancer Survivorship and Wellness) – National Cancer Centre Singapore"
-  },
-  {
-   "type": "new",
-   "id": "astar-59875344",
-   "text": "NEW: Research Officer, Bioinformatics (Institute for Human Development & Potential A*STAR) – A*STAR"
-  },
-  {
-   "type": "new",
-   "id": "astar-59875044",
-   "text": "NEW: Senior Research Officer II (Institute for Human Development & Potential A*STAR) – A*STAR"
-  },
-  {
-   "type": "immuno",
-   "id": "astar-59875344",
-   "text": "Immunology: Research Officer, Bioinformatics (Institute for Human Development & Potential A*STAR) – A*STAR"
-  },
-  {
-   "type": "immuno",
-   "id": "astar-59875044",
-   "text": "Immunology: Senior Research Officer II (Institute for Human Development & Potential A*STAR) – A*STAR"
-  },
-  {
-   "type": "closing",
-   "id": "mcf-77c9d20c644451131888614cbaa8e7f6",
-   "text": "Closing 2026-12-14: Research Engineer I (Biomedical Engineering / Life Sciences) – NTU"
-  },
-  {
-   "type": "closing",
-   "id": "mcf-10940a6955036fcc6be81e3e81c1929b",
-   "text": "Closing 2026-12-14: MSAT Specialist – Astrazeneca Pharmaceuticals Singapore Pte. Limited"
-  },
-  {
-   "type": "closing",
-   "id": "ntu-R00026332",
-   "text": "Closing 2026-12-14: Research Engineer I (Biomedical Engineering / Life Sciences) – NTU"
+   "text": "0 new job(s) today, 3 closed, 115 open in total."
   },
   {
    "type": "closing",
@@ -74,13 +28,28 @@
    "type": "closing",
    "id": "mcf-f35acd6cd6077e2bea977014d97bb479",
    "text": "Closing 2026-12-16: Biosensors Research Engineer – Imperial Research And Innovation Singapore Ltd."
+  },
+  {
+   "type": "closing",
+   "id": "mcf-464bab301683e8f46d2d4a92cc71e4cc",
+   "text": "Closing 2026-12-17: Research Assistant (Single-molecule biophysics) – NTU"
+  },
+  {
+   "type": "closing",
+   "id": "mcf-3da117bf6a3451a73cbcce4b6a352fe2",
+   "text": "Closing 2026-12-17: Medical Technologist cum Phlebotomist – Innoquest Diagnostics Pte. Ltd."
+  },
+  {
+   "type": "closing",
+   "id": "mcf-cf5bafd8bfb12fcfc8a60ae447839f7b",
+   "text": "Closing 2026-12-18: Medical Laboratory Technician (NGS) I/II – Gene Solutions Sgp Pte. Ltd."
   }
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 664,
+   "fetched": 647,
    "status": "ok",
-   "kept": 59
+   "kept": 57
   },
   "NUS Careers": {
    "fetched": 126,
@@ -88,17 +57,17 @@
    "kept": 14
   },
   "A*STAR Careers": {
-   "fetched": 111,
+   "fetched": 109,
    "status": "ok",
    "kept": 17
   },
   "SingHealth Careers": {
-   "fetched": 142,
+   "fetched": 144,
    "status": "ok",
    "kept": 9
   },
   "NHG Health Careers": {
-   "fetched": 129,
+   "fetched": 130,
    "status": "ok",
    "kept": 11
   },
@@ -108,8 +77,8 @@
   }
  },
  "removed_for_degree": {
-  "postdoc / research fellow title": 42,
-  "PhD required": 37
+  "postdoc / research fellow title": 41,
+  "PhD required": 36
  },
  "benchmarks": {
   "Research Assistant / Technician": {
@@ -121,10 +90,10 @@
    "max": 5500
   },
   "Lab Technologist / Executive": {
-   "n": 19,
-   "p25": 3075,
+   "n": 20,
+   "p25": 2775,
    "median": 3750,
-   "p75": 4850,
+   "p75": 4775,
    "min": 12,
    "max": 5550
   },
@@ -169,7 +138,7 @@
    "max": 7000
   }
  },
- "salary_pool_size": 119,
+ "salary_pool_size": 120,
  "quick_links": [
   {
    "name": "LinkedIn: immunology Singapore",
@@ -216,14 +185,14 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 267,
+ "run_seconds": 249,
  "log": [
-  "Run started 2026-12-14T18:42+08:00 SGT",
-  "MyCareersFuture: 664 unique postings from 30 searches",
+  "Run started 2026-12-15T05:30+08:00 SGT",
+  "MyCareersFuture: 647 unique postings from 30 searches",
   "NUS Careers: 126 unique postings",
-  "A*STAR Careers: 111 unique postings",
-  "SingHealth Careers: 142 unique postings",
-  "NHG Health Careers: 129 unique postings",
+  "A*STAR Careers: 109 unique postings",
+  "SingHealth Careers: 144 unique postings",
+  "NHG Health Careers: 130 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
  "ai_enabled": false
