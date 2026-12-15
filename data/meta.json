@@ -1,23 +1,43 @@
 {
- "updated": "2026-12-15T05:30+08:00",
- "today": "2026-12-15",
+ "updated": "2026-12-16T00:45+08:00",
+ "today": "2026-12-16",
  "counts": {
-  "active": 115,
-  "new_today": 0,
-  "closed_today": 3,
-  "tracked": 123,
+  "active": 118,
+  "new_today": 3,
+  "closed_today": 0,
+  "tracked": 126,
   "ai_enriched_this_run": 0
  },
- "new_ids": [],
- "closed_ids": [
-  "mcf-77c9d20c644451131888614cbaa8e7f6",
-  "mcf-10940a6955036fcc6be81e3e81c1929b",
-  "ntu-R00026332"
+ "new_ids": [
+  "mcf-1f855d3a2c95df13db4afd1226d30561",
+  "mcf-6c314552c8ff499a08e5c1e2e69a81a3",
+  "mcf-9fc0636f52b9a77d3165a940ef4bcc39"
  ],
+ "closed_ids": [],
  "news": [
   {
    "type": "summary",
-   "text": "0 new job(s) today, 3 closed, 115 open in total."
+   "text": "3 new job(s) today, 0 closed, 118 open in total."
+  },
+  {
+   "type": "new",
+   "id": "mcf-6c314552c8ff499a08e5c1e2e69a81a3",
+   "text": "NEW: Research Assistant (Senior) – NUS"
+  },
+  {
+   "type": "new",
+   "id": "mcf-1f855d3a2c95df13db4afd1226d30561",
+   "text": "NEW: Lab Technologist – Auristone Pte. Ltd."
+  },
+  {
+   "type": "new",
+   "id": "mcf-9fc0636f52b9a77d3165a940ef4bcc39",
+   "text": "NEW: Laboratory Manager – Orion Project Services Pte. Ltd."
+  },
+  {
+   "type": "immuno",
+   "id": "mcf-6c314552c8ff499a08e5c1e2e69a81a3",
+   "text": "Immunology: Research Assistant (Senior) – NUS"
   },
   {
    "type": "closing",
@@ -47,27 +67,27 @@
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 647,
+   "fetched": 682,
    "status": "ok",
-   "kept": 57
+   "kept": 60
   },
   "NUS Careers": {
-   "fetched": 126,
+   "fetched": 125,
    "status": "ok",
    "kept": 14
   },
   "A*STAR Careers": {
-   "fetched": 109,
+   "fetched": 116,
    "status": "ok",
    "kept": 17
   },
   "SingHealth Careers": {
-   "fetched": 144,
+   "fetched": 145,
    "status": "ok",
    "kept": 9
   },
   "NHG Health Careers": {
-   "fetched": 130,
+   "fetched": 123,
    "status": "ok",
    "kept": 11
   },
@@ -77,23 +97,23 @@
   }
  },
  "removed_for_degree": {
-  "postdoc / research fellow title": 41,
-  "PhD required": 36
+  "postdoc / research fellow title": 43,
+  "PhD required": 37
  },
  "benchmarks": {
   "Research Assistant / Technician": {
-   "n": 23,
-   "p25": 3708,
-   "median": 4325,
-   "p75": 4975,
+   "n": 24,
+   "p25": 3711,
+   "median": 4412,
+   "p75": 4962,
    "min": 3000,
    "max": 5500
   },
   "Lab Technologist / Executive": {
-   "n": 20,
-   "p25": 2775,
+   "n": 21,
+   "p25": 3000,
    "median": 3750,
-   "p75": 4775,
+   "p75": 4700,
    "min": 12,
    "max": 5550
   },
@@ -106,19 +126,19 @@
    "max": 11850
   },
   "Other lab role": {
-   "n": 43,
-   "p25": 4025,
+   "n": 45,
+   "p25": 4050,
    "median": 5000,
-   "p75": 6750,
+   "p75": 7000,
    "min": 2600,
    "max": 18250
   },
   "Lab / Research Manager": {
-   "n": 4,
-   "p25": 7250,
-   "median": 8000,
-   "p75": 9975,
-   "min": 6500,
+   "n": 5,
+   "p25": 6500,
+   "median": 7500,
+   "p75": 8500,
+   "min": 4000,
    "max": 14400
   },
   "Senior / Principal Scientist": {
@@ -138,7 +158,7 @@
    "max": 7000
   }
  },
- "salary_pool_size": 120,
+ "salary_pool_size": 125,
  "quick_links": [
   {
    "name": "LinkedIn: immunology Singapore",
@@ -185,14 +205,14 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 249,
+ "run_seconds": 246,
  "log": [
-  "Run started 2026-12-15T05:30+08:00 SGT",
-  "MyCareersFuture: 647 unique postings from 30 searches",
-  "NUS Careers: 126 unique postings",
-  "A*STAR Careers: 109 unique postings",
-  "SingHealth Careers: 144 unique postings",
-  "NHG Health Careers: 130 unique postings",
+  "Run started 2026-12-16T00:45+08:00 SGT",
+  "MyCareersFuture: 682 unique postings from 30 searches",
+  "NUS Careers: 125 unique postings",
+  "A*STAR Careers: 116 unique postings",
+  "SingHealth Careers: 145 unique postings",
+  "NHG Health Careers: 123 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
  "ai_enabled": false
