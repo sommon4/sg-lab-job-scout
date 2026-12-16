@@ -1,69 +1,19 @@
 {
- "updated": "2026-12-16T18:11+08:00",
+ "updated": "2026-12-16T23:36+08:00",
  "today": "2026-12-16",
  "counts": {
   "active": 123,
-  "new_today": 5,
+  "new_today": 0,
   "closed_today": 0,
   "tracked": 131,
   "ai_enriched_this_run": 0
  },
- "new_ids": [
-  "nus-59921044",
-  "nus-61600944",
-  "astar-62381544",
-  "astar-62381744",
-  "astar-62381844"
- ],
+ "new_ids": [],
  "closed_ids": [],
  "news": [
   {
    "type": "summary",
-   "text": "5 new job(s) today, 0 closed, 123 open in total."
-  },
-  {
-   "type": "summary",
-   "text": "MyCareersFuture did not answer today – its jobs are shown from the last good run."
-  },
-  {
-   "type": "new",
-   "id": "astar-62381544",
-   "text": "NEW: Associate Scientist, Bioconjugation, Targeted RNA Delivery and Compound Management – A*STAR"
-  },
-  {
-   "type": "new",
-   "id": "astar-62381744",
-   "text": "NEW: Associate Scientist, RNA Analytical Development, Laboratory Management and Equipment Maintenance – A*STAR"
-  },
-  {
-   "type": "new",
-   "id": "nus-59921044",
-   "text": "NEW: Research Assistant (Cancer Science Institute of Singapore, Dr Lee Seungjae's lab) – NUS"
-  },
-  {
-   "type": "new",
-   "id": "nus-61600944",
-   "text": "NEW: Research Assistant (Cancer Science Institute of Singapore, Dr Zhang Yifan's lab) – NUS"
-  },
-  {
-   "type": "new",
-   "id": "astar-62381844",
-   "text": "NEW: Associate Scientist, Computational Oligonucleotide Design, Competitive Intelligence and Patent Evalu – A*STAR"
-  },
-  {
-   "type": "immuno",
-   "id": "astar-62381544",
-   "text": "Immunology: Associate Scientist, Bioconjugation, Targeted RNA Delivery and Compound Management – A*STAR"
-  },
-  {
-   "type": "immuno",
-   "id": "astar-62381744",
-   "text": "Immunology: Associate Scientist, RNA Analytical Development, Laboratory Management and Equipment Maintenance – A*STAR"
-  },
-  {
-   "type": "immuno",
-   "id": "astar-62381844",
-   "text": "Immunology: Associate Scientist, Computational Oligonucleotide Design, Competitive Intelligence and Patent Evalu – A*STAR"
+   "text": "0 new job(s) today, 0 closed, 123 open in total."
   },
   {
    "type": "closing",
@@ -93,8 +43,9 @@
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 0,
-   "status": "down"
+   "fetched": 690,
+   "status": "ok",
+   "kept": 59
   },
   "NUS Careers": {
    "fetched": 128,
@@ -102,7 +53,7 @@
    "kept": 16
   },
   "A*STAR Careers": {
-   "fetched": 115,
+   "fetched": 117,
    "status": "ok",
    "kept": 20
   },
@@ -112,7 +63,7 @@
    "kept": 9
   },
   "NHG Health Careers": {
-   "fetched": 124,
+   "fetched": 123,
    "status": "ok",
    "kept": 11
   },
@@ -122,8 +73,8 @@
   }
  },
  "removed_for_degree": {
-  "postdoc / research fellow title": 27,
-  "PhD required": 24
+  "PhD required": 38,
+  "postdoc / research fellow title": 43
  },
  "benchmarks": {
   "Research Assistant / Technician": {
@@ -151,19 +102,19 @@
    "max": 11850
   },
   "Other lab role": {
-   "n": 45,
-   "p25": 4050,
+   "n": 49,
+   "p25": 4000,
    "median": 5000,
    "p75": 7000,
    "min": 2600,
    "max": 18250
   },
   "Lab / Research Manager": {
-   "n": 5,
-   "p25": 6500,
-   "median": 7500,
-   "p75": 8500,
-   "min": 4000,
+   "n": 4,
+   "p25": 7250,
+   "median": 8000,
+   "p75": 9975,
+   "min": 6500,
    "max": 14400
   },
   "Senior / Principal Scientist": {
@@ -183,7 +134,7 @@
    "max": 7000
   }
  },
- "salary_pool_size": 125,
+ "salary_pool_size": 128,
  "quick_links": [
   {
    "name": "LinkedIn: immunology Singapore",
@@ -230,14 +181,14 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 117,
+ "run_seconds": 278,
  "log": [
-  "Run started 2026-12-16T18:11+08:00 SGT",
-  "  ! MyCareersFuture did not answer (ReadTimeout) – skipped today; its jobs are kept from the last good run",
+  "Run started 2026-12-16T23:36+08:00 SGT",
+  "MyCareersFuture: 690 unique postings from 30 searches",
   "NUS Careers: 128 unique postings",
-  "A*STAR Careers: 115 unique postings",
+  "A*STAR Careers: 117 unique postings",
   "SingHealth Careers: 152 unique postings",
-  "NHG Health Careers: 124 unique postings",
+  "NHG Health Careers: 123 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
  "ai_enabled": false
