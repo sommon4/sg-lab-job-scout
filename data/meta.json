@@ -1,19 +1,69 @@
 {
- "updated": "2026-12-16T08:41+08:00",
+ "updated": "2026-12-16T18:11+08:00",
  "today": "2026-12-16",
  "counts": {
-  "active": 118,
-  "new_today": 0,
+  "active": 123,
+  "new_today": 5,
   "closed_today": 0,
-  "tracked": 126,
+  "tracked": 131,
   "ai_enriched_this_run": 0
  },
- "new_ids": [],
+ "new_ids": [
+  "nus-59921044",
+  "nus-61600944",
+  "astar-62381544",
+  "astar-62381744",
+  "astar-62381844"
+ ],
  "closed_ids": [],
  "news": [
   {
    "type": "summary",
-   "text": "0 new job(s) today, 0 closed, 118 open in total."
+   "text": "5 new job(s) today, 0 closed, 123 open in total."
+  },
+  {
+   "type": "summary",
+   "text": "MyCareersFuture did not answer today – its jobs are shown from the last good run."
+  },
+  {
+   "type": "new",
+   "id": "astar-62381544",
+   "text": "NEW: Associate Scientist, Bioconjugation, Targeted RNA Delivery and Compound Management – A*STAR"
+  },
+  {
+   "type": "new",
+   "id": "astar-62381744",
+   "text": "NEW: Associate Scientist, RNA Analytical Development, Laboratory Management and Equipment Maintenance – A*STAR"
+  },
+  {
+   "type": "new",
+   "id": "nus-59921044",
+   "text": "NEW: Research Assistant (Cancer Science Institute of Singapore, Dr Lee Seungjae's lab) – NUS"
+  },
+  {
+   "type": "new",
+   "id": "nus-61600944",
+   "text": "NEW: Research Assistant (Cancer Science Institute of Singapore, Dr Zhang Yifan's lab) – NUS"
+  },
+  {
+   "type": "new",
+   "id": "astar-62381844",
+   "text": "NEW: Associate Scientist, Computational Oligonucleotide Design, Competitive Intelligence and Patent Evalu – A*STAR"
+  },
+  {
+   "type": "immuno",
+   "id": "astar-62381544",
+   "text": "Immunology: Associate Scientist, Bioconjugation, Targeted RNA Delivery and Compound Management – A*STAR"
+  },
+  {
+   "type": "immuno",
+   "id": "astar-62381744",
+   "text": "Immunology: Associate Scientist, RNA Analytical Development, Laboratory Management and Equipment Maintenance – A*STAR"
+  },
+  {
+   "type": "immuno",
+   "id": "astar-62381844",
+   "text": "Immunology: Associate Scientist, Computational Oligonucleotide Design, Competitive Intelligence and Patent Evalu – A*STAR"
   },
   {
    "type": "closing",
@@ -43,22 +93,21 @@
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 670,
-   "status": "ok",
-   "kept": 60
+   "fetched": 0,
+   "status": "down"
   },
   "NUS Careers": {
-   "fetched": 125,
+   "fetched": 128,
    "status": "ok",
-   "kept": 14
+   "kept": 16
   },
   "A*STAR Careers": {
    "fetched": 115,
    "status": "ok",
-   "kept": 17
+   "kept": 20
   },
   "SingHealth Careers": {
-   "fetched": 145,
+   "fetched": 152,
    "status": "ok",
    "kept": 9
   },
@@ -73,8 +122,8 @@
   }
  },
  "removed_for_degree": {
-  "postdoc / research fellow title": 42,
-  "PhD required": 37
+  "postdoc / research fellow title": 27,
+  "PhD required": 24
  },
  "benchmarks": {
   "Research Assistant / Technician": {
@@ -181,13 +230,13 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 385,
+ "run_seconds": 117,
  "log": [
-  "Run started 2026-12-16T08:41+08:00 SGT",
-  "MyCareersFuture: 670 unique postings from 30 searches",
-  "NUS Careers: 125 unique postings",
+  "Run started 2026-12-16T18:11+08:00 SGT",
+  "  ! MyCareersFuture did not answer (ReadTimeout) – skipped today; its jobs are kept from the last good run",
+  "NUS Careers: 128 unique postings",
   "A*STAR Careers: 115 unique postings",
-  "SingHealth Careers: 145 unique postings",
+  "SingHealth Careers: 152 unique postings",
   "NHG Health Careers: 124 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
