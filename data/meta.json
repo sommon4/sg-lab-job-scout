@@ -1,43 +1,19 @@
 {
- "updated": "2026-12-16T00:45+08:00",
+ "updated": "2026-12-16T08:41+08:00",
  "today": "2026-12-16",
  "counts": {
   "active": 118,
-  "new_today": 3,
+  "new_today": 0,
   "closed_today": 0,
   "tracked": 126,
   "ai_enriched_this_run": 0
  },
- "new_ids": [
-  "mcf-1f855d3a2c95df13db4afd1226d30561",
-  "mcf-6c314552c8ff499a08e5c1e2e69a81a3",
-  "mcf-9fc0636f52b9a77d3165a940ef4bcc39"
- ],
+ "new_ids": [],
  "closed_ids": [],
  "news": [
   {
    "type": "summary",
-   "text": "3 new job(s) today, 0 closed, 118 open in total."
-  },
-  {
-   "type": "new",
-   "id": "mcf-6c314552c8ff499a08e5c1e2e69a81a3",
-   "text": "NEW: Research Assistant (Senior) – NUS"
-  },
-  {
-   "type": "new",
-   "id": "mcf-1f855d3a2c95df13db4afd1226d30561",
-   "text": "NEW: Lab Technologist – Auristone Pte. Ltd."
-  },
-  {
-   "type": "new",
-   "id": "mcf-9fc0636f52b9a77d3165a940ef4bcc39",
-   "text": "NEW: Laboratory Manager – Orion Project Services Pte. Ltd."
-  },
-  {
-   "type": "immuno",
-   "id": "mcf-6c314552c8ff499a08e5c1e2e69a81a3",
-   "text": "Immunology: Research Assistant (Senior) – NUS"
+   "text": "0 new job(s) today, 0 closed, 118 open in total."
   },
   {
    "type": "closing",
@@ -67,7 +43,7 @@
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 682,
+   "fetched": 670,
    "status": "ok",
    "kept": 60
   },
@@ -77,7 +53,7 @@
    "kept": 14
   },
   "A*STAR Careers": {
-   "fetched": 116,
+   "fetched": 115,
    "status": "ok",
    "kept": 17
   },
@@ -87,7 +63,7 @@
    "kept": 9
   },
   "NHG Health Careers": {
-   "fetched": 123,
+   "fetched": 124,
    "status": "ok",
    "kept": 11
   },
@@ -97,7 +73,7 @@
   }
  },
  "removed_for_degree": {
-  "postdoc / research fellow title": 43,
+  "postdoc / research fellow title": 42,
   "PhD required": 37
  },
  "benchmarks": {
@@ -205,14 +181,14 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 246,
+ "run_seconds": 385,
  "log": [
-  "Run started 2026-12-16T00:45+08:00 SGT",
-  "MyCareersFuture: 682 unique postings from 30 searches",
+  "Run started 2026-12-16T08:41+08:00 SGT",
+  "MyCareersFuture: 670 unique postings from 30 searches",
   "NUS Careers: 125 unique postings",
-  "A*STAR Careers: 116 unique postings",
+  "A*STAR Careers: 115 unique postings",
   "SingHealth Careers: 145 unique postings",
-  "NHG Health Careers: 123 unique postings",
+  "NHG Health Careers: 124 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
  "ai_enabled": false
