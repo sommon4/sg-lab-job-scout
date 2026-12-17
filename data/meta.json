@@ -1,29 +1,39 @@
 {
- "updated": "2026-12-16T23:36+08:00",
- "today": "2026-12-16",
+ "updated": "2026-12-17T11:14+08:00",
+ "today": "2026-12-17",
  "counts": {
   "active": 123,
-  "new_today": 0,
-  "closed_today": 0,
-  "tracked": 131,
+  "new_today": 2,
+  "closed_today": 2,
+  "tracked": 133,
   "ai_enriched_this_run": 0
  },
- "new_ids": [],
- "closed_ids": [],
+ "new_ids": [
+  "nus-57330844",
+  "nhghealth-37029544"
+ ],
+ "closed_ids": [
+  "mcf-f1b594f7503056d65882de1bcd8b5d8d",
+  "mcf-f35acd6cd6077e2bea977014d97bb479"
+ ],
  "news": [
   {
    "type": "summary",
-   "text": "0 new job(s) today, 0 closed, 123 open in total."
+   "text": "2 new job(s) today, 2 closed, 123 open in total."
   },
   {
-   "type": "closing",
-   "id": "mcf-f1b594f7503056d65882de1bcd8b5d8d",
-   "text": "Closing 2026-12-16: MSAT Lab Scientist – Wuxi Xdc Singapore Private Limited"
+   "type": "summary",
+   "text": "MyCareersFuture did not answer today – its jobs are shown from the last good run."
   },
   {
-   "type": "closing",
-   "id": "mcf-f35acd6cd6077e2bea977014d97bb479",
-   "text": "Closing 2026-12-16: Biosensors Research Engineer – Imperial Research And Innovation Singapore Ltd."
+   "type": "new",
+   "id": "nus-57330844",
+   "text": "NEW: Research Assistant (CVMD/DS) – NUS"
+  },
+  {
+   "type": "new",
+   "id": "nhghealth-37029544",
+   "text": "NEW: Sr / Medical Laboratory Technologist - Specialised Histopathology* – NHG Health"
   },
   {
    "type": "closing",
@@ -39,33 +49,42 @@
    "type": "closing",
    "id": "mcf-cf5bafd8bfb12fcfc8a60ae447839f7b",
    "text": "Closing 2026-12-18: Medical Laboratory Technician (NGS) I/II – Gene Solutions Sgp Pte. Ltd."
+  },
+  {
+   "type": "closing",
+   "id": "mcf-4af9a456da7a1ad962090983e94ca9a5",
+   "text": "Closing 2026-12-18: Production Specialist – Mirxes Pte. Ltd."
+  },
+  {
+   "type": "closing",
+   "id": "mcf-9dd2aa48cf1817cf2904331fb5f37ab8",
+   "text": "Closing 2026-12-18: Medical Laboratory Technologist (Microbiology) – Woodlandshealth Pte. Ltd."
   }
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 690,
-   "status": "ok",
-   "kept": 59
+   "fetched": 0,
+   "status": "down"
   },
   "NUS Careers": {
-   "fetched": 128,
+   "fetched": 133,
    "status": "ok",
-   "kept": 16
+   "kept": 17
   },
   "A*STAR Careers": {
-   "fetched": 117,
+   "fetched": 121,
    "status": "ok",
-   "kept": 20
+   "kept": 19
   },
   "SingHealth Careers": {
-   "fetched": 152,
+   "fetched": 150,
    "status": "ok",
    "kept": 9
   },
   "NHG Health Careers": {
-   "fetched": 123,
+   "fetched": 124,
    "status": "ok",
-   "kept": 11
+   "kept": 12
   },
   "NTU Careers": {
    "fetched": 0,
@@ -73,8 +92,8 @@
   }
  },
  "removed_for_degree": {
-  "PhD required": 38,
-  "postdoc / research fellow title": 43
+  "postdoc / research fellow title": 28,
+  "PhD required": 25
  },
  "benchmarks": {
   "Research Assistant / Technician": {
@@ -181,14 +200,14 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 278,
+ "run_seconds": 110,
  "log": [
-  "Run started 2026-12-16T23:36+08:00 SGT",
-  "MyCareersFuture: 690 unique postings from 30 searches",
-  "NUS Careers: 128 unique postings",
-  "A*STAR Careers: 117 unique postings",
-  "SingHealth Careers: 152 unique postings",
-  "NHG Health Careers: 123 unique postings",
+  "Run started 2026-12-17T11:14+08:00 SGT",
+  "  ! MyCareersFuture did not answer (ReadTimeout) – skipped today; its jobs are kept from the last good run",
+  "NUS Careers: 133 unique postings",
+  "A*STAR Careers: 121 unique postings",
+  "SingHealth Careers: 150 unique postings",
+  "NHG Health Careers: 124 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
  "ai_enabled": false
