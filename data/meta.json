@@ -1,39 +1,31 @@
 {
- "updated": "2026-12-17T11:14+08:00",
+ "updated": "2026-12-17T19:13+08:00",
  "today": "2026-12-17",
  "counts": {
-  "active": 123,
-  "new_today": 2,
-  "closed_today": 2,
-  "tracked": 133,
+  "active": 124,
+  "new_today": 1,
+  "closed_today": 0,
+  "tracked": 134,
   "ai_enriched_this_run": 0
  },
  "new_ids": [
-  "nus-57330844",
-  "nhghealth-37029544"
+  "mcf-fd3c2ac592f4bf03970046292a2976a0"
  ],
- "closed_ids": [
-  "mcf-f1b594f7503056d65882de1bcd8b5d8d",
-  "mcf-f35acd6cd6077e2bea977014d97bb479"
- ],
+ "closed_ids": [],
  "news": [
   {
    "type": "summary",
-   "text": "2 new job(s) today, 2 closed, 123 open in total."
-  },
-  {
-   "type": "summary",
-   "text": "MyCareersFuture did not answer today – its jobs are shown from the last good run."
+   "text": "1 new job(s) today, 0 closed, 124 open in total."
   },
   {
    "type": "new",
-   "id": "nus-57330844",
-   "text": "NEW: Research Assistant (CVMD/DS) – NUS"
+   "id": "mcf-fd3c2ac592f4bf03970046292a2976a0",
+   "text": "NEW: Associate Research Scientist (Contract) – Msd Animal Health Innovation Pte. Ltd."
   },
   {
-   "type": "new",
-   "id": "nhghealth-37029544",
-   "text": "NEW: Sr / Medical Laboratory Technologist - Specialised Histopathology* – NHG Health"
+   "type": "immuno",
+   "id": "mcf-fd3c2ac592f4bf03970046292a2976a0",
+   "text": "Immunology: Associate Research Scientist (Contract) – Msd Animal Health Innovation Pte. Ltd."
   },
   {
    "type": "closing",
@@ -63,16 +55,17 @@
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 0,
-   "status": "down"
+   "fetched": 699,
+   "status": "ok",
+   "kept": 58
   },
   "NUS Careers": {
-   "fetched": 133,
+   "fetched": 135,
    "status": "ok",
    "kept": 17
   },
   "A*STAR Careers": {
-   "fetched": 121,
+   "fetched": 123,
    "status": "ok",
    "kept": 19
   },
@@ -92,8 +85,8 @@
   }
  },
  "removed_for_degree": {
-  "postdoc / research fellow title": 28,
-  "PhD required": 25
+  "PhD required": 41,
+  "postdoc / research fellow title": 47
  },
  "benchmarks": {
   "Research Assistant / Technician": {
@@ -113,18 +106,18 @@
    "max": 5550
   },
   "Scientist": {
-   "n": 11,
-   "p25": 5925,
-   "median": 6600,
-   "p75": 7438,
-   "min": 4750,
+   "n": 12,
+   "p25": 5688,
+   "median": 6550,
+   "p75": 7281,
+   "min": 3000,
    "max": 11850
   },
   "Other lab role": {
-   "n": 49,
+   "n": 50,
    "p25": 4000,
-   "median": 5000,
-   "p75": 7000,
+   "median": 4975,
+   "p75": 6875,
    "min": 2600,
    "max": 18250
   },
@@ -153,7 +146,7 @@
    "max": 7000
   }
  },
- "salary_pool_size": 128,
+ "salary_pool_size": 130,
  "quick_links": [
   {
    "name": "LinkedIn: immunology Singapore",
@@ -200,12 +193,12 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 110,
+ "run_seconds": 248,
  "log": [
-  "Run started 2026-12-17T11:14+08:00 SGT",
-  "  ! MyCareersFuture did not answer (ReadTimeout) – skipped today; its jobs are kept from the last good run",
-  "NUS Careers: 133 unique postings",
-  "A*STAR Careers: 121 unique postings",
+  "Run started 2026-12-17T19:13+08:00 SGT",
+  "MyCareersFuture: 699 unique postings from 30 searches",
+  "NUS Careers: 135 unique postings",
+  "A*STAR Careers: 123 unique postings",
   "SingHealth Careers: 150 unique postings",
   "NHG Health Careers: 124 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
