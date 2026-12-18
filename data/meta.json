@@ -1,41 +1,24 @@
 {
- "updated": "2026-12-17T19:13+08:00",
- "today": "2026-12-17",
+ "updated": "2026-12-18T10:14+08:00",
+ "today": "2026-12-18",
  "counts": {
-  "active": 124,
-  "new_today": 1,
-  "closed_today": 0,
+  "active": 120,
+  "new_today": 0,
+  "closed_today": 4,
   "tracked": 134,
   "ai_enriched_this_run": 0
  },
- "new_ids": [
-  "mcf-fd3c2ac592f4bf03970046292a2976a0"
+ "new_ids": [],
+ "closed_ids": [
+  "mcf-464bab301683e8f46d2d4a92cc71e4cc",
+  "ntu-R00026598-1",
+  "ntu-R00026264-1",
+  "mcf-3da117bf6a3451a73cbcce4b6a352fe2"
  ],
- "closed_ids": [],
  "news": [
   {
    "type": "summary",
-   "text": "1 new job(s) today, 0 closed, 124 open in total."
-  },
-  {
-   "type": "new",
-   "id": "mcf-fd3c2ac592f4bf03970046292a2976a0",
-   "text": "NEW: Associate Research Scientist (Contract) – Msd Animal Health Innovation Pte. Ltd."
-  },
-  {
-   "type": "immuno",
-   "id": "mcf-fd3c2ac592f4bf03970046292a2976a0",
-   "text": "Immunology: Associate Research Scientist (Contract) – Msd Animal Health Innovation Pte. Ltd."
-  },
-  {
-   "type": "closing",
-   "id": "mcf-464bab301683e8f46d2d4a92cc71e4cc",
-   "text": "Closing 2026-12-17: Research Assistant (Single-molecule biophysics) – NTU"
-  },
-  {
-   "type": "closing",
-   "id": "mcf-3da117bf6a3451a73cbcce4b6a352fe2",
-   "text": "Closing 2026-12-17: Medical Technologist cum Phlebotomist – Innoquest Diagnostics Pte. Ltd."
+   "text": "0 new job(s) today, 4 closed, 120 open in total."
   },
   {
    "type": "closing",
@@ -51,31 +34,41 @@
    "type": "closing",
    "id": "mcf-9dd2aa48cf1817cf2904331fb5f37ab8",
    "text": "Closing 2026-12-18: Medical Laboratory Technologist (Microbiology) – Woodlandshealth Pte. Ltd."
+  },
+  {
+   "type": "closing",
+   "id": "mcf-e51398d884305fbc2e0765ea15aa0e9f",
+   "text": "Closing 2026-12-19: Scientist (Immunoassay) – Labcorp Development (Asia) Pte. Ltd."
+  },
+  {
+   "type": "closing",
+   "id": "mcf-a555623a21912a67900c6f9c7742b518",
+   "text": "Closing 2026-12-19: Scientist (LBA) – Labcorp Development (Asia) Pte. Ltd."
   }
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 699,
+   "fetched": 517,
    "status": "ok",
-   "kept": 58
+   "kept": 56
   },
   "NUS Careers": {
-   "fetched": 135,
+   "fetched": 133,
    "status": "ok",
    "kept": 17
   },
   "A*STAR Careers": {
-   "fetched": 123,
+   "fetched": 128,
    "status": "ok",
    "kept": 19
   },
   "SingHealth Careers": {
-   "fetched": 150,
+   "fetched": 136,
    "status": "ok",
    "kept": 9
   },
   "NHG Health Careers": {
-   "fetched": 124,
+   "fetched": 125,
    "status": "ok",
    "kept": 12
   },
@@ -85,8 +78,8 @@
   }
  },
  "removed_for_degree": {
-  "PhD required": 41,
-  "postdoc / research fellow title": 47
+  "postdoc / research fellow title": 46,
+  "PhD required": 40
  },
  "benchmarks": {
   "Research Assistant / Technician": {
@@ -193,14 +186,15 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 248,
+ "run_seconds": 865,
  "log": [
-  "Run started 2026-12-17T19:13+08:00 SGT",
-  "MyCareersFuture: 699 unique postings from 30 searches",
-  "NUS Careers: 135 unique postings",
-  "A*STAR Careers: 123 unique postings",
-  "SingHealth Careers: 150 unique postings",
-  "NHG Health Careers: 124 unique postings",
+  "Run started 2026-12-18T10:14+08:00 SGT",
+  "  ! MCF query 'research assistant biology' failed: GET failed https://api.mycareersfuture.gov.sg/v2/jobs?search=research%20assistant%20biology&limit=100&page=0&sortBy=new_posting_date",
+  "MyCareersFuture: 517 unique postings from 30 searches",
+  "NUS Careers: 133 unique postings",
+  "A*STAR Careers: 128 unique postings",
+  "SingHealth Careers: 136 unique postings",
+  "NHG Health Careers: 125 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
  "ai_enabled": false
