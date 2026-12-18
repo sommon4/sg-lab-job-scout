@@ -18,7 +18,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 60,
-  "views": 535,
+  "views": 537,
   "vacancies": 2,
   "skills": [
    "Microbiology",
@@ -206,10 +206,10 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Scientist",
-   "n": 12,
-   "p25": 5688,
-   "median": 6550,
-   "p75": 7281,
+   "n": 13,
+   "p25": 5750,
+   "median": 6500,
+   "p75": 7125,
    "min": 3000,
    "max": 11850,
    "label": "Not stated – typical range shown"
@@ -270,11 +270,11 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
    "label": "Not stated – typical range shown"
   },
@@ -332,10 +332,10 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Scientist",
-   "n": 12,
-   "p25": 5688,
-   "median": 6550,
-   "p75": 7281,
+   "n": 13,
+   "p25": 5750,
+   "median": 6500,
+   "p75": 7125,
    "min": 3000,
    "max": 11850,
    "label": "Not stated – typical range shown"
@@ -348,64 +348,6 @@
   "cons": [
    "Salary is not stated in the post",
    "Includes animal work (in vivo) – note if this matters to you"
-  ]
- },
- {
-  "id": "astar-58187144",
-  "source": "A*STAR Careers",
-  "title": "Scientist, Immunology Diagnostics | Diagnostics Development Hub (DxD) | A*STAR",
-  "url": "https://careers.a-star.edu.sg/job/Scientist%2C-Immunology-Diagnostics-Diagnostics-Development-Hub-%28DxD%29-ASTAR/58187144/",
-  "description": "Junior Scientist, Immunology Diagnostics | Diagnostics Development Hub (DxD) | A*STAR\n\n We are seeking a highly motivated Junior scientist to join the ImmunoDiagnostics team, supporting the product development and clinical laboratory activities. This role is suited for individual with strong scientific training who are keen to apply first-principal thinking and engage critically with experimental work. The successful candidate will contribute to assay development, verification and validation and early-stage manufacturing activities.\n\n Beyond execution, the role involves understand the rationale behind experimental designs, interpreting results thoughtfully, and suggesting improvements where appropriate. You will work closely with a multidisciplinary team, gaining exposure to how scientific concepts translate into robust diagnostic products. This position offers an opportunity to develop both technical skills and scientific judgement in a collaborative and supportive environment.\n\n Key Responsiblity\n\n• Responsible for proper documentation records and standard operating procedures (SOPs) in compliance with confidential information requirement, quality system, regulatory guidelines and data integrity requirement. \n\n• Responsible to prepare specimens for analysis. \n\n• Assay execution, analysis and reporting using sophisticated procedures and equipment. \n\n• Manage laboratory and manufacturing support operation including equipment calibration, qualification and maintenance. \n\n• Manage and perform lab operations activities, including general laboratory and equipment housekeeping, calibration and qualifications, and consumables purchasing. \n\n Requirements\n\n Educations \n\n• Degree in Medical Biotechnology, Biomedical Science, Biotechnology, or a related field. \n\n Experience \n\n• At least 1 year of hands-on experience in protein-based assay or molecular techniques; experience in clinical laboratory settings is advantageous but training will be provided. \n\n• Laboratory skills in techniques in pre-analytics and analytics, including basic knowledge and hand-on experience in protein- and molecular-based techniques such as ELISA, flow cytometry, mass spectrometry assay or PCR. Preferably with instrumental operational & troubleshooting skills and assay design experience. \n\n• Familiarity with development activities, optimization, troubleshooting and/or clinical laboratory workflows. \n\n• Fresh graduates are welcome to apply. \n\n Personal Attributes \n\n• Detail-oriented and meticulous with strong adherence to SOPs and data integrity principles. \n\n• Effective communications and good interpersonal relationship skills to support cross-functional collaboration. \n\n• Proactive and adaptable, with ability to be highly multi-tasking with prompt response. \n\n• Strong problem-solving skills, particularly in troubleshooting workflows and systems. \n\n• Ability to work in a fast-paced environment. \n\n• A strong team player with a proactive and upbeat attitude. \n\n• Computer literate - knowledge of MS Word, Excel and PowerPoint",
-  "posted": "2026-12-16",
-  "expiry": null,
-  "salary": null,
-  "employment_type": null,
-  "location": "SG",
-  "employer": "A*STAR",
-  "sector": "Research institute",
-  "score": 30.5,
-  "focus": [
-   "Immunology",
-   "Molecular biology",
-   "Bioprocess / GMP"
-  ],
-  "hands_on": "High",
-  "immuno_terms": [
-   "immunolog",
-   "flow cytometr"
-  ],
-  "role_family": "Scientist",
-  "techniques": [
-   "Flow cytometry",
-   "ELISA / immunoassay",
-   "PCR / qPCR",
-   "Mass spec / proteomics"
-  ],
-  "degree": "Not stated",
-  "contract": "Not stated",
-  "min_years": null,
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-18",
-  "active": true,
-  "last_checked": "2026-12-18",
-  "salary_compare": {
-   "family": "Scientist",
-   "n": 12,
-   "p25": 5688,
-   "median": 6550,
-   "p75": 7281,
-   "min": 3000,
-   "max": 11850,
-   "label": "Not stated – typical range shown"
-  },
-  "pros": [
-   "Immunology focus",
-   "Strong hands-on wet-lab content",
-   "Broad technique exposure: Flow cytometry, ELISA / immunoassay, PCR / qPCR, Mass spec / proteomics",
-   "Academic / institute setting: publications and training"
-  ],
-  "cons": [
-   "Salary is not stated in the post"
   ]
  },
  {
@@ -454,11 +396,11 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
    "label": "Not stated – typical range shown"
   },
@@ -529,6 +471,64 @@
   ]
  },
  {
+  "id": "astar-58187144",
+  "source": "A*STAR Careers",
+  "title": "Scientist, Immunology Diagnostics | Diagnostics Development Hub (DxD) | A*STAR",
+  "url": "https://careers.a-star.edu.sg/job/Scientist%2C-Immunology-Diagnostics-Diagnostics-Development-Hub-%28DxD%29-ASTAR/58187144/",
+  "description": "Junior Scientist, Immunology Diagnostics | Diagnostics Development Hub (DxD) | A*STAR\n\n We are seeking a highly motivated Junior scientist to join the ImmunoDiagnostics team, supporting the product development and clinical laboratory activities. This role is suited for individual with strong scientific training who are keen to apply first-principal thinking and engage critically with experimental work. The successful candidate will contribute to assay development, verification and validation and early-stage manufacturing activities.\n\n Beyond execution, the role involves understand the rationale behind experimental designs, interpreting results thoughtfully, and suggesting improvements where appropriate. You will work closely with a multidisciplinary team, gaining exposure to how scientific concepts translate into robust diagnostic products. This position offers an opportunity to develop both technical skills and scientific judgement in a collaborative and supportive environment.\n\n Key Responsiblity\n\n• Responsible for proper documentation records and standard operating procedures (SOPs) in compliance with confidential information requirement, quality system, regulatory guidelines and data integrity requirement. \n\n• Responsible to prepare specimens for analysis. \n\n• Assay execution, analysis and reporting using sophisticated procedures and equipment. \n\n• Manage laboratory and manufacturing support operation including equipment calibration, qualification and maintenance. \n\n• Manage and perform lab operations activities, including general laboratory and equipment housekeeping, calibration and qualifications, and consumables purchasing. \n\n Requirements\n\n Educations \n\n• Degree in Medical Biotechnology, Biomedical Science, Biotechnology, or a related field. \n\n Experience \n\n• At least 1 year of hands-on experience in protein-based assay or molecular techniques; experience in clinical laboratory settings is advantageous but training will be provided. \n\n• Laboratory skills in techniques in pre-analytics and analytics, including basic knowledge and hand-on experience in protein- and molecular-based techniques such as ELISA, flow cytometry, mass spectrometry assay or PCR. Preferably with instrumental operational & troubleshooting skills and assay design experience. \n\n• Familiarity with development activities, optimization, troubleshooting and/or clinical laboratory workflows. \n\n• Fresh graduates are welcome to apply. \n\n Personal Attributes \n\n• Detail-oriented and meticulous with strong adherence to SOPs and data integrity principles. \n\n• Effective communications and good interpersonal relationship skills to support cross-functional collaboration. \n\n• Proactive and adaptable, with ability to be highly multi-tasking with prompt response. \n\n• Strong problem-solving skills, particularly in troubleshooting workflows and systems. \n\n• Ability to work in a fast-paced environment. \n\n• A strong team player with a proactive and upbeat attitude. \n\n• Computer literate - knowledge of MS Word, Excel and PowerPoint",
+  "posted": "2026-12-16",
+  "expiry": null,
+  "salary": null,
+  "employment_type": null,
+  "location": "SG",
+  "employer": "A*STAR",
+  "sector": "Research institute",
+  "score": 30.5,
+  "focus": [
+   "Immunology",
+   "Molecular biology",
+   "Bioprocess / GMP"
+  ],
+  "hands_on": "High",
+  "immuno_terms": [
+   "immunolog",
+   "flow cytometr"
+  ],
+  "role_family": "Scientist",
+  "techniques": [
+   "Flow cytometry",
+   "ELISA / immunoassay",
+   "PCR / qPCR",
+   "Mass spec / proteomics"
+  ],
+  "degree": "Not stated",
+  "contract": "Not stated",
+  "min_years": null,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-18",
+  "active": true,
+  "last_checked": "2026-12-18",
+  "salary_compare": {
+   "family": "Scientist",
+   "n": 13,
+   "p25": 5750,
+   "median": 6500,
+   "p75": 7125,
+   "min": 3000,
+   "max": 11850,
+   "label": "Not stated – typical range shown"
+  },
+  "pros": [
+   "Immunology focus",
+   "Strong hands-on wet-lab content",
+   "Broad technique exposure: Flow cytometry, ELISA / immunoassay, PCR / qPCR, Mass spec / proteomics",
+   "Academic / institute setting: publications and training"
+  ],
+  "cons": [
+   "Salary is not stated in the post"
+  ]
+ },
+ {
   "id": "mcf-b53228254ed898939f6dc798db87b68b",
   "source": "MyCareersFuture",
   "title": "Scientist, Preclinical",
@@ -547,7 +547,7 @@
   "position_level": "Professional",
   "min_years": 2,
   "applications": 59,
-  "views": 582,
+  "views": 589,
   "vacancies": 1,
   "skills": [
    "Liaising with cross functional teams",
@@ -601,10 +601,10 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Scientist",
-   "n": 12,
-   "p25": 5688,
-   "median": 6550,
-   "p75": 7281,
+   "n": 13,
+   "p25": 5750,
+   "median": 6500,
+   "p75": 7125,
    "min": 3000,
    "max": 11850,
    "diff_pct": -12,
@@ -662,11 +662,11 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
    "label": "Not stated – typical range shown"
   },
@@ -786,11 +786,11 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
    "label": "Not stated – typical range shown"
   },
@@ -823,8 +823,8 @@
   "employment_type": "Permanent",
   "position_level": "Executive",
   "min_years": 3,
-  "applications": 22,
-  "views": 291,
+  "applications": 24,
+  "views": 293,
   "vacancies": 2,
   "skills": [
    "Pharmacokinetics",
@@ -875,13 +875,13 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Scientist",
-   "n": 12,
-   "p25": 5688,
-   "median": 6550,
-   "p75": 7281,
+   "n": 13,
+   "p25": 5750,
+   "median": 6500,
+   "p75": 7125,
    "min": 3000,
    "max": 11850,
-   "diff_pct": -16,
+   "diff_pct": -15,
    "label": "Below market"
   },
   "pros": [
@@ -891,7 +891,7 @@
    "Industry setting: often better pay progression"
   ],
   "cons": [
-   "Pay is about 16% below the median for Scientist posts"
+   "Pay is about 15% below the median for Scientist posts"
   ]
  },
  {
@@ -1171,11 +1171,11 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
    "label": "Not stated – typical range shown"
   },
@@ -1229,11 +1229,11 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
    "label": "Not stated – typical range shown"
   },
@@ -1245,6 +1245,97 @@
   ],
   "cons": [
    "Salary is not stated in the post"
+  ]
+ },
+ {
+  "id": "mcf-23c85308461f660cc43225c06831d849",
+  "source": "MyCareersFuture",
+  "title": "Research Associate (Single-molecule biophysics)",
+  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-associate-nanyang-technological-university-23c85308461f660cc43225c06831d849",
+  "api_url": "https://api.mycareersfuture.gov.sg/v2/jobs/23c85308461f660cc43225c06831d849",
+  "description": "Join Our Team at the School of Biological Sciences, Nanyang Technological University, Singapore \n\n The School of Biological Sciences (SBS), part of the College of Science at Nanyang Technological University, was established in 2002 with a mission to advance excellence in biological and biomedical sciences. Our research spans diverse and impactful areas including infectious diseases, immunology, neurodegenerative disorders, telomere biology, and genome function. SBS is home to a vibrant, international community of scientific leaders, researchers, and professionals dedicated to innovation, discovery, and education.\n Join the laboratory of Tianjin Yang at the School of Biological Sciences. We are seeking a Research Associate to contribute to a project focused on single-molecule biophysics to study the dynamics of chromatin. The Research Associate will support a research programme that uses single-molecule biophysical approaches to investigate chromatin structure and dynamics. Working under the guidance of the Principal Investigator, the appointee will prepare biological samples, perform fluorescence microscopy and spectroscopy experiments, and analyse experimental data. The role contributes to the group’s mission of understanding how chromatin organisation and molecular interactions influence genome accessibility and function. This position is suitable for a bachelor’s degree graduate, with training provided in specialised experimental and analytical methods within the group.\n\n Job Description \n\n• Prepare and characterise biological samples. Prepare buffers, DNA and protein samples; support recombinant protein expression, purification and fluorescent labelling; and assist with the reconstitution and characterisation of nucleosomes and chromatin assemblies.\n\n• Conduct single-molecule biophysics experiments. Perform fluorescence microscopy, spectroscopy and related measurements to investigate chromatin conformational changes, molecular interactions and dynamics, following established protocols and agreed experimental plans.\n\n• Support experimental development and optimisation. Assist with developing and optimising sample preparation procedures, labelling strategies and measurement conditions. Identify experimental problems and contribute to troubleshooting under supervision.\n\n• Process and analyse research data. Use established software and analysis workflows to process experimental data, quantify relevant molecular properties, and prepare figures and summaries for discussion with the research team.\n\n• Ensure experimental quality and reproducibility. Assess sample quality, carry out appropriate controls and replicate measurements, and document experimental conditions to support reliable interpretation of results.\n\n• Maintain research records and organise data. Keep accurate laboratory notebooks, maintain sample inventories and updated protocols, and ensure that experimental data and analysis files are appropriately organised and stored.\n\n• Support laboratory and equipment operations. Assist with routine instrument checks and maintenance, monitor reagent and consumable stocks, and support procurement and day-to-day laboratory activities in accordance with safety procedures.\n\n• Contribute to teamwork and research communication. Report progress regularly, communicate experimental challenges promptly, and work collaboratively towards agreed project milestones. Contribute experimental results, figures and methods to research reports, presentations and publications.\n\n Requirements \n\n• Academic qualifications: Master’s degree in biophysics, biochemistry, life sciences, bioengineering or a related discipline.\n\n• Relevant knowledge: Basic understanding of biophysics, biochemistry or molecular biology, with an interest in chromatin dynamics and single-molecule research.\n\n• Laboratory experience: Basic practical laboratory experience gained through undergraduate coursework, research projects or internships. Ability to follow experimental protocols and work safely and accurately.\n\n• Data analysis skills: Basic quantitative and computer skills for processing experimental data, preparing figures and maintaining organised research records, with a willingness to learn relevant scientific software.\n\n• Proactive attitude and willingness to learn: Proactive, self-motivated and eager to acquire new knowledge and develop new experimental and analytical skills. Willing to ask questions, seek feedback and take initiative in addressing problems.\n\n• Organisation and attention to detail: Ability to manage assigned tasks, maintain accurate experimental records and work consistently towards agreed timelines.\n\n• Communication and teamwork: Ability to communicate progress and experimental challenges clearly, collaborate effectively with colleagues and carry out assigned tasks independently after appropriate training.\n\n• Research integrity: Commitment to responsible research practices, reliable data reporting and compliance with laboratory safety requirements.\n\n The College of Science seeks a diverse and inclusive workforce and is committed to equality of opportunity. We welcome applications from all and recruit on the basis of merit, regardless of age, race, gender, religion, marital status and family responsibilities, or disability.\n\n We regret that only shortlisted candidates will be notified.",
+  "posted": "2026-12-18",
+  "original_posted": "2026-12-18",
+  "expiry": "2027-01-01",
+  "salary": {
+   "min": 3700,
+   "max": 7400,
+   "source": "stated on MyCareersFuture"
+  },
+  "employment_type": "Contract, Full Time",
+  "position_level": "Professional",
+  "min_years": 0,
+  "applications": 1,
+  "views": 9,
+  "vacancies": 1,
+  "skills": [
+   "documentation of test results",
+   "Internships",
+   "Biochemistry",
+   "Address Potential Issues",
+   "scientific software",
+   "Workflow Analysis",
+   "Task Management",
+   "Laboratory Data Reporting and Analysis Management",
+   "Enthusiasm to learn",
+   "Sample Preparation",
+   "Bioengineering",
+   "Clinical Trials Protocols",
+   "Molecular Biology",
+   "Experimental Techniques",
+   "Practice Supervision"
+  ],
+  "categories": [
+   "Sciences / Laboratory / R&D"
+  ],
+  "location": "NANYANG TECHNOLOGICAL UNIVERSITY, NANYANG AVENUE",
+  "district": "D22 Jurong, Jurong Island, Tuas",
+  "employer": "NTU",
+  "sector": "University",
+  "score": 23.5,
+  "focus": [
+   "Immunology",
+   "Molecular biology",
+   "Infection / microbiology"
+  ],
+  "hands_on": "Low",
+  "immuno_terms": [
+   "immunolog",
+   "infectious disease"
+  ],
+  "role_family": "Research Associate / Officer",
+  "techniques": [
+   "Western blot / protein",
+   "Microscopy / imaging"
+  ],
+  "degree": "Bachelor",
+  "contract": "Contract, Full Time",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "active": true,
+  "last_checked": "2026-12-18",
+  "salary_compare": {
+   "family": "Research Associate / Officer",
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
+   "max": 7000,
+   "diff_pct": 18,
+   "label": "Above market"
+  },
+  "pros": [
+   "Pay is about 18% above the median for Research Associate / Officer posts",
+   "Immunology focus",
+   "Permanent / full-time role",
+   "Low competition so far: 1 applications",
+   "Open to Bachelor holders",
+   "Academic / institute setting: publications and training"
+  ],
+  "cons": [
+   "Little hands-on lab work is mentioned",
+   "Contract, Full Time – check renewal and grant funding"
   ]
  },
  {
@@ -1266,7 +1357,7 @@
   "position_level": "Junior Executive",
   "min_years": 3,
   "applications": 38,
-  "views": 351,
+  "views": 352,
   "vacancies": 2,
   "skills": [
    "Biochemistry",
@@ -1352,7 +1443,7 @@
   "position_level": "Executive",
   "min_years": 3,
   "applications": 9,
-  "views": 172,
+  "views": 176,
   "vacancies": 1,
   "skills": [
    "Clinical Research Organization",
@@ -1445,8 +1536,8 @@
   "employment_type": "Contract, Full Time",
   "position_level": "Professional",
   "min_years": 2,
-  "applications": 1,
-  "views": 17,
+  "applications": 2,
+  "views": 32,
   "vacancies": 1,
   "skills": [
    "Standard Operating Procedures",
@@ -1495,10 +1586,10 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Scientist",
-   "n": 12,
-   "p25": 5688,
-   "median": 6550,
-   "p75": 7281,
+   "n": 13,
+   "p25": 5750,
+   "median": 6500,
+   "p75": 7125,
    "min": 3000,
    "max": 11850,
    "diff_pct": -54,
@@ -1507,7 +1598,7 @@
   "pros": [
    "Immunology focus",
    "Permanent / full-time role",
-   "Low competition so far: 1 applications"
+   "Low competition so far: 2 applications"
   ],
   "cons": [
    "Pay is about 54% below the median for Scientist posts",
@@ -1533,7 +1624,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 8,
-  "views": 94,
+  "views": 99,
   "vacancies": 1,
   "skills": [
    "Data Analysis",
@@ -1649,11 +1740,11 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
    "label": "Not stated – typical range shown"
   },
@@ -1705,11 +1796,11 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
    "label": "Not stated – typical range shown"
   },
@@ -1791,13 +1882,13 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Scientist",
-   "n": 12,
-   "p25": 5688,
-   "median": 6550,
-   "p75": 7281,
+   "n": 13,
+   "p25": 5750,
+   "median": 6500,
+   "p75": 7125,
    "min": 3000,
    "max": 11850,
-   "diff_pct": -7,
+   "diff_pct": -6,
    "label": "Around market"
   },
   "pros": [
@@ -1889,7 +1980,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 5,
-  "views": 93,
+  "views": 100,
   "vacancies": 2,
   "skills": [
    "Ethics",
@@ -2108,11 +2199,11 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
    "label": "Not stated – typical range shown"
   },
@@ -2162,11 +2253,11 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
    "label": "Not stated – typical range shown"
   },
@@ -2220,11 +2311,11 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
    "label": "Not stated – typical range shown"
   },
@@ -2377,7 +2468,7 @@
   "position_level": "Senior Executive",
   "min_years": 5,
   "applications": 42,
-  "views": 448,
+  "views": 454,
   "vacancies": 1,
   "skills": [
    "qPCR",
@@ -2428,13 +2519,13 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Scientist",
-   "n": 12,
-   "p25": 5688,
-   "median": 6550,
-   "p75": 7281,
+   "n": 13,
+   "p25": 5750,
+   "median": 6500,
+   "p75": 7125,
    "min": 3000,
    "max": 11850,
-   "diff_pct": 1,
+   "diff_pct": 2,
    "label": "Around market"
   },
   "pros": [
@@ -2468,7 +2559,7 @@
   "position_level": "Executive",
   "min_years": 4,
   "applications": 151,
-  "views": 1110,
+  "views": 1116,
   "vacancies": 1,
   "skills": [
    "Communication",
@@ -2521,14 +2612,14 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
-   "diff_pct": -9,
-   "label": "Around market"
+   "diff_pct": -10,
+   "label": "Below market"
   },
   "pros": [
    "Immunology focus",
@@ -2537,6 +2628,7 @@
    "Industry setting: often better pay progression"
   ],
   "cons": [
+   "Pay is about 10% below the median for Research Associate / Officer posts",
    "Contract – check renewal and grant funding",
    "High competition: 151 applications already"
   ]
@@ -2637,10 +2729,10 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Scientist",
-   "n": 12,
-   "p25": 5688,
-   "median": 6550,
-   "p75": 7281,
+   "n": 13,
+   "p25": 5750,
+   "median": 6500,
+   "p75": 7125,
    "min": 3000,
    "max": 11850,
    "label": "Not stated – typical range shown"
@@ -2784,7 +2876,7 @@
   "position_level": "Executive",
   "min_years": 3,
   "applications": 20,
-  "views": 309,
+  "views": 313,
   "vacancies": 2,
   "skills": [
    "GLP (Good Laboratory Practice)",
@@ -2829,10 +2921,10 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Scientist",
-   "n": 12,
-   "p25": 5688,
-   "median": 6550,
-   "p75": 7281,
+   "n": 13,
+   "p25": 5750,
+   "median": 6500,
+   "p75": 7125,
    "min": 3000,
    "max": 11850,
    "diff_pct": -27,
@@ -2867,7 +2959,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 3,
-  "views": 107,
+  "views": 109,
   "vacancies": 1,
   "skills": [
    "Internships",
@@ -2954,7 +3046,7 @@
   "position_level": "Junior Executive",
   "min_years": 2,
   "applications": 72,
-  "views": 700,
+  "views": 707,
   "vacancies": 3,
   "skills": [
    "Standard Operating Procedures",
@@ -3035,7 +3127,7 @@
   "position_level": "Senior Executive",
   "min_years": 1,
   "applications": 64,
-  "views": 398,
+  "views": 401,
   "vacancies": 1,
   "skills": [
    "Cell",
@@ -3080,13 +3172,13 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
-   "diff_pct": -1,
+   "diff_pct": -2,
    "label": "Around market"
   },
   "pros": [
@@ -3097,6 +3189,85 @@
    "Contract, Full Time – check renewal and grant funding",
    "Includes animal work (in vivo) – note if this matters to you"
   ]
+ },
+ {
+  "id": "mcf-230b27d37cd283898cdf68d2633f03de",
+  "source": "MyCareersFuture",
+  "title": "SG53 Research Associate, R&D Bio applications",
+  "url": "https://www.mycareersfuture.gov.sg/job/sciences/sg53-research-associate-rd-bio-applications-curiox-biosystems-230b27d37cd283898cdf68d2633f03de",
+  "api_url": "https://api.mycareersfuture.gov.sg/v2/jobs/230b27d37cd283898cdf68d2633f03de",
+  "description": "SG53 Research Associate, R&D Bioapplications (Singapore)\n Location: Singapore (Sembawang)\n Reports to: Manager, Bioapplications\n Curiox builds automation that gives labs consistent, high-quality cell preparation for analysis. Pluto is\n where it starts. Our Bioapplications team creates the workflows, plates and tips that let Pluto handle more\n assays, more cell types and more labs. We are looking for a Research Associate to join that work.\n Why This Role?\n • You take part in creating new automation solutions. Your experiments show whether a new idea\n works.\n • You work on cell staining, cell thawing and whole blood processing on Pluto.\n • What you see at the bench shapes the next version of our workflows and consumables.\n • You can grow into design work. Ideas are welcome once you can test, run and validate them\n yourself.\n • You learn from scientists and the design lead through structured on-the-job training.\n • You work with R&D, including engineering and software, and with the field application and\n engineering teams.\n What You’ll Do\n • Support experiments that test new workflows, plates and tips on Pluto, including flow cytometry\n sample prep.\n • Watch each run closely. When a result surprises you or a step could work better, bring it to the\n team and help find out why.\n • Record your work clearly, so the team can build on it. Support V&V studies.\n • Bring ideas for the next iteration. Test, run and validate them with the team.\n • Operate and look after Pluto workstations. Keep the lab organised and safe.\n Who You Are\n Must-Haves\n • BSc or MSc in Biomedical Engineering, Life Sciences, Bioengineering or a related discipline.\n • Fresh graduate, or up to 2 years of lab experience. Final-year projects, internships and lab\n coursework count.\n • Curious, careful and comfortable with hands-on lab work. You ask why.\n Good to Have\n • Flow cytometry sample prep. Not required.\n • Cell staining, thawing or whole blood work.\n • Liquid handling or automation.\n Success Profile\n • Methodical and data-driven in laboratory execution.\n • Receptive to feedback and structured training.\n • Persistent in troubleshooting experimental inconsistencies.\n • Collaborative within R&D, field application and engineering teams.\n • Curious. Offers ideas and tests them.\n Why Join Curiox?\n You will join a team focused on strengthening assay reliability and automation quality to support\n scientific users globally. Within Bioapplications & Customer Experience, this role contributes to internal\n R&D execution that directly enhances the performance and usability of Curiox platforms.\n To apply, send your resume to chelseat@curiox.com with the subject line:\n SG53 Research Associate\n No agencies please. Due to the high volume of applications, only shortlisted candidates will be contacted",
+  "posted": "2026-12-18",
+  "original_posted": "2026-10-22",
+  "expiry": "2027-01-17",
+  "salary": {
+   "min": 4500,
+   "max": 6000,
+   "source": "stated on MyCareersFuture"
+  },
+  "employment_type": "Full Time",
+  "position_level": "Junior Executive",
+  "min_years": 2,
+  "applications": 80,
+  "views": 850,
+  "vacancies": 2,
+  "skills": [
+   "Assay Development",
+   "Workflow Analysis",
+   "Flow Cytometry",
+   "Cell Based Assays",
+   "Experimental Techniques",
+   "Life Sciences",
+   "Collaborate With Internal Team",
+   "Laboratory",
+   "C++",
+   "Laboratory Methods"
+  ],
+  "categories": [
+   "Sciences / Laboratory / R&D"
+  ],
+  "location": "NORDCOM TWO, GAMBAS CRESCENT",
+  "district": "D27 Sembawang, Yishun",
+  "employer": "Curiox Biosystems Pte. Ltd.",
+  "sector": "Industry",
+  "score": 18.5,
+  "focus": [
+   "Immunology"
+  ],
+  "hands_on": "High",
+  "immuno_terms": [
+   "flow cytometr"
+  ],
+  "role_family": "Research Associate / Officer",
+  "techniques": [
+   "Flow cytometry"
+  ],
+  "degree": "Bachelor",
+  "contract": "Full Time",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "active": true,
+  "last_checked": "2026-12-18",
+  "salary_compare": {
+   "family": "Research Associate / Officer",
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
+   "max": 7000,
+   "diff_pct": 12,
+   "label": "Above market"
+  },
+  "pros": [
+   "Pay is about 12% above the median for Research Associate / Officer posts",
+   "Immunology focus",
+   "Strong hands-on wet-lab content",
+   "Permanent / full-time role",
+   "Open to Bachelor holders",
+   "Industry setting: often better pay progression"
+  ],
+  "cons": []
  },
  {
   "id": "nus-57330844",
@@ -3365,11 +3536,11 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
    "label": "Not stated – typical range shown"
   },
@@ -3417,11 +3588,11 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
    "label": "Not stated – typical range shown"
   },
@@ -3523,11 +3694,11 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
    "label": "Not stated – typical range shown"
   },
@@ -3576,11 +3747,11 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
    "label": "Not stated – typical range shown"
   },
@@ -3628,10 +3799,10 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Scientist",
-   "n": 12,
-   "p25": 5688,
-   "median": 6550,
-   "p75": 7281,
+   "n": 13,
+   "p25": 5750,
+   "median": 6500,
+   "p75": 7125,
    "min": 3000,
    "max": 11850,
    "label": "Not stated – typical range shown"
@@ -3722,7 +3893,7 @@
   "position_level": "Senior Executive",
   "min_years": 7,
   "applications": 2,
-  "views": 63,
+  "views": 67,
   "vacancies": 1,
   "skills": [
    "Liaising with cross functional teams",
@@ -3865,7 +4036,7 @@
   "position_level": "Junior Executive",
   "min_years": 1,
   "applications": 26,
-  "views": 224,
+  "views": 233,
   "vacancies": 1,
   "skills": [
    "Analytical Chemistry",
@@ -3913,13 +4084,13 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
-   "diff_pct": -2,
+   "diff_pct": -3,
    "label": "Around market"
   },
   "pros": [
@@ -3951,7 +4122,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 1,
   "applications": 46,
-  "views": 467,
+  "views": 468,
   "vacancies": 1,
   "skills": [
    "Genomics",
@@ -4033,8 +4204,8 @@
   "employment_type": "Full Time",
   "position_level": "Professional",
   "min_years": 3,
-  "applications": 99,
-  "views": 940,
+  "applications": 100,
+  "views": 941,
   "vacancies": 1,
   "skills": [
    "Lab Testing",
@@ -4094,7 +4265,9 @@
    "Open to Diploma holders",
    "Industry setting: often better pay progression"
   ],
-  "cons": []
+  "cons": [
+   "High competition: 100 applications already"
+  ]
  },
  {
   "id": "nus-61600944",
@@ -4185,11 +4358,11 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
    "label": "Not stated – typical range shown"
   },
@@ -4326,7 +4499,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 3,
-  "views": 73,
+  "views": 78,
   "vacancies": 2,
   "skills": [
    "Communication",
@@ -4405,7 +4578,7 @@
   "position_level": "Professional",
   "min_years": 5,
   "applications": 8,
-  "views": 100,
+  "views": 103,
   "vacancies": 1,
   "skills": [
    "Liaising with cross functional teams",
@@ -4558,6 +4731,88 @@
   ]
  },
  {
+  "id": "mcf-9fd71a272d496346b1affda9aed05df2",
+  "source": "MyCareersFuture",
+  "title": "Contract Research Associate (HPLC/ GC exp!) - 3months or longer #HHL",
+  "url": "https://www.mycareersfuture.gov.sg/job/sciences/contract-research-associate-3months-longer-hhl-recruit-express-9fd71a272d496346b1affda9aed05df2",
+  "api_url": "https://api.mycareersfuture.gov.sg/v2/jobs/9fd71a272d496346b1affda9aed05df2",
+  "description": "📍Location: Woodland\n⏰Working hour : Mon-Fri, Office hour\n💰Salary: Up to 3500 per month\n Job scope \n\n• Conduct laboratory experiments and support product development.\n\n• Review scientific literature and analyse experimental data.\n\n• Evaluate laboratory methods and follow SOPs.\n\n• Prepare technical reports and presentations.\n\n• Maintain laboratory equipment, supplies and safety standards.\n Requirements \n\n• Min. Degree in Animal Science, Nutrition, Microbiology, Molecular Biology, Biochemistry, Chemistry or a related field.\n\n• Minimum 2 years of research/product development laboratory experience.\n\n• Proficient in in vitro biochemical assays and analytical techniques such as HPLC, GC or LC-MS/MS.\n\n• Enzyme activity testing and GLP/ISO laboratory experience are advantages.\n 📩 Email your resume to alexgoh@recruitexpress.com.sg or Telegram @alexgohhl.\n ➖\n Alex Goh Hock Leong\n CEI No.: R1763413\n Recruit Express Pte Ltd (Healthcare & Life Sciences)\n EA Licence No.: 99C4599",
+  "posted": "2026-12-18",
+  "original_posted": "2026-12-18",
+  "expiry": "2026-12-25",
+  "salary": {
+   "min": 3000,
+   "max": 3500,
+   "source": "stated on MyCareersFuture"
+  },
+  "employment_type": "Contract",
+  "position_level": "Executive",
+  "min_years": 0,
+  "applications": 0,
+  "views": 1,
+  "vacancies": 1,
+  "skills": [
+   "Clinical Research Associate",
+   "Biochemistry",
+   "GLP (Good Laboratory Practice)",
+   "LC-MS",
+   "Microbiology",
+   "Human Nutrition",
+   "Chemistry",
+   "Technical Report Writing",
+   "Biological Assays",
+   "Molecular Biology",
+   "Animal Science",
+   "Biological Sciences",
+   "Experimental Research",
+   "Lab Production",
+   "Lab Equipment"
+  ],
+  "categories": [
+   "Sciences / Laboratory / R&D"
+  ],
+  "location": null,
+  "district": "Islandwide",
+  "employer": "Recruit Express Pte Ltd",
+  "sector": "Recruitment agency",
+  "score": 15.5,
+  "focus": [
+   "Molecular biology",
+   "Infection / microbiology"
+  ],
+  "hands_on": "Medium",
+  "immuno_terms": [],
+  "role_family": "Research Associate / Officer",
+  "techniques": [
+   "Microbiology",
+   "Mass spec / proteomics"
+  ],
+  "degree": "Not stated",
+  "contract": "Contract",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "active": true,
+  "last_checked": "2026-12-18",
+  "salary_compare": {
+   "family": "Research Associate / Officer",
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
+   "max": 7000,
+   "diff_pct": -31,
+   "label": "Below market"
+  },
+  "pros": [
+   "Low competition so far: 0 applications"
+  ],
+  "cons": [
+   "Pay is about 31% below the median for Research Associate / Officer posts",
+   "Contract – check renewal and grant funding"
+  ]
+ },
+ {
   "id": "mcf-1f855d3a2c95df13db4afd1226d30561",
   "source": "MyCareersFuture",
   "title": "Lab Technologist",
@@ -4575,8 +4830,8 @@
   "employment_type": "Full Time",
   "position_level": "Junior Executive",
   "min_years": 1,
-  "applications": 13,
-  "views": 101,
+  "applications": 17,
+  "views": 110,
   "vacancies": 2,
   "skills": [
    "Standard Operating Procedures",
@@ -4633,7 +4888,6 @@
   },
   "pros": [
    "Permanent / full-time role",
-   "Low competition so far: 13 applications",
    "Open to Bachelor holders",
    "Industry setting: often better pay progression"
   ],
@@ -4657,8 +4911,8 @@
   "employment_type": "Contract, Full Time",
   "position_level": "Executive",
   "min_years": 1,
-  "applications": 21,
-  "views": 279,
+  "applications": 23,
+  "views": 286,
   "vacancies": 1,
   "skills": [
    "Fish biology",
@@ -4707,13 +4961,13 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
-   "diff_pct": 2,
+   "diff_pct": 1,
    "label": "Around market"
   },
   "pros": [
@@ -4744,8 +4998,8 @@
   "employment_type": "Contract, Full Time",
   "position_level": "Executive",
   "min_years": 1,
-  "applications": 28,
-  "views": 325,
+  "applications": 29,
+  "views": 332,
   "vacancies": 1,
   "skills": [
    "Fish biology",
@@ -4792,13 +5046,13 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
-   "diff_pct": 2,
+   "diff_pct": 1,
    "label": "Around market"
   },
   "pros": [
@@ -4829,7 +5083,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 68,
-  "views": 439,
+  "views": 447,
   "vacancies": 1,
   "skills": [
    "Molecular Diagnostics",
@@ -4910,7 +5164,7 @@
   "employment_type": "Permanent",
   "position_level": "Executive",
   "min_years": 1,
-  "applications": 2,
+  "applications": 3,
   "views": 120,
   "vacancies": 1,
   "skills": [
@@ -4968,7 +5222,7 @@
   },
   "pros": [
    "Permanent / full-time role",
-   "Low competition so far: 2 applications"
+   "Low competition so far: 3 applications"
   ],
   "cons": [
    "Pay is about 23% below the median for Research Assistant / Technician posts"
@@ -4993,7 +5247,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 20,
-  "views": 452,
+  "views": 454,
   "vacancies": 2,
   "skills": [
    "Biochemistry",
@@ -5050,6 +5304,91 @@
   ]
  },
  {
+  "id": "mcf-34c69159374feb06be738fc947c1ffd8",
+  "source": "MyCareersFuture",
+  "title": "SG54 Scientist, R&D Bioapplications",
+  "url": "https://www.mycareersfuture.gov.sg/job/healthcare/sg54-scientist-rd-bioapplications-curiox-biosystems-34c69159374feb06be738fc947c1ffd8",
+  "api_url": "https://api.mycareersfuture.gov.sg/v2/jobs/34c69159374feb06be738fc947c1ffd8",
+  "description": "SG54 Scientist, R&DBioapplications (Singapore) \n Location: Singapore (Sembawang)\n Reports to: Manager, Bioapplications\n Curiox builds automation that gives labs consistent, high-quality cell preparation for analysis. We are looking for a Scientist to lead projects that create the next Pluto workflows and consumables, from the first idea to a validated result.\n Why This Role? \n • You lead projects that create new automation solutions for cell analysis.\n • You work with the design lead on new plate and tip concepts. Your data shapes the design.\n • You decide what to test next and carry it through to validation.\n • You work with R&D, including engineering and software, with the field application and engineering teams, and with commercial teams.\n What You’ll Do \n • Lead projects. Define the question, design the experiments and tests, run them, and decide the next step.\n • Develop and optimise cell-based workflows on Pluto.\n • Test new plate and tip concepts. Turn the data into design feedback.\n • Plan and run V&V studies, with statistics and traceable reports.\n • Direct the experiments of Research Associates on your projects.\n Who You Are \n Must-Haves \n • PhD (fresh graduates welcome), or MSc with 3 or more years of lab experience.\n • Degree in Biomedical Engineering, Life Sciences, Bioengineering or a related discipline.\n • You have designed your own experiments, panels or assays.\n • You can plan a project, set priorities and write it up clearly.\n Good to Have \n • Flow cytometry. Strongly preferred. We will consider strong candidates without it.\n • Cell staining, thawing or whole blood processing.\n • Prototyping, device development or liquid handling.\n Success Profile \n • Methodical and data-driven in laboratory execution.\n • Receptive to feedback and structured training.\n • Persistent in troubleshooting experimental inconsistencies.\n • Collaborative within R&D, field application and engineering teams.\n • Curious. Offers ideas and tests them.\n Why Join Curiox? \n You will join a team focused on strengthening assay reliability and automation quality to support scientific users globally. Within Bioapplications & Customer Experience, this role contributes to internal R&D execution that directly enhances the performance and usability of Curiox platforms.\n To apply, send your resume to chelseat@curiox.com with the subject line:\n SG54 Scientist \n No agencies please. Due to the high volume of applications, only shortlisted candidates will be contacted.",
+  "posted": "2026-12-18",
+  "original_posted": "2026-12-18",
+  "expiry": "2027-01-17",
+  "salary": {
+   "min": 6000,
+   "max": 7000,
+   "source": "stated on MyCareersFuture"
+  },
+  "employment_type": "Full Time",
+  "position_level": "Professional",
+  "min_years": 3,
+  "applications": 1,
+  "views": 4,
+  "vacancies": 1,
+  "skills": [
+   "Leadership",
+   "Troubleshooting",
+   "Laboratory Safety",
+   "Data Analysis",
+   "Technical Troubleshooting",
+   "Research Project Management",
+   "Assay Development",
+   "Problem Solving",
+   "Cell Culture",
+   "ad hoc data analysis",
+   "Laboratory Techniques",
+   "Technical Report Writing",
+   "Laboratory Automation",
+   "Sample Preparation",
+   "Attention to Detail"
+  ],
+  "categories": [
+   "Healthcare / Pharmaceutical"
+  ],
+  "location": "NORDCOM TWO, GAMBAS CRESCENT",
+  "district": "D27 Sembawang, Yishun",
+  "employer": "Curiox Biosystems Pte. Ltd.",
+  "sector": "Industry",
+  "score": 15.5,
+  "focus": [
+   "Immunology"
+  ],
+  "hands_on": "Medium",
+  "immuno_terms": [
+   "flow cytometr"
+  ],
+  "role_family": "Scientist",
+  "techniques": [
+   "Flow cytometry"
+  ],
+  "degree": "Masters",
+  "contract": "Full Time",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "active": true,
+  "last_checked": "2026-12-18",
+  "salary_compare": {
+   "family": "Scientist",
+   "n": 13,
+   "p25": 5750,
+   "median": 6500,
+   "p75": 7125,
+   "min": 3000,
+   "max": 11850,
+   "diff_pct": 0,
+   "label": "Around market"
+  },
+  "pros": [
+   "Immunology focus",
+   "Permanent / full-time role",
+   "Low competition so far: 1 applications",
+   "Industry setting: often better pay progression"
+  ],
+  "cons": [
+   "Asks for at least a Master's degree",
+   "Mentions PhD (preferred or alternative) – check the exact wording"
+  ]
+ },
+ {
   "id": "mcf-97cfe090e60a360c3dacf5eaa778e344",
   "source": "MyCareersFuture",
   "title": "Cell Culture Engineer",
@@ -5067,8 +5406,8 @@
   "employment_type": "Full Time",
   "position_level": "Executive",
   "min_years": 2,
-  "applications": 10,
-  "views": 207,
+  "applications": 11,
+  "views": 214,
   "vacancies": 1,
   "skills": [
    "Sampling",
@@ -5131,7 +5470,7 @@
   "pros": [
    "Immunology focus",
    "Permanent / full-time role",
-   "Low competition so far: 10 applications",
+   "Low competition so far: 11 applications",
    "Open to Diploma holders",
    "Industry setting: often better pay progression"
   ],
@@ -5155,8 +5494,8 @@
   "employment_type": "Full Time",
   "position_level": "Executive",
   "min_years": 2,
-  "applications": 39,
-  "views": 308,
+  "applications": 40,
+  "views": 313,
   "vacancies": 3,
   "skills": [
    "Operational Requirements",
@@ -5276,59 +5615,6 @@
   ]
  },
  {
-  "id": "astar-59892644",
-  "source": "A*STAR Careers",
-  "title": "Research Officer (RP Lab), IMCB",
-  "url": "https://careers.a-star.edu.sg/job/Research-Officer-%28RP-Lab%29%2C-IMCB/59892644/",
-  "description": "The Institute of Molecular and Cell Biology (IMCB) is a research institute under Singapore’s Agency for Science, Technology and Research (A*STAR). IMCB conducts fundamental and translational biomedical research across areas including neuroscience, cell biology, disease modelling and therapeutic discovery. The institute provides a collaborative environment with access to multidisciplinary expertise, advanced research platforms and partnerships across academia, healthcare and industry.\n\n The Institute of Molecular and Cell Biology (IMCB) is a research institute under Singapore’s Agency for Science, Technology and Research (A*STAR). IMCB conducts fundamental and translational biomedical research across areas including neuroscience, cell biology, disease modelling and therapeutic discovery. The institute provides a collaborative environment with access to multidisciplinary expertise, advanced research platforms and partnerships across academia, healthcare and industry.\n\n We are looking for a Research Officer to support the development human induced pluripotent stem cell (iPSC)-based models to study glial cell biology in neurological and neurodegenerative diseases in the Patani lab at A*STAR IMCB. The Patani lab has played a pioneering role in neurodegenerative disease modelling focused on ALS using human patient derived iPSCs neuronal cultures. With the beginning of this new chapter in A*STAR, the lab is looking for a biologist to join the group. This means that the candidate has the opportunity to be involved in projects starting from experimental design through to target prioritisation, validation and mechanistic deconvolution. \n\n The candidate will have the opportunity to support key projects focused on the role of glia in ALS, and specifically on the role of deregulated RNA metabolism in motor neuron disease (ALS), where the lab has published some key papers (for example: Luisier et al Nature Communications 2018; Tyzack et al Brain 2021; Ziff et al Nature Communications 2023; Ziff et al Neuron 2023; Neeves et al Science Advances 2025) and reviews (for example: Petrić Howe et al Trends in Neuroscience 2023; Patani et al Nature Reviews Neurology 2023; Balendra et al Lancet Neurology 2025).\n\n Key Responsibilities\n\n• Culture, maintain and bank human iPSC lines, including routine quality control and documentation.\n\n• Perform differentiation of iPSCs into neural and glial cell types, including astrocytes, microglia, oligodendrocyte-lineage cells and neurons.\n\n• Support the establishment and maintenance of disease-relevant cellular models, including co-culture and organoid systems.\n\n• Perform routine molecular, cellular, imaging and functional assays to characterise cellular phenotypes.\n\n• Support generation and characterisation of genetically modified or isogenic iPSC lines using CRISPR or related techniques.\n\n• Collect, organise and perform basic analysis of experimental data and maintain accurate experimental records.\n\n• Assist with optimisation and troubleshooting of experimental protocols.\n\n• Support general laboratory operations, including reagent preparation, inventory management and maintenance of laboratory equipment.\n\n• Work closely with scientists and other research staff to support ongoing research projects.\n\n• Maintain high standards of laboratory safety, experimental reproducibility and good research practices.\n\n Job Requirements\n\n• Bachelor’s or Master’s degree in biological sciences, biomedical sciences, biotechnology, neuroscience, cell biology or a related discipline.\n\n• Prior laboratory experience in mammalian cell culture is preferred.\n\n• Experience with human pluripotent stem cell culture or differentiation would be advantageous.\n\n• Familiarity with molecular biology techniques, immunostaining, microscopy or cellular assays would be beneficial.\n\n• Experience with CRISPR or neural/glial cell models would be an advantage but is not essential.\n\n• Good laboratory organisation, record-keeping and troubleshooting skills.\n\n• Careful and consistent in performing experimental procedures and maintaining cell cultures.\n\n• Able to work effectively both independently and as part of a research team.",
-  "posted": "2026-12-14",
-  "expiry": null,
-  "salary": null,
-  "employment_type": null,
-  "location": "SG",
-  "employer": "A*STAR",
-  "sector": "Research institute",
-  "score": 15.5,
-  "focus": [
-   "Molecular biology",
-   "Cell biology"
-  ],
-  "hands_on": "Medium",
-  "immuno_terms": [],
-  "role_family": "Research Associate / Officer",
-  "techniques": [
-   "Cell culture",
-   "CRISPR / gene editing",
-   "Microscopy / imaging",
-   "Organoids / stem cells"
-  ],
-  "degree": "Bachelor",
-  "contract": "Not stated",
-  "min_years": null,
-  "first_seen": "2026-12-14",
-  "last_seen": "2026-12-18",
-  "active": true,
-  "last_checked": "2026-12-18",
-  "salary_compare": {
-   "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
-   "max": 7000,
-   "label": "Not stated – typical range shown"
-  },
-  "pros": [
-   "Broad technique exposure: Cell culture, CRISPR / gene editing, Microscopy / imaging, Organoids / stem cells",
-   "Open to Bachelor holders",
-   "Academic / institute setting: publications and training"
-  ],
-  "cons": [
-   "Salary is not stated in the post"
-  ]
- },
- {
   "id": "singhealth-52268944",
   "source": "SingHealth Careers",
   "title": "Research Officer",
@@ -5363,11 +5649,11 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
    "label": "Not stated – typical range shown"
   },
@@ -5435,6 +5721,59 @@
   ]
  },
  {
+  "id": "astar-59892644",
+  "source": "A*STAR Careers",
+  "title": "Research Officer (RP Lab), IMCB",
+  "url": "https://careers.a-star.edu.sg/job/Research-Officer-%28RP-Lab%29%2C-IMCB/59892644/",
+  "description": "The Institute of Molecular and Cell Biology (IMCB) is a research institute under Singapore’s Agency for Science, Technology and Research (A*STAR). IMCB conducts fundamental and translational biomedical research across areas including neuroscience, cell biology, disease modelling and therapeutic discovery. The institute provides a collaborative environment with access to multidisciplinary expertise, advanced research platforms and partnerships across academia, healthcare and industry.\n\n The Institute of Molecular and Cell Biology (IMCB) is a research institute under Singapore’s Agency for Science, Technology and Research (A*STAR). IMCB conducts fundamental and translational biomedical research across areas including neuroscience, cell biology, disease modelling and therapeutic discovery. The institute provides a collaborative environment with access to multidisciplinary expertise, advanced research platforms and partnerships across academia, healthcare and industry.\n\n We are looking for a Research Officer to support the development human induced pluripotent stem cell (iPSC)-based models to study glial cell biology in neurological and neurodegenerative diseases in the Patani lab at A*STAR IMCB. The Patani lab has played a pioneering role in neurodegenerative disease modelling focused on ALS using human patient derived iPSCs neuronal cultures. With the beginning of this new chapter in A*STAR, the lab is looking for a biologist to join the group. This means that the candidate has the opportunity to be involved in projects starting from experimental design through to target prioritisation, validation and mechanistic deconvolution. \n\n The candidate will have the opportunity to support key projects focused on the role of glia in ALS, and specifically on the role of deregulated RNA metabolism in motor neuron disease (ALS), where the lab has published some key papers (for example: Luisier et al Nature Communications 2018; Tyzack et al Brain 2021; Ziff et al Nature Communications 2023; Ziff et al Neuron 2023; Neeves et al Science Advances 2025) and reviews (for example: Petrić Howe et al Trends in Neuroscience 2023; Patani et al Nature Reviews Neurology 2023; Balendra et al Lancet Neurology 2025).\n\n Key Responsibilities\n\n• Culture, maintain and bank human iPSC lines, including routine quality control and documentation.\n\n• Perform differentiation of iPSCs into neural and glial cell types, including astrocytes, microglia, oligodendrocyte-lineage cells and neurons.\n\n• Support the establishment and maintenance of disease-relevant cellular models, including co-culture and organoid systems.\n\n• Perform routine molecular, cellular, imaging and functional assays to characterise cellular phenotypes.\n\n• Support generation and characterisation of genetically modified or isogenic iPSC lines using CRISPR or related techniques.\n\n• Collect, organise and perform basic analysis of experimental data and maintain accurate experimental records.\n\n• Assist with optimisation and troubleshooting of experimental protocols.\n\n• Support general laboratory operations, including reagent preparation, inventory management and maintenance of laboratory equipment.\n\n• Work closely with scientists and other research staff to support ongoing research projects.\n\n• Maintain high standards of laboratory safety, experimental reproducibility and good research practices.\n\n Job Requirements\n\n• Bachelor’s or Master’s degree in biological sciences, biomedical sciences, biotechnology, neuroscience, cell biology or a related discipline.\n\n• Prior laboratory experience in mammalian cell culture is preferred.\n\n• Experience with human pluripotent stem cell culture or differentiation would be advantageous.\n\n• Familiarity with molecular biology techniques, immunostaining, microscopy or cellular assays would be beneficial.\n\n• Experience with CRISPR or neural/glial cell models would be an advantage but is not essential.\n\n• Good laboratory organisation, record-keeping and troubleshooting skills.\n\n• Careful and consistent in performing experimental procedures and maintaining cell cultures.\n\n• Able to work effectively both independently and as part of a research team.",
+  "posted": "2026-12-14",
+  "expiry": null,
+  "salary": null,
+  "employment_type": null,
+  "location": "SG",
+  "employer": "A*STAR",
+  "sector": "Research institute",
+  "score": 15.5,
+  "focus": [
+   "Molecular biology",
+   "Cell biology"
+  ],
+  "hands_on": "Medium",
+  "immuno_terms": [],
+  "role_family": "Research Associate / Officer",
+  "techniques": [
+   "Cell culture",
+   "CRISPR / gene editing",
+   "Microscopy / imaging",
+   "Organoids / stem cells"
+  ],
+  "degree": "Bachelor",
+  "contract": "Not stated",
+  "min_years": null,
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-18",
+  "active": true,
+  "last_checked": "2026-12-18",
+  "salary_compare": {
+   "family": "Research Associate / Officer",
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
+   "max": 7000,
+   "label": "Not stated – typical range shown"
+  },
+  "pros": [
+   "Broad technique exposure: Cell culture, CRISPR / gene editing, Microscopy / imaging, Organoids / stem cells",
+   "Open to Bachelor holders",
+   "Academic / institute setting: publications and training"
+  ],
+  "cons": [
+   "Salary is not stated in the post"
+  ]
+ },
+ {
   "id": "astar-58781144",
   "source": "A*STAR Careers",
   "title": "Research Officer, Cell Therapies",
@@ -5471,11 +5810,11 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
    "label": "Not stated – typical range shown"
   },
@@ -5574,11 +5913,11 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
    "label": "Not stated – typical range shown"
   },
@@ -5609,7 +5948,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 144,
-  "views": 885,
+  "views": 887,
   "vacancies": 2,
   "skills": [
    "Release Testing",
@@ -5693,7 +6032,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 149,
-  "views": 955,
+  "views": 957,
   "vacancies": 2,
   "skills": [
    "Release Testing",
@@ -5791,11 +6130,11 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
    "label": "Not stated – typical range shown"
   },
@@ -5929,7 +6268,7 @@
   "position_level": "Senior Executive",
   "min_years": 2,
   "applications": 21,
-  "views": 311,
+  "views": 313,
   "vacancies": 1,
   "skills": [
    "Internal Audit Function Management",
@@ -6011,7 +6350,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 1,
-  "views": 54,
+  "views": 59,
   "vacancies": 1,
   "skills": [
    "Scientific Writing and Communication",
@@ -6097,7 +6436,7 @@
   "position_level": "Non-executive",
   "min_years": 5,
   "applications": 5,
-  "views": 75,
+  "views": 77,
   "vacancies": 1,
   "skills": [
    "Constructability",
@@ -6199,7 +6538,7 @@
    }
   ],
   "applications": 34,
-  "views": 438,
+  "views": 440,
   "skills": [
    "Cancer Research",
    "Informed Consent",
@@ -6355,11 +6694,11 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
    "label": "Not stated – typical range shown"
   },
@@ -6391,7 +6730,7 @@
   "position_level": "Senior Executive",
   "min_years": 5,
   "applications": 4,
-  "views": 120,
+  "views": 122,
   "vacancies": 2,
   "skills": [
    "Enquiries From Patients",
@@ -6473,7 +6812,7 @@
   "position_level": "Executive",
   "min_years": 1,
   "applications": 111,
-  "views": 902,
+  "views": 905,
   "vacancies": 2,
   "skills": [
    "Enquiries From Patients",
@@ -6554,7 +6893,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 0,
   "applications": 7,
-  "views": 139,
+  "views": 140,
   "vacancies": 10,
   "skills": [
    "Biochemistry",
@@ -6638,7 +6977,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 3,
-  "views": 88,
+  "views": 91,
   "vacancies": 2,
   "skills": [
    "Deep Learning",
@@ -6716,8 +7055,8 @@
   "employment_type": "Permanent, Full Time",
   "position_level": "Junior Executive",
   "min_years": 1,
-  "applications": 106,
-  "views": 759,
+  "applications": 107,
+  "views": 778,
   "vacancies": 1,
   "skills": [
    "Environmental Monitoring",
@@ -6763,13 +7102,13 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
-   "diff_pct": -5,
+   "diff_pct": -6,
    "label": "Around market"
   },
   "pros": [
@@ -6777,7 +7116,7 @@
    "Industry setting: often better pay progression"
   ],
   "cons": [
-   "High competition: 106 applications already"
+   "High competition: 107 applications already"
   ]
  },
  {
@@ -6798,8 +7137,8 @@
   "employment_type": "Full Time",
   "position_level": "Fresh/entry level",
   "min_years": 0,
-  "applications": 27,
-  "views": 297,
+  "applications": 28,
+  "views": 305,
   "vacancies": 1,
   "skills": [
    "Manufacturing Operations Management",
@@ -6970,8 +7309,8 @@
   "employment_type": "Full Time",
   "position_level": "Senior Executive",
   "min_years": 3,
-  "applications": 12,
-  "views": 111,
+  "applications": 13,
+  "views": 114,
   "vacancies": 1,
   "skills": [
    "Clinical Management",
@@ -7029,7 +7368,7 @@
   "pros": [
    "Immunology focus",
    "Permanent / full-time role",
-   "Low competition so far: 12 applications",
+   "Low competition so far: 13 applications",
    "Industry setting: often better pay progression"
   ],
   "cons": [
@@ -7070,11 +7409,11 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
    "label": "Not stated – typical range shown"
   },
@@ -7124,11 +7463,11 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Lab / Research Manager",
-   "n": 4,
-   "p25": 7250,
-   "median": 8000,
-   "p75": 9975,
-   "min": 6500,
+   "n": 5,
+   "p25": 6500,
+   "median": 7500,
+   "p75": 8500,
+   "min": 6000,
    "max": 14400,
    "label": "Not stated – typical range shown"
   },
@@ -7158,8 +7497,8 @@
   "employment_type": "Full Time",
   "position_level": "Senior Executive",
   "min_years": 5,
-  "applications": 8,
-  "views": 175,
+  "applications": 10,
+  "views": 178,
   "vacancies": 1,
   "skills": [
    "Applications",
@@ -7200,19 +7539,19 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Scientist",
-   "n": 12,
-   "p25": 5688,
-   "median": 6550,
-   "p75": 7281,
+   "n": 13,
+   "p25": 5750,
+   "median": 6500,
+   "p75": 7125,
    "min": 3000,
    "max": 11850,
-   "diff_pct": 34,
+   "diff_pct": 35,
    "label": "Above market"
   },
   "pros": [
-   "Pay is about 34% above the median for Scientist posts",
+   "Pay is about 35% above the median for Scientist posts",
    "Permanent / full-time role",
-   "Low competition so far: 8 applications",
+   "Low competition so far: 10 applications",
    "Open to Bachelor holders",
    "Industry setting: often better pay progression"
   ],
@@ -7322,8 +7661,8 @@
   "employment_type": "Full Time",
   "position_level": "Executive",
   "min_years": 2,
-  "applications": 3,
-  "views": 148,
+  "applications": 4,
+  "views": 151,
   "vacancies": 1,
   "skills": [
    "Biochemistry",
@@ -7380,7 +7719,7 @@
   },
   "pros": [
    "Permanent / full-time role",
-   "Low competition so far: 3 applications",
+   "Low competition so far: 4 applications",
    "Open to Diploma holders",
    "Industry setting: often better pay progression"
   ],
@@ -7407,7 +7746,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 0,
   "applications": 122,
-  "views": 945,
+  "views": 946,
   "vacancies": 1,
   "skills": [
    "GMP Environment",
@@ -7453,13 +7792,13 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
-   "diff_pct": -25,
+   "diff_pct": -26,
    "label": "Below market"
   },
   "pros": [
@@ -7469,7 +7808,7 @@
    "Industry setting: often better pay progression"
   ],
   "cons": [
-   "Pay is about 25% below the median for Research Associate / Officer posts",
+   "Pay is about 26% below the median for Research Associate / Officer posts",
    "High competition: 122 applications already"
   ]
  },
@@ -7492,7 +7831,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 2,
-  "views": 41,
+  "views": 45,
   "vacancies": 1,
   "skills": [
    "Laboratory Equipment Maintenance and Calibration Management",
@@ -7576,7 +7915,7 @@
   "position_level": "Non-executive",
   "min_years": 1,
   "applications": 11,
-  "views": 380,
+  "views": 381,
   "vacancies": 2,
   "skills": [
    "Communication",
@@ -7656,7 +7995,7 @@
   "position_level": "Non-executive",
   "min_years": 1,
   "applications": 5,
-  "views": 143,
+  "views": 148,
   "vacancies": 2,
   "skills": [
    "Microsoft Office",
@@ -7737,7 +8076,7 @@
   "position_level": "Professional",
   "min_years": 5,
   "applications": 3,
-  "views": 189,
+  "views": 195,
   "vacancies": 1,
   "skills": [
    "Requirement Specification",
@@ -7822,7 +8161,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 67,
-  "views": 618,
+  "views": 624,
   "vacancies": 1,
   "skills": [
    "Troubleshooting",
@@ -8173,7 +8512,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 0,
   "applications": 1,
-  "views": 75,
+  "views": 76,
   "vacancies": 1,
   "skills": [
    "Spirometry",
@@ -8268,11 +8607,11 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
    "label": "Not stated – typical range shown"
   },
@@ -8445,17 +8784,17 @@
   "last_checked": "2026-12-13",
   "salary_compare": {
    "family": "Scientist",
-   "n": 12,
-   "p25": 5688,
-   "median": 6550,
-   "p75": 7281,
+   "n": 13,
+   "p25": 5750,
+   "median": 6500,
+   "p75": 7125,
    "min": 3000,
    "max": 11850,
-   "diff_pct": 81,
+   "diff_pct": 82,
    "label": "Above market"
   },
   "pros": [
-   "Pay is about 81% above the median for Scientist posts",
+   "Pay is about 82% above the median for Scientist posts",
    "Immunology focus",
    "Strong hands-on wet-lab content",
    "Broad technique exposure: ELISA / immunoassay, PCR / qPCR, Western blot / protein, Animal work (in vivo)",
@@ -8658,11 +8997,11 @@
   "last_checked": "2026-12-17",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
    "label": "Not stated – typical range shown"
   },
@@ -8751,13 +9090,13 @@
   "last_checked": "2026-12-16",
   "salary_compare": {
    "family": "Scientist",
-   "n": 12,
-   "p25": 5688,
-   "median": 6550,
-   "p75": 7281,
+   "n": 13,
+   "p25": 5750,
+   "median": 6500,
+   "p75": 7125,
    "min": 3000,
    "max": 11850,
-   "diff_pct": -1,
+   "diff_pct": 0,
    "label": "Around market"
   },
   "pros": [
@@ -8838,13 +9177,13 @@
   "last_checked": "2026-12-14",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
-   "diff_pct": 6,
+   "diff_pct": 5,
    "label": "Around market"
   },
   "pros": [
@@ -8927,13 +9266,13 @@
   "last_checked": "2026-12-15",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
-   "diff_pct": 6,
+   "diff_pct": 5,
    "label": "Around market"
   },
   "pros": [
@@ -9005,17 +9344,17 @@
   "last_checked": "2026-12-16",
   "salary_compare": {
    "family": "Research Associate / Officer",
-   "n": 11,
-   "p25": 4488,
-   "median": 4650,
-   "p75": 4750,
-   "min": 3500,
+   "n": 14,
+   "p25": 4444,
+   "median": 4700,
+   "p75": 4900,
+   "min": 3250,
    "max": 7000,
-   "diff_pct": 51,
+   "diff_pct": 49,
    "label": "Above market"
   },
   "pros": [
-   "Pay is about 51% above the median for Research Associate / Officer posts",
+   "Pay is about 49% above the median for Research Associate / Officer posts",
    "Permanent / full-time role",
    "Academic / institute setting: publications and training"
   ],
