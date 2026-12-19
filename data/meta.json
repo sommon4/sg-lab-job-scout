@@ -1,30 +1,26 @@
 {
- "updated": "2026-12-19T10:04+08:00",
+ "updated": "2026-12-19T18:16+08:00",
  "today": "2026-12-19",
  "counts": {
-  "active": 122,
+  "active": 123,
   "new_today": 1,
-  "closed_today": 3,
-  "tracked": 139,
+  "closed_today": 0,
+  "tracked": 140,
   "ai_enriched_this_run": 0
  },
  "new_ids": [
-  "mcf-f9a3a10e6299d8820c41ac0c7ec87a93"
+  "astar-54582044"
  ],
- "closed_ids": [
-  "mcf-cf5bafd8bfb12fcfc8a60ae447839f7b",
-  "mcf-4af9a456da7a1ad962090983e94ca9a5",
-  "mcf-9dd2aa48cf1817cf2904331fb5f37ab8"
- ],
+ "closed_ids": [],
  "news": [
   {
    "type": "summary",
-   "text": "1 new job(s) today, 3 closed, 122 open in total."
+   "text": "1 new job(s) today, 0 closed, 123 open in total."
   },
   {
    "type": "new",
-   "id": "mcf-f9a3a10e6299d8820c41ac0c7ec87a93",
-   "text": "NEW: Medical Laboratory Technologist (Microbiology) – Woodlandshealth Pte. Ltd."
+   "id": "astar-54582044",
+   "text": "NEW: Scientist, Molecular Diagnostics | Diagnostics Development Hub (DxD) | A*STAR – A*STAR"
   },
   {
    "type": "closing",
@@ -54,27 +50,27 @@
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 683,
+   "fetched": 686,
    "status": "ok",
    "kept": 57
   },
   "NUS Careers": {
-   "fetched": 137,
+   "fetched": 133,
    "status": "ok",
    "kept": 17
   },
   "A*STAR Careers": {
-   "fetched": 129,
+   "fetched": 123,
    "status": "ok",
-   "kept": 17
+   "kept": 18
   },
   "SingHealth Careers": {
-   "fetched": 136,
+   "fetched": 146,
    "status": "ok",
    "kept": 9
   },
   "NHG Health Careers": {
-   "fetched": 123,
+   "fetched": 126,
    "status": "ok",
    "kept": 12
   },
@@ -85,7 +81,7 @@
  },
  "removed_for_degree": {
   "postdoc / research fellow title": 47,
-  "PhD required": 42
+  "PhD required": 38
  },
  "benchmarks": {
   "Research Assistant / Technician": {
@@ -192,14 +188,14 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 274,
+ "run_seconds": 260,
  "log": [
-  "Run started 2026-12-19T10:04+08:00 SGT",
-  "MyCareersFuture: 683 unique postings from 30 searches",
-  "NUS Careers: 137 unique postings",
-  "A*STAR Careers: 129 unique postings",
-  "SingHealth Careers: 136 unique postings",
-  "NHG Health Careers: 123 unique postings",
+  "Run started 2026-12-19T18:16+08:00 SGT",
+  "MyCareersFuture: 686 unique postings from 30 searches",
+  "NUS Careers: 133 unique postings",
+  "A*STAR Careers: 123 unique postings",
+  "SingHealth Careers: 146 unique postings",
+  "NHG Health Careers: 126 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
  "ai_enabled": false

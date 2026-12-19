@@ -17,8 +17,8 @@
   "employment_type": "Contract",
   "position_level": "Professional",
   "min_years": 1,
-  "applications": 60,
-  "views": 545,
+  "applications": 61,
+  "views": 552,
   "vacancies": 2,
   "skills": [
    "Microbiology",
@@ -227,6 +227,68 @@
   ]
  },
  {
+  "id": "astar-61698844",
+  "source": "A*STAR Careers",
+  "title": "Scientist / Vaccines and Immunotherapeutics",
+  "url": "https://careers.a-star.edu.sg/job/Scientist-Vaccines-and-Immunotherapeutics/61698844/",
+  "description": "About NATi: \n\n The Nucleic Acid Therapeutics Initiative (NATi), hosted by A*STAR, is Singapore’s national platform dedicated to advancing RNA-based medicines and revolutionising drug and vaccine development. NATi’s mission is to establish Singapore as a globally recognised hub of excellence in nucleic acid therapeutics research, clinical translation, and commercialisation.\n\n NATi focuses on key RNA modalities such as antisense oligonucleotides (ASOs), small interfering RNA (siRNA), and messenger RNA (mRNA). To drive this vision, NATi is building a biotech-like translational engine focused on asset and technology development spanning discovery to clinical development.\n\n We are actively seeking highly motivated, experienced and committed scientists to join us in advancing the next generation of RNA-based vaccines and therapeutics.\n\n Position Overview \n\n The Scientist / Vaccines and Immunotherapeutics will support discovery-to-preclinical research on mRNA vaccines and immunotherapies for inflammatory and autoimmune diseases, focusing on immune tolerance and regulatory T cell (Treg/Tr1) biology. The role will establish and run fit-for-purpose in vitro assays and in vivo disease models that generate efficacy, mechanism-of-action and biomarker data for lead candidate selection, working with cross-functional teams to advance programmes toward IND-enabling studies.\n\n Key Responsibilities \n\n• Develop, optimise and run fit-for-purpose in vitro assays to assess the immunogenicity, tolerogenicity and efficacy of mRNA candidates, including antigen-specific T cell activation, proliferation, cytokine, Treg suppression and protein expression assays.\n\n• Plan and perform in vivo immunogenicity and biodistribution studies.\n\n• Analyse blood and tissues ex vivo (e.g. flow cytometry, cytokine profiling, histology) to characterise immune responses and define mechanism of action.\n\n• Manage procurement and day-to-day laboratory operations.\n\n• Independently write protocols and SOPs to ensure reproducibility, compliance and regulatory readiness.\n\n• Prepare study reports, data packages and presentations to support decision-making and regulatory submissions, and communicate results clearly to internal and external stakeholders.\n\n• Maintain accurate records in LIMS/ELN to ensure data integrity.\n\n• Collaborate with scientists across functions.\n\n• Train and mentor junior scientists and lab staff.\n\n• Keep up to date with immunology and autoimmunity literature and emerging platforms, and provide expertise on cellular and humoral immune responses to vaccines.",
+  "posted": "2026-12-19",
+  "expiry": null,
+  "salary": null,
+  "employment_type": null,
+  "location": "SG",
+  "employer": "A*STAR",
+  "sector": "Research institute",
+  "score": 31.5,
+  "focus": [
+   "Immunology"
+  ],
+  "hands_on": "Medium",
+  "immuno_terms": [
+   "immunolog",
+   "immune",
+   "immunotherap",
+   "t cell",
+   "cytokine",
+   "flow cytometr",
+   "vaccine",
+   "autoimmun"
+  ],
+  "role_family": "Scientist",
+  "techniques": [
+   "Flow cytometry",
+   "Western blot / protein",
+   "Histology / IHC",
+   "Animal work (in vivo)"
+  ],
+  "degree": "Not stated",
+  "contract": "Not stated",
+  "min_years": null,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-19",
+  "active": true,
+  "last_checked": "2026-12-19",
+  "salary_compare": {
+   "family": "Scientist",
+   "n": 13,
+   "p25": 5750,
+   "median": 6500,
+   "p75": 7125,
+   "min": 3000,
+   "max": 11850,
+   "label": "Not stated – typical range shown"
+  },
+  "pros": [
+   "Immunology focus",
+   "Broad technique exposure: Flow cytometry, Western blot / protein, Histology / IHC, Animal work (in vivo)",
+   "Academic / institute setting: publications and training"
+  ],
+  "cons": [
+   "Salary is not stated in the post",
+   "Includes animal work (in vivo) – note if this matters to you"
+  ]
+ },
+ {
   "id": "astar-62241844",
   "source": "A*STAR Careers",
   "title": "Research Officer, Infectious Diseases",
@@ -286,68 +348,6 @@
   ],
   "cons": [
    "Salary is not stated in the post"
-  ]
- },
- {
-  "id": "astar-61698844",
-  "source": "A*STAR Careers",
-  "title": "Scientist / Vaccines and Immunotherapeutics",
-  "url": "https://careers.a-star.edu.sg/job/Scientist-Vaccines-and-Immunotherapeutics/61698844/",
-  "description": "About NATi: \n\n The Nucleic Acid Therapeutics Initiative (NATi), hosted by A*STAR, is Singapore’s national platform dedicated to advancing RNA-based medicines and revolutionising drug and vaccine development. NATi’s mission is to establish Singapore as a globally recognised hub of excellence in nucleic acid therapeutics research, clinical translation, and commercialisation.\n\n NATi focuses on key RNA modalities such as antisense oligonucleotides (ASOs), small interfering RNA (siRNA), and messenger RNA (mRNA). To drive this vision, NATi is building a biotech-like translational engine focused on asset and technology development spanning discovery to clinical development.\n\n We are actively seeking highly motivated, experienced and committed scientists to join us in advancing the next generation of RNA-based vaccines and therapeutics.\n\n Position Overview \n\n The Scientist / Vaccines and Immunotherapeutics will support discovery-to-preclinical research on mRNA vaccines and immunotherapies for inflammatory and autoimmune diseases, focusing on immune tolerance and regulatory T cell (Treg/Tr1) biology. The role will establish and run fit-for-purpose in vitro assays and in vivo disease models that generate efficacy, mechanism-of-action and biomarker data for lead candidate selection, working with cross-functional teams to advance programmes toward IND-enabling studies.\n\n Key Responsibilities \n\n• Develop, optimise and run fit-for-purpose in vitro assays to assess the immunogenicity, tolerogenicity and efficacy of mRNA candidates, including antigen-specific T cell activation, proliferation, cytokine, Treg suppression and protein expression assays.\n\n• Plan and perform in vivo immunogenicity and biodistribution studies.\n\n• Analyse blood and tissues ex vivo (e.g. flow cytometry, cytokine profiling, histology) to characterise immune responses and define mechanism of action.\n\n• Manage procurement and day-to-day laboratory operations.\n\n• Independently write protocols and SOPs to ensure reproducibility, compliance and regulatory readiness.\n\n• Prepare study reports, data packages and presentations to support decision-making and regulatory submissions, and communicate results clearly to internal and external stakeholders.\n\n• Maintain accurate records in LIMS/ELN to ensure data integrity.\n\n• Collaborate with scientists across functions.\n\n• Train and mentor junior scientists and lab staff.\n\n• Keep up to date with immunology and autoimmunity literature and emerging platforms, and provide expertise on cellular and humoral immune responses to vaccines.",
-  "posted": "2026-11-20",
-  "expiry": null,
-  "salary": null,
-  "employment_type": null,
-  "location": "SG",
-  "employer": "A*STAR",
-  "sector": "Research institute",
-  "score": 31.5,
-  "focus": [
-   "Immunology"
-  ],
-  "hands_on": "Medium",
-  "immuno_terms": [
-   "immunolog",
-   "immune",
-   "immunotherap",
-   "t cell",
-   "cytokine",
-   "flow cytometr",
-   "vaccine",
-   "autoimmun"
-  ],
-  "role_family": "Scientist",
-  "techniques": [
-   "Flow cytometry",
-   "Western blot / protein",
-   "Histology / IHC",
-   "Animal work (in vivo)"
-  ],
-  "degree": "Not stated",
-  "contract": "Not stated",
-  "min_years": null,
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-19",
-  "active": true,
-  "last_checked": "2026-12-19",
-  "salary_compare": {
-   "family": "Scientist",
-   "n": 13,
-   "p25": 5750,
-   "median": 6500,
-   "p75": 7125,
-   "min": 3000,
-   "max": 11850,
-   "label": "Not stated – typical range shown"
-  },
-  "pros": [
-   "Immunology focus",
-   "Broad technique exposure: Flow cytometry, Western blot / protein, Histology / IHC, Animal work (in vivo)",
-   "Academic / institute setting: publications and training"
-  ],
-  "cons": [
-   "Salary is not stated in the post",
-   "Includes animal work (in vivo) – note if this matters to you"
   ]
  },
  {
@@ -547,7 +547,7 @@
   "position_level": "Professional",
   "min_years": 2,
   "applications": 60,
-  "views": 599,
+  "views": 603,
   "vacancies": 1,
   "skills": [
    "Liaising with cross functional teams",
@@ -824,7 +824,7 @@
   "position_level": "Executive",
   "min_years": 3,
   "applications": 24,
-  "views": 297,
+  "views": 300,
   "vacancies": 2,
   "skills": [
    "Pharmacokinetics",
@@ -1072,69 +1072,6 @@
   ]
  },
  {
-  "id": "nus-61958944",
-  "source": "NUS Careers",
-  "title": "Research Assistant (CSCB/BM)",
-  "url": "https://careers.nus.edu.sg/DukeNUS/job/DUKE-NUS-MEDICAL-SCHOOL-Research-Assistant-%28CSCBBM%29-Outr/61958944/",
-  "description": "Job Description \n\n The Cancer and Stem Cell Biology (CSCB) Programme at Duke-NUS investigates the causes and treatments of cancer and related diseases. Our research spans both fundamental cancer biology and translational studies, with a particular focus on cancers prevalent in Asian populations.\n\nWe are seeking a motivated and enthusiastic Research Assistant to join our research team in investigating the molecular and cellular mechanisms underlying cancer development and stem cell function. The role will involve applying a range of genetic, molecular, cellular and biochemical approaches to advance our understanding in these areas.\n\n Key Responsibilities\n\n• Conduct molecular, cellular, and biochemical experiments under the guidance of the Principal Investigator and senior laboratory personnel.\n\n• Assist in the development and characterisation of cellular and animal models of cancer and stem cell biology.\n\n• Perform cell culture, molecular assays, and phenotypic analyses, including sample preparation and data collection.\n\n• Maintain transgenic mouse colonies, including breeding, genotyping, animal monitoring, and experimental procedures as required.\n\n• Accurately document, analyse, and report experimental results, maintaining detailed laboratory records.\n\n• Prepare laboratory reagents and assist with routine laboratory maintenance.\n\n• Support laboratory operations, including reagent procurement, equipment maintenance, biosafety, and regulatory compliance.\n\n• Collaborate with other researchers to support ongoing research projects.\n\n Job Requirements \n\n• Bachelor's or Master's degree in Biological Sciences, Molecular Biology, Biotechnology, Biomedical Sciences, or a related discipline. Candidates with higher credentials may be considered for Research Associate appointment.\n\n• Hands-on experience in molecular and cell biology techniques, including mammalian cell culture, Western blotting, DNA/RNA isolation, RT-qPCR, and gel electrophoresis.\n\n• Experience in immunological techniques, flow cytometry, immunohistochemistry, or immunofluorescence would be an advantage.\n\n• Experience in animal experimentation, including mouse handling, breeding, genotyping, and tissue collection, is desirable.\n\n• Good understanding of scientific principles and experimental techniques, with the ability to troubleshoot and interpret results.\n\n• Self-motivated, detail-oriented, and capable of working both independently and collaboratively in a multidisciplinary research environment.\n\n• Strong organisational, record-keeping, communication, and basic computing skills.\n\n We regret that only shortlisted candidates will be notified. \n\n More Information \n\n Location: Outram Campus\n\n Organization: Duke-NUS Medical School\n\n Department : Office of Research\n\n Employee Referral Eligible: No\n\n Job requisition ID : 35053",
-  "posted": "2026-11-30",
-  "expiry": null,
-  "salary": null,
-  "employment_type": null,
-  "location": "DUKE-NUS MEDICAL SCHOOL, Outram Campus, SG",
-  "employer": "NUS",
-  "sector": "University",
-  "score": 25.0,
-  "focus": [
-   "Immunology",
-   "Molecular biology",
-   "Cell biology",
-   "Cancer biology"
-  ],
-  "hands_on": "High",
-  "immuno_terms": [
-   "immunolog",
-   "flow cytometr"
-  ],
-  "role_family": "Research Assistant / Technician",
-  "techniques": [
-   "Flow cytometry",
-   "Cell culture",
-   "PCR / qPCR",
-   "Western blot / protein",
-   "Microscopy / imaging",
-   "Histology / IHC",
-   "Organoids / stem cells"
-  ],
-  "degree": "Bachelor",
-  "contract": "Not stated",
-  "min_years": null,
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-19",
-  "active": true,
-  "last_checked": "2026-12-19",
-  "salary_compare": {
-   "family": "Research Assistant / Technician",
-   "n": 24,
-   "p25": 3711,
-   "median": 4412,
-   "p75": 4962,
-   "min": 3000,
-   "max": 5500,
-   "label": "Not stated – typical range shown"
-  },
-  "pros": [
-   "Immunology focus",
-   "Strong hands-on wet-lab content",
-   "Broad technique exposure: Flow cytometry, Cell culture, PCR / qPCR, Western blot / protein",
-   "Open to Bachelor holders",
-   "Academic / institute setting: publications and training"
-  ],
-  "cons": [
-   "Salary is not stated in the post"
-  ]
- },
- {
   "id": "astar-62381544",
   "source": "A*STAR Careers",
   "title": "Associate Scientist, Bioconjugation, Targeted RNA Delivery and Compound Management",
@@ -1248,6 +1185,69 @@
   ]
  },
  {
+  "id": "nus-61958944",
+  "source": "NUS Careers",
+  "title": "Research Assistant (CSCB/BM)",
+  "url": "https://careers.nus.edu.sg/DukeNUS/job/DUKE-NUS-MEDICAL-SCHOOL-Research-Assistant-%28CSCBBM%29-Outr/61958944/",
+  "description": "Job Description \n\n The Cancer and Stem Cell Biology (CSCB) Programme at Duke-NUS investigates the causes and treatments of cancer and related diseases. Our research spans both fundamental cancer biology and translational studies, with a particular focus on cancers prevalent in Asian populations.\n\nWe are seeking a motivated and enthusiastic Research Assistant to join our research team in investigating the molecular and cellular mechanisms underlying cancer development and stem cell function. The role will involve applying a range of genetic, molecular, cellular and biochemical approaches to advance our understanding in these areas.\n\n Key Responsibilities\n\n• Conduct molecular, cellular, and biochemical experiments under the guidance of the Principal Investigator and senior laboratory personnel.\n\n• Assist in the development and characterisation of cellular and animal models of cancer and stem cell biology.\n\n• Perform cell culture, molecular assays, and phenotypic analyses, including sample preparation and data collection.\n\n• Maintain transgenic mouse colonies, including breeding, genotyping, animal monitoring, and experimental procedures as required.\n\n• Accurately document, analyse, and report experimental results, maintaining detailed laboratory records.\n\n• Prepare laboratory reagents and assist with routine laboratory maintenance.\n\n• Support laboratory operations, including reagent procurement, equipment maintenance, biosafety, and regulatory compliance.\n\n• Collaborate with other researchers to support ongoing research projects.\n\n Job Requirements \n\n• Bachelor's or Master's degree in Biological Sciences, Molecular Biology, Biotechnology, Biomedical Sciences, or a related discipline. Candidates with higher credentials may be considered for Research Associate appointment.\n\n• Hands-on experience in molecular and cell biology techniques, including mammalian cell culture, Western blotting, DNA/RNA isolation, RT-qPCR, and gel electrophoresis.\n\n• Experience in immunological techniques, flow cytometry, immunohistochemistry, or immunofluorescence would be an advantage.\n\n• Experience in animal experimentation, including mouse handling, breeding, genotyping, and tissue collection, is desirable.\n\n• Good understanding of scientific principles and experimental techniques, with the ability to troubleshoot and interpret results.\n\n• Self-motivated, detail-oriented, and capable of working both independently and collaboratively in a multidisciplinary research environment.\n\n• Strong organisational, record-keeping, communication, and basic computing skills.\n\n We regret that only shortlisted candidates will be notified. \n\n More Information \n\n Location: Outram Campus\n\n Organization: Duke-NUS Medical School\n\n Department : Office of Research\n\n Employee Referral Eligible: No\n\n Job requisition ID : 35053",
+  "posted": "2026-11-30",
+  "expiry": null,
+  "salary": null,
+  "employment_type": null,
+  "location": "DUKE-NUS MEDICAL SCHOOL, Outram Campus, SG",
+  "employer": "NUS",
+  "sector": "University",
+  "score": 25.0,
+  "focus": [
+   "Immunology",
+   "Molecular biology",
+   "Cell biology",
+   "Cancer biology"
+  ],
+  "hands_on": "High",
+  "immuno_terms": [
+   "immunolog",
+   "flow cytometr"
+  ],
+  "role_family": "Research Assistant / Technician",
+  "techniques": [
+   "Flow cytometry",
+   "Cell culture",
+   "PCR / qPCR",
+   "Western blot / protein",
+   "Microscopy / imaging",
+   "Histology / IHC",
+   "Organoids / stem cells"
+  ],
+  "degree": "Bachelor",
+  "contract": "Not stated",
+  "min_years": null,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-19",
+  "active": true,
+  "last_checked": "2026-12-19",
+  "salary_compare": {
+   "family": "Research Assistant / Technician",
+   "n": 24,
+   "p25": 3711,
+   "median": 4412,
+   "p75": 4962,
+   "min": 3000,
+   "max": 5500,
+   "label": "Not stated – typical range shown"
+  },
+  "pros": [
+   "Immunology focus",
+   "Strong hands-on wet-lab content",
+   "Broad technique exposure: Flow cytometry, Cell culture, PCR / qPCR, Western blot / protein",
+   "Open to Bachelor holders",
+   "Academic / institute setting: publications and training"
+  ],
+  "cons": [
+   "Salary is not stated in the post"
+  ]
+ },
+ {
   "id": "mcf-23c85308461f660cc43225c06831d849",
   "source": "MyCareersFuture",
   "title": "Research Associate (Single-molecule biophysics)",
@@ -1266,7 +1266,7 @@
   "position_level": "Professional",
   "min_years": 0,
   "applications": 1,
-  "views": 10,
+  "views": 14,
   "vacancies": 1,
   "skills": [
    "documentation of test results",
@@ -1357,7 +1357,7 @@
   "position_level": "Junior Executive",
   "min_years": 3,
   "applications": 38,
-  "views": 354,
+  "views": 358,
   "vacancies": 2,
   "skills": [
    "Biochemistry",
@@ -1443,7 +1443,7 @@
   "position_level": "Executive",
   "min_years": 3,
   "applications": 9,
-  "views": 179,
+  "views": 182,
   "vacancies": 1,
   "skills": [
    "Clinical Research Organization",
@@ -1537,7 +1537,7 @@
   "position_level": "Professional",
   "min_years": 2,
   "applications": 2,
-  "views": 34,
+  "views": 37,
   "vacancies": 1,
   "skills": [
    "Standard Operating Procedures",
@@ -1624,7 +1624,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 8,
-  "views": 103,
+  "views": 107,
   "vacancies": 1,
   "skills": [
    "Data Analysis",
@@ -1765,7 +1765,7 @@
   "title": "Senior Research Officer, Project Management, BTI",
   "url": "https://careers.a-star.edu.sg/job/Senior-Research-Officer%2C-Project-Management%2C-BTI/61698944/",
   "description": "Job Description\n\n Provide project and grant management support, with clear communication and effective engagement across multiple internal and external stakeholders. Key responsibilities include:\n\n• Manage projects of varying scales under the PMO project lifecycle framework, ensuring delivery within approved scope, schedule, budget and quality requirements.\n\n• Manage public-sector research grants and grant-funded projects across the pre- and post-award lifecycle, including proposal development, project initiation, grant acceptance, milestone and budget tracking, reporting, change requests and project closure.\n\n• Review and interpret grant terms and conditions, funding guidelines, eligible-cost requirements and reporting obligations, and work with project teams to ensure compliance with funding-agency and institutional requirements.\n\n• Work closely with technical and research teams to refine project needs, deliverables and expectations, including those of funding agencies, public-sector collaborators and industry partners.\n\n• Coordinate investigators, research teams, corporate functions, funding agencies and external collaborators to support timely decision-making and delivery of project outcomes.\n\n• Facilitate effective communication across cross-functional teams and foster teamwork.\n\n• Identify, monitor and manage project or programme issues, dependencies and risks, and implement appropriate mitigation measures and interventions.\n\n• Track, monitor and report project progress, budgets, milestones, deliverables and risks to stakeholders, including management and funding agencies, throughout the project lifecycle.\n\n• Develop and maintain accurate, audit-ready project and grant documentation, records and reports.\n\n• Deliver project outcomes within defined scope, cost, quality and timeline requirements.\n\n• Navigate the complex interface between scientific, operational, financial and logistical project challenges, and develop practical solutions to multifaceted problems involving internal collaborators and external partners.\n\n Job Requirements\n\n• Degree in Biomedical Sciences, Biochemistry, Life Sciences, Microbiology, Molecular Biology, Infectious Diseases, Immunology or a related field.\n\n• At least 2-3 years of relevant project management experience, preferably within a research, biomedical or public-sector environment.\n\n• Demonstrated experience managing public-sector research grants and grant-funded projects, including pre- and post-award processes, grant terms and conditions, budgets, milestones, deliverables, reporting and project closure.\n\n• Experience coordinating multi-institutional or cross-functional projects and working with investigators, funding agencies, institutional stakeholders and industry partners.\n\n• Public sector PM experience will be beneficial (or favourable),experience in managing public sector projects\n\n• Experience developing and implementing project plans and maintaining key project and grant documentation to a high standard.\n\n• Strong stakeholder-management, communication and interpersonal skills, with the ability to work effectively with diverse project teams.\n\n• Good analytical, organisational and problem-solving skills, with attention to detail and the ability to manage multiple priorities.\n\n• Highly motivated, able to work independently and comfortable operating in a multidisciplinary research environment.",
-  "posted": "2026-11-20",
+  "posted": "2026-12-19",
   "expiry": null,
   "salary": null,
   "employment_type": null,
@@ -1833,7 +1833,7 @@
   "position_level": "Executive",
   "min_years": 5,
   "applications": 6,
-  "views": 112,
+  "views": 115,
   "vacancies": 3,
   "skills": [
    "Results analysis",
@@ -1980,7 +1980,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 5,
-  "views": 105,
+  "views": 106,
   "vacancies": 2,
   "skills": [
    "Ethics",
@@ -2468,7 +2468,7 @@
   "position_level": "Senior Executive",
   "min_years": 5,
   "applications": 43,
-  "views": 459,
+  "views": 460,
   "vacancies": 1,
   "skills": [
    "qPCR",
@@ -2559,7 +2559,7 @@
   "position_level": "Executive",
   "min_years": 4,
   "applications": 153,
-  "views": 1125,
+  "views": 1129,
   "vacancies": 1,
   "skills": [
    "Communication",
@@ -2631,6 +2631,62 @@
    "Pay is about 10% below the median for Research Associate / Officer posts",
    "Contract – check renewal and grant funding",
    "High competition: 153 applications already"
+  ]
+ },
+ {
+  "id": "nus-59168944",
+  "source": "NUS Careers",
+  "title": "Senior/ Laboratory Executive (Cancer Science Institute, Spatial Biology Core)",
+  "url": "https://careers.nus.edu.sg/NUS/job/SPECIALTY-RESEARCH-INSTCTRS-Senior-Laboratory-Executive-%28Cancer-Science-Institute%2C-Spatial-Biology-Core%29-Kent/59168944/",
+  "description": "Job Description \n\n The Spatial Biology Core is a core facility within the Cancer Science Institute of Singapore. It provides end-to-end solutions for tissue-based research through access to advanced platforms, expert consultation and specialised services that support the research needs of CSI Singapore and the wider NUS ecosystem. The Core’s capabilities span two key areas: bioimaging and spatial biology.\n\n We are seeking a meticulous, service-oriented and technically capable Senior/ Laboratory Executive to support the day-to-day operations of the spatial biology arm of the Spatial Biology Core. The successful candidate will deliver end-to-end spatial biology services across spatial proteomics and spatial transcriptomics, including sample processing, assay execution, imaging and image analysis. The role also includes administrative responsibilities such as purchasing, billing support, service documentation and maintenance of safety records. Strong multitasking ability is essential, as the position requires managing concurrent technical, administrative and user-support responsibilities.\n\n Current spatial biology platforms available at the Spatial Biology Core include: Bruker Digital Spatial Profiler and nCounter; Quanterix PhenoCycler and PhenoImager; and multiplexed immunohistochemistry using Opal-TSA technology and Leica Bond autostainers. Additional platforms may be introduced as the Core expands.\n\n Key Responsibilities \n\n Technical Responsibilities \n\n• Serve as the primary operator for spatial transcriptomics services, including the Digital Spatial Profiler and nCounter platforms.\n\n• Assist with PhenoCycler and multiplexed immunohistochemistry services, including image analysis, when required.\n\n• Work closely with the Facility Manager to evaluate, incorporate and optimise workflows for new spatial transcriptomics platforms.\n\n• Prepare, update and maintain technical documentation, protocols and workflow guides.\n\n• Provide user training and technical support where appropriate.\n\n• Support troubleshooting, quality control and continuous improvement of spatial biology workflows.\n\n Administrative Responsibilities \n\n• Coordinate and renew service contracts for spatial biology equipment.\n\n• Assist with the purchasing of reagents, consumables and equipment for the Spatial Biology Core.\n\n• Prepare and maintain safety documentation, standard operating procedures and risk assessments for the spatial biology section.\n\n• Maintain accurate and systematic records of services rendered, equipment usage and related documentation.\n\n• Support billing and other facility administration processes where required.\n\n• Perform other ad hoc duties as assigned.\n\n Qualifications \n\n Education \n\n• Applicants should have at least a Bachelor’s Degree in Life Sciences, Biomedical Sciences, Biochemistry, Pharmaceutical Sciences or a related discipline from an accredited university.\n\n Required Skills and Experience \n\n• Good understanding of immunology, molecular biology, cancer biology, medicine, bioinformatics or a related field.\n\n• Experience with traditional spatial biology techniques such as immunohistochemistry, RNAscope or related tissue-based assays.\n\n• Familiarity with basic histology workflows, including FFPE block preparation and tissue sectioning.\n\n• Experience with advanced spatial biology platforms such as Bruker Digital Spatial Profiler, Quanterix PhenoCycler / PhenoImager, or 10x Genomics Visium / Xenium / other comparable platforms will be a strong advantage.\n\n• Experience with image analysis software such as inForm, Visiopharm or QuPath will be highly regarded.\n\n• Knowledge or training in histology and/or anatomy will be favourably considered.\n\n• Good written and verbal communication skills.\n\n• Proficiency in Microsoft Word, Excel and PowerPoint.\n\n• Experience using AI tools for documentation, data analysis, image analysis or workflow optimisation would be advantageous.\n\n• Prior experience supporting users, training junior staff or working in a shared research facility will be favourably considered.\n\n Personal Attributes \n\n• Excellent multitasking ability is essential, with the capacity to manage multiple projects, service requests, documentation tasks and operational priorities concurrently.\n\n• Meticulous, organised and service-oriented.\n\n• Able to work independently as well as collaboratively within a team.\n\n• Adaptable and responsive to the evolving needs of a shared research facility.\n\n• Able to perform effectively under pressure while maintaining attention to detail.\n\n• Good interpersonal and communication skills.\n\n• Positive work attitude, with enthusiasm and willingness to learn on the job.",
+  "posted": "2026-12-19",
+  "expiry": null,
+  "salary": null,
+  "employment_type": null,
+  "location": "SPECIALTY RESEARCH INST/CTRS, Kent Ridge Campus, SG",
+  "employer": "NUS",
+  "sector": "University",
+  "score": 19.5,
+  "focus": [
+   "Immunology",
+   "Molecular biology",
+   "Cancer biology"
+  ],
+  "hands_on": "Medium",
+  "immuno_terms": [
+   "immunolog"
+  ],
+  "role_family": "Lab Technologist / Executive",
+  "techniques": [
+   "Microscopy / imaging",
+   "Histology / IHC",
+   "Mass spec / proteomics"
+  ],
+  "degree": "Bachelor",
+  "contract": "Contract",
+  "min_years": null,
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
+  "active": true,
+  "last_checked": "2026-12-19",
+  "salary_compare": {
+   "family": "Lab Technologist / Executive",
+   "n": 21,
+   "p25": 3000,
+   "median": 3750,
+   "p75": 4700,
+   "min": 12,
+   "max": 5550,
+   "label": "Not stated – typical range shown"
+  },
+  "pros": [
+   "Immunology focus",
+   "Open to Bachelor holders",
+   "Academic / institute setting: publications and training"
+  ],
+  "cons": [
+   "Salary is not stated in the post",
+   "Contract – check renewal and grant funding"
   ]
  },
  {
@@ -2802,62 +2858,6 @@
   ]
  },
  {
-  "id": "nus-59168944",
-  "source": "NUS Careers",
-  "title": "Senior/ Laboratory Executive (Cancer Science Institute, Spatial Biology Core)",
-  "url": "https://careers.nus.edu.sg/NUS/job/SPECIALTY-RESEARCH-INSTCTRS-Senior-Laboratory-Executive-%28Cancer-Science-Institute%2C-Spatial-Biology-Core%29-Kent/59168944/",
-  "description": "Job Description \n\n The Spatial Biology Core is a core facility within the Cancer Science Institute of Singapore. It provides end-to-end solutions for tissue-based research through access to advanced platforms, expert consultation and specialised services that support the research needs of CSI Singapore and the wider NUS ecosystem. The Core’s capabilities span two key areas: bioimaging and spatial biology.\n\n We are seeking a meticulous, service-oriented and technically capable Senior/ Laboratory Executive to support the day-to-day operations of the spatial biology arm of the Spatial Biology Core. The successful candidate will deliver end-to-end spatial biology services across spatial proteomics and spatial transcriptomics, including sample processing, assay execution, imaging and image analysis. The role also includes administrative responsibilities such as purchasing, billing support, service documentation and maintenance of safety records. Strong multitasking ability is essential, as the position requires managing concurrent technical, administrative and user-support responsibilities.\n\n Current spatial biology platforms available at the Spatial Biology Core include: Bruker Digital Spatial Profiler and nCounter; Quanterix PhenoCycler and PhenoImager; and multiplexed immunohistochemistry using Opal-TSA technology and Leica Bond autostainers. Additional platforms may be introduced as the Core expands.\n\n Key Responsibilities \n\n Technical Responsibilities \n\n• Serve as the primary operator for spatial transcriptomics services, including the Digital Spatial Profiler and nCounter platforms.\n\n• Assist with PhenoCycler and multiplexed immunohistochemistry services, including image analysis, when required.\n\n• Work closely with the Facility Manager to evaluate, incorporate and optimise workflows for new spatial transcriptomics platforms.\n\n• Prepare, update and maintain technical documentation, protocols and workflow guides.\n\n• Provide user training and technical support where appropriate.\n\n• Support troubleshooting, quality control and continuous improvement of spatial biology workflows.\n\n Administrative Responsibilities \n\n• Coordinate and renew service contracts for spatial biology equipment.\n\n• Assist with the purchasing of reagents, consumables and equipment for the Spatial Biology Core.\n\n• Prepare and maintain safety documentation, standard operating procedures and risk assessments for the spatial biology section.\n\n• Maintain accurate and systematic records of services rendered, equipment usage and related documentation.\n\n• Support billing and other facility administration processes where required.\n\n• Perform other ad hoc duties as assigned.\n\n Qualifications \n\n Education \n\n• Applicants should have at least a Bachelor’s Degree in Life Sciences, Biomedical Sciences, Biochemistry, Pharmaceutical Sciences or a related discipline from an accredited university.\n\n Required Skills and Experience \n\n• Good understanding of immunology, molecular biology, cancer biology, medicine, bioinformatics or a related field.\n\n• Experience with traditional spatial biology techniques such as immunohistochemistry, RNAscope or related tissue-based assays.\n\n• Familiarity with basic histology workflows, including FFPE block preparation and tissue sectioning.\n\n• Experience with advanced spatial biology platforms such as Bruker Digital Spatial Profiler, Quanterix PhenoCycler / PhenoImager, or 10x Genomics Visium / Xenium / other comparable platforms will be a strong advantage.\n\n• Experience with image analysis software such as inForm, Visiopharm or QuPath will be highly regarded.\n\n• Knowledge or training in histology and/or anatomy will be favourably considered.\n\n• Good written and verbal communication skills.\n\n• Proficiency in Microsoft Word, Excel and PowerPoint.\n\n• Experience using AI tools for documentation, data analysis, image analysis or workflow optimisation would be advantageous.\n\n• Prior experience supporting users, training junior staff or working in a shared research facility will be favourably considered.\n\n Personal Attributes \n\n• Excellent multitasking ability is essential, with the capacity to manage multiple projects, service requests, documentation tasks and operational priorities concurrently.\n\n• Meticulous, organised and service-oriented.\n\n• Able to work independently as well as collaboratively within a team.\n\n• Adaptable and responsive to the evolving needs of a shared research facility.\n\n• Able to perform effectively under pressure while maintaining attention to detail.\n\n• Good interpersonal and communication skills.\n\n• Positive work attitude, with enthusiasm and willingness to learn on the job.",
-  "posted": "2026-11-20",
-  "expiry": null,
-  "salary": null,
-  "employment_type": null,
-  "location": "SPECIALTY RESEARCH INST/CTRS, Kent Ridge Campus, SG",
-  "employer": "NUS",
-  "sector": "University",
-  "score": 19.5,
-  "focus": [
-   "Immunology",
-   "Molecular biology",
-   "Cancer biology"
-  ],
-  "hands_on": "Medium",
-  "immuno_terms": [
-   "immunolog"
-  ],
-  "role_family": "Lab Technologist / Executive",
-  "techniques": [
-   "Microscopy / imaging",
-   "Histology / IHC",
-   "Mass spec / proteomics"
-  ],
-  "degree": "Bachelor",
-  "contract": "Contract",
-  "min_years": null,
-  "first_seen": "2026-12-12",
-  "last_seen": "2026-12-19",
-  "active": true,
-  "last_checked": "2026-12-19",
-  "salary_compare": {
-   "family": "Lab Technologist / Executive",
-   "n": 21,
-   "p25": 3000,
-   "median": 3750,
-   "p75": 4700,
-   "min": 12,
-   "max": 5550,
-   "label": "Not stated – typical range shown"
-  },
-  "pros": [
-   "Immunology focus",
-   "Open to Bachelor holders",
-   "Academic / institute setting: publications and training"
-  ],
-  "cons": [
-   "Salary is not stated in the post",
-   "Contract – check renewal and grant funding"
-  ]
- },
- {
   "id": "mcf-a555623a21912a67900c6f9c7742b518",
   "source": "MyCareersFuture",
   "title": "Scientist (LBA)",
@@ -2875,8 +2875,8 @@
   "employment_type": "Permanent",
   "position_level": "Executive",
   "min_years": 3,
-  "applications": 20,
-  "views": 317,
+  "applications": 21,
+  "views": 318,
   "vacancies": 2,
   "skills": [
    "GLP (Good Laboratory Practice)",
@@ -2959,7 +2959,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 3,
-  "views": 111,
+  "views": 113,
   "vacancies": 1,
   "skills": [
    "Internships",
@@ -3046,7 +3046,7 @@
   "position_level": "Junior Executive",
   "min_years": 2,
   "applications": 74,
-  "views": 714,
+  "views": 725,
   "vacancies": 3,
   "skills": [
    "Standard Operating Procedures",
@@ -3127,7 +3127,7 @@
   "position_level": "Senior Executive",
   "min_years": 1,
   "applications": 67,
-  "views": 406,
+  "views": 409,
   "vacancies": 1,
   "skills": [
    "Cell",
@@ -3209,7 +3209,7 @@
   "position_level": "Junior Executive",
   "min_years": 2,
   "applications": 82,
-  "views": 863,
+  "views": 870,
   "vacancies": 2,
   "skills": [
    "Assay Development",
@@ -3490,6 +3490,57 @@
    "Strong hands-on wet-lab content",
    "Broad technique exposure: Cell culture, PCR / qPCR, Sequencing / NGS, Mass spec / proteomics",
    "Open to Bachelor holders",
+   "Academic / institute setting: publications and training"
+  ],
+  "cons": [
+   "Salary is not stated in the post"
+  ]
+ },
+ {
+  "id": "astar-54582044",
+  "source": "A*STAR Careers",
+  "title": "Scientist, Molecular Diagnostics | Diagnostics Development Hub (DxD) | A*STAR",
+  "url": "https://careers.a-star.edu.sg/job/Scientist%2C-Molecular-Diagnostics-Diagnostics-Development-Hub-%28DxD%29-ASTAR/54582044/",
+  "description": "Scientist, Molecular Diagnostics | Diagnostics Development Hub (DxD) | A*STAR\n\n DxD Hub is seeking a highly motivated scientist to join the Molecular Diagnostics team, focused on developing regulated clinical diagnostic products and services, especially in nucleic acid-based testing, such as but not limited to molecular approaches like next-generation sequencing (NGS)-based diagnostic assays. The successful candidate will lead the development of innovative workflows for clinical applications and work closely with clinical and commercial stakeholders to deliver successful and impactful solutions.\n\n Key Responsibilities \n\n• Contribute to project scoping and preparing of project proposals with in-depth understanding in clinical workflow, clinical unmet needs, technology value proposition, economic value capture, clinical deployment, and product commercialization pathway.\n\n• Contribute to molecular test assay method development, analytical verification and clinical validation study design, planning and execution in compliance with regulatory and quality standards.\n\n• Responsible for technical development timeline and troubleshooting.\n\n• Contribute to the study results data curation and data analysis for downstream molecular test assay application.\n\n• Responsible for presentation of progress, findings, and solutions to internal and external stakeholders.\n\n• Responsible for prompt support and communications with internal and external collaborators.\n\n• Contribute to clinical study design and clinical trial in regulated diagnostic product settings. \n\n• Contribute to product landscape study on safety dossier and technical note approved by regulators.\n\n• Responsible for mentoring junior scientists and refresher on the latest technology development and product landscape.\n\n• Manage and perform lab operations activities, including general laboratory and equipment housekeeping and qualifications, and consumables purchasing.\n\n• Responsible for good record-keeping and standard operating procedures (SOPs) implementation in accordance with confidential information requirement, quality system and regulatory guidelines.\n\n Requirements \n\n• Education in Molecular Biology, Cell Biology, Biochemistry, Genomics, Biotechnology, or a related field. \n\n• 3-5 years of hands-on experience in molecular assay development, preferably in industrial, diagnostics or clinical laboratory setting using NGS technologies.\n\n• Laboratory skills in pre-analytical and analytical techniques, including extensive knowledge and hands-on experience in molecular techniques and platforms including, but not limited to, nucleic acid extraction, NGS library preparation, target enrichment, PCR/qPCR and sequencing.\n\n• Strong scientific foundation, demonstrated critical thinking abilities, and proven experience applying first-principles methodology.\n\n• Strong background in experimental design, troubleshooting, and optimization of laboratory workflows.\n\n• Competent with NGS platforms (e.g. Illumina, Oxford Nanopore, PacBio) and associated data analysis tools.\n\n• Knowledgeable with bioinformatics tools and pipelines for NGS data analysis, variant calling, RNA sequencing analysis, interpretation and annotation of result.\n\n• Knowledge of bioinformatics workflow languages such as Nextflow, Snakemake and Common Workflow Language (CWL) is advantageous.\n\n• Familiarity with regulatory and quality standards for diagnostic assay development e.g. ISO13485 is advantageous.",
+  "posted": "2026-12-19",
+  "expiry": null,
+  "salary": null,
+  "employment_type": null,
+  "location": "SG",
+  "employer": "A*STAR",
+  "sector": "Research institute",
+  "score": 18.5,
+  "focus": [
+   "Molecular biology",
+   "Cell biology"
+  ],
+  "hands_on": "High",
+  "immuno_terms": [],
+  "role_family": "Scientist",
+  "techniques": [
+   "PCR / qPCR",
+   "Sequencing / NGS",
+   "Bioprocess / GMP"
+  ],
+  "degree": "Not stated",
+  "contract": "Not stated",
+  "min_years": null,
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19",
+  "active": true,
+  "last_checked": "2026-12-19",
+  "salary_compare": {
+   "family": "Scientist",
+   "n": 13,
+   "p25": 5750,
+   "median": 6500,
+   "p75": 7125,
+   "min": 3000,
+   "max": 11850,
+   "label": "Not stated – typical range shown"
+  },
+  "pros": [
+   "Strong hands-on wet-lab content",
    "Academic / institute setting: publications and training"
   ],
   "cons": [
@@ -3893,7 +3944,7 @@
   "position_level": "Senior Executive",
   "min_years": 7,
   "applications": 2,
-  "views": 71,
+  "views": 73,
   "vacancies": 1,
   "skills": [
    "Liaising with cross functional teams",
@@ -4036,7 +4087,7 @@
   "position_level": "Junior Executive",
   "min_years": 1,
   "applications": 28,
-  "views": 242,
+  "views": 250,
   "vacancies": 1,
   "skills": [
    "Analytical Chemistry",
@@ -4122,7 +4173,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 1,
   "applications": 46,
-  "views": 470,
+  "views": 473,
   "vacancies": 1,
   "skills": [
    "Genomics",
@@ -4416,7 +4467,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 3,
-  "views": 82,
+  "views": 83,
   "vacancies": 2,
   "skills": [
    "Communication",
@@ -4494,8 +4545,8 @@
   "employment_type": "Full Time",
   "position_level": "Professional",
   "min_years": 5,
-  "applications": 8,
-  "views": 105,
+  "applications": 9,
+  "views": 107,
   "vacancies": 1,
   "skills": [
    "Liaising with cross functional teams",
@@ -4558,7 +4609,7 @@
    "Pay is about 61% above the median for Other lab role posts",
    "Immunology focus",
    "Permanent / full-time role",
-   "Low competition so far: 8 applications",
+   "Low competition so far: 9 applications",
    "Open to Bachelor holders",
    "Industry setting: often better pay progression"
   ],
@@ -4586,7 +4637,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 20,
-  "views": 329,
+  "views": 330,
   "vacancies": 3,
   "skills": [
    "Literacy",
@@ -4666,7 +4717,7 @@
   "position_level": "Executive",
   "min_years": 0,
   "applications": 0,
-  "views": 3,
+  "views": 7,
   "vacancies": 1,
   "skills": [
    "Clinical Research Associate",
@@ -4747,8 +4798,8 @@
   "employment_type": "Full Time",
   "position_level": "Junior Executive",
   "min_years": 1,
-  "applications": 17,
-  "views": 124,
+  "applications": 20,
+  "views": 133,
   "vacancies": 2,
   "skills": [
    "Standard Operating Procedures",
@@ -4828,8 +4879,8 @@
   "employment_type": "Contract, Full Time",
   "position_level": "Executive",
   "min_years": 1,
-  "applications": 23,
-  "views": 290,
+  "applications": 24,
+  "views": 296,
   "vacancies": 1,
   "skills": [
    "Fish biology",
@@ -4916,7 +4967,7 @@
   "position_level": "Executive",
   "min_years": 1,
   "applications": 29,
-  "views": 340,
+  "views": 348,
   "vacancies": 1,
   "skills": [
    "Fish biology",
@@ -5000,7 +5051,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 70,
-  "views": 461,
+  "views": 466,
   "vacancies": 1,
   "skills": [
    "Molecular Diagnostics",
@@ -5239,7 +5290,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 1,
-  "views": 18,
+  "views": 28,
   "vacancies": 1,
   "skills": [
    "Leadership",
@@ -5323,8 +5374,8 @@
   "employment_type": "Full Time",
   "position_level": "Executive",
   "min_years": 2,
-  "applications": 11,
-  "views": 219,
+  "applications": 13,
+  "views": 225,
   "vacancies": 1,
   "skills": [
    "Sampling",
@@ -5387,7 +5438,7 @@
   "pros": [
    "Immunology focus",
    "Permanent / full-time role",
-   "Low competition so far: 11 applications",
+   "Low competition so far: 13 applications",
    "Open to Diploma holders",
    "Industry setting: often better pay progression"
   ],
@@ -5411,8 +5462,8 @@
   "employment_type": "Full Time",
   "position_level": "Executive",
   "min_years": 2,
-  "applications": 40,
-  "views": 318,
+  "applications": 42,
+  "views": 325,
   "vacancies": 3,
   "skills": [
    "Operational Requirements",
@@ -5864,8 +5915,8 @@
   "employment_type": "Full Time",
   "position_level": "Professional",
   "min_years": 3,
-  "applications": 144,
-  "views": 890,
+  "applications": 145,
+  "views": 894,
   "vacancies": 2,
   "skills": [
    "Release Testing",
@@ -5927,7 +5978,7 @@
    "Academic / institute setting: publications and training"
   ],
   "cons": [
-   "High competition: 144 applications already"
+   "High competition: 145 applications already"
   ]
  },
  {
@@ -5949,7 +6000,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 149,
-  "views": 962,
+  "views": 965,
   "vacancies": 2,
   "skills": [
    "Release Testing",
@@ -6185,7 +6236,7 @@
   "position_level": "Senior Executive",
   "min_years": 2,
   "applications": 21,
-  "views": 316,
+  "views": 321,
   "vacancies": 1,
   "skills": [
    "Internal Audit Function Management",
@@ -6267,7 +6318,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 1,
-  "views": 59,
+  "views": 64,
   "vacancies": 1,
   "skills": [
    "Scientific Writing and Communication",
@@ -6353,7 +6404,7 @@
   "position_level": "Non-executive",
   "min_years": 5,
   "applications": 5,
-  "views": 78,
+  "views": 81,
   "vacancies": 1,
   "skills": [
    "Constructability",
@@ -6455,7 +6506,7 @@
    }
   ],
   "applications": 35,
-  "views": 442,
+  "views": 444,
   "skills": [
    "Cancer Research",
    "Informed Consent",
@@ -6647,7 +6698,7 @@
   "position_level": "Senior Executive",
   "min_years": 5,
   "applications": 4,
-  "views": 123,
+  "views": 124,
   "vacancies": 2,
   "skills": [
    "Enquiries From Patients",
@@ -6729,7 +6780,7 @@
   "position_level": "Executive",
   "min_years": 1,
   "applications": 111,
-  "views": 906,
+  "views": 908,
   "vacancies": 2,
   "skills": [
    "Enquiries From Patients",
@@ -6810,7 +6861,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 0,
   "applications": 7,
-  "views": 142,
+  "views": 144,
   "vacancies": 10,
   "skills": [
    "Biochemistry",
@@ -6894,7 +6945,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 3,
-  "views": 93,
+  "views": 97,
   "vacancies": 2,
   "skills": [
    "Deep Learning",
@@ -6972,8 +7023,8 @@
   "employment_type": "Permanent, Full Time",
   "position_level": "Junior Executive",
   "min_years": 1,
-  "applications": 107,
-  "views": 790,
+  "applications": 109,
+  "views": 799,
   "vacancies": 1,
   "skills": [
    "Environmental Monitoring",
@@ -7033,7 +7084,7 @@
    "Industry setting: often better pay progression"
   ],
   "cons": [
-   "High competition: 107 applications already"
+   "High competition: 109 applications already"
   ]
  },
  {
@@ -7054,8 +7105,8 @@
   "employment_type": "Full Time",
   "position_level": "Fresh/entry level",
   "min_years": 0,
-  "applications": 28,
-  "views": 316,
+  "applications": 31,
+  "views": 326,
   "vacancies": 1,
   "skills": [
    "Manufacturing Operations Management",
@@ -7140,8 +7191,8 @@
   "employment_type": "Full Time",
   "position_level": "Executive",
   "min_years": 2,
-  "applications": 17,
-  "views": 222,
+  "applications": 19,
+  "views": 229,
   "vacancies": 2,
   "skills": [
    "Manufacturing Operations Management",
@@ -7226,8 +7277,8 @@
   "employment_type": "Full Time",
   "position_level": "Senior Executive",
   "min_years": 3,
-  "applications": 13,
-  "views": 118,
+  "applications": 14,
+  "views": 123,
   "vacancies": 1,
   "skills": [
    "Clinical Management",
@@ -7285,7 +7336,7 @@
   "pros": [
    "Immunology focus",
    "Permanent / full-time role",
-   "Low competition so far: 13 applications",
+   "Low competition so far: 14 applications",
    "Industry setting: often better pay progression"
   ],
   "cons": [
@@ -7414,8 +7465,8 @@
   "employment_type": "Full Time",
   "position_level": "Senior Executive",
   "min_years": 5,
-  "applications": 10,
-  "views": 184,
+  "applications": 11,
+  "views": 185,
   "vacancies": 1,
   "skills": [
    "Applications",
@@ -7468,7 +7519,7 @@
   "pros": [
    "Pay is about 35% above the median for Scientist posts",
    "Permanent / full-time role",
-   "Low competition so far: 10 applications",
+   "Low competition so far: 11 applications",
    "Open to Bachelor holders",
    "Industry setting: often better pay progression"
   ],
@@ -7579,7 +7630,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 0,
   "applications": 122,
-  "views": 951,
+  "views": 953,
   "vacancies": 1,
   "skills": [
    "GMP Environment",
@@ -7664,7 +7715,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 3,
-  "views": 53,
+  "views": 71,
   "vacancies": 1,
   "skills": [
    "Laboratory Equipment Maintenance and Calibration Management",
@@ -7748,7 +7799,7 @@
   "position_level": "Non-executive",
   "min_years": 1,
   "applications": 11,
-  "views": 382,
+  "views": 383,
   "vacancies": 2,
   "skills": [
    "Communication",
@@ -7827,8 +7878,8 @@
   "employment_type": "Full Time",
   "position_level": "Non-executive",
   "min_years": 1,
-  "applications": 5,
-  "views": 151,
+  "applications": 6,
+  "views": 154,
   "vacancies": 2,
   "skills": [
    "Microsoft Office",
@@ -7882,7 +7933,7 @@
   },
   "pros": [
    "Permanent / full-time role",
-   "Low competition so far: 5 applications",
+   "Low competition so far: 6 applications",
    "Open to Diploma holders",
    "Industry setting: often better pay progression"
   ],
@@ -7908,8 +7959,8 @@
   "employment_type": "Full Time",
   "position_level": "Professional",
   "min_years": 5,
-  "applications": 3,
-  "views": 198,
+  "applications": 4,
+  "views": 200,
   "vacancies": 1,
   "skills": [
    "Requirement Specification",
@@ -7967,7 +8018,7 @@
   "pros": [
    "Pay is about 31% above the median for Other lab role posts",
    "Permanent / full-time role",
-   "Low competition so far: 3 applications",
+   "Low competition so far: 4 applications",
    "Open to Bachelor holders",
    "Industry setting: often better pay progression"
   ],
@@ -7994,7 +8045,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 17,
-  "views": 170,
+  "views": 176,
   "vacancies": 1,
   "skills": [
    "Troubleshooting",
