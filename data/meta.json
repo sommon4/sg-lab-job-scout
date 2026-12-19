@@ -1,74 +1,30 @@
 {
- "updated": "2026-12-18T18:45+08:00",
- "today": "2026-12-18",
+ "updated": "2026-12-19T10:04+08:00",
+ "today": "2026-12-19",
  "counts": {
-  "active": 124,
-  "new_today": 4,
-  "closed_today": 0,
-  "tracked": 138,
+  "active": 122,
+  "new_today": 1,
+  "closed_today": 3,
+  "tracked": 139,
   "ai_enriched_this_run": 0
  },
  "new_ids": [
-  "mcf-23c85308461f660cc43225c06831d849",
-  "mcf-9fd71a272d496346b1affda9aed05df2",
-  "mcf-230b27d37cd283898cdf68d2633f03de",
-  "mcf-34c69159374feb06be738fc947c1ffd8"
+  "mcf-f9a3a10e6299d8820c41ac0c7ec87a93"
  ],
- "closed_ids": [],
+ "closed_ids": [
+  "mcf-cf5bafd8bfb12fcfc8a60ae447839f7b",
+  "mcf-4af9a456da7a1ad962090983e94ca9a5",
+  "mcf-9dd2aa48cf1817cf2904331fb5f37ab8"
+ ],
  "news": [
   {
    "type": "summary",
-   "text": "4 new job(s) today, 0 closed, 124 open in total."
+   "text": "1 new job(s) today, 3 closed, 122 open in total."
   },
   {
    "type": "new",
-   "id": "mcf-23c85308461f660cc43225c06831d849",
-   "text": "NEW: Research Associate (Single-molecule biophysics) – NTU"
-  },
-  {
-   "type": "new",
-   "id": "mcf-230b27d37cd283898cdf68d2633f03de",
-   "text": "NEW: SG53 Research Associate, R&D Bio applications – Curiox Biosystems Pte. Ltd."
-  },
-  {
-   "type": "new",
-   "id": "mcf-9fd71a272d496346b1affda9aed05df2",
-   "text": "NEW: Contract Research Associate (HPLC/ GC exp!) - 3months or longer #HHL – Recruit Express Pte Ltd"
-  },
-  {
-   "type": "new",
-   "id": "mcf-34c69159374feb06be738fc947c1ffd8",
-   "text": "NEW: SG54 Scientist, R&D Bioapplications – Curiox Biosystems Pte. Ltd."
-  },
-  {
-   "type": "immuno",
-   "id": "mcf-23c85308461f660cc43225c06831d849",
-   "text": "Immunology: Research Associate (Single-molecule biophysics) – NTU"
-  },
-  {
-   "type": "immuno",
-   "id": "mcf-230b27d37cd283898cdf68d2633f03de",
-   "text": "Immunology: SG53 Research Associate, R&D Bio applications – Curiox Biosystems Pte. Ltd."
-  },
-  {
-   "type": "immuno",
-   "id": "mcf-34c69159374feb06be738fc947c1ffd8",
-   "text": "Immunology: SG54 Scientist, R&D Bioapplications – Curiox Biosystems Pte. Ltd."
-  },
-  {
-   "type": "closing",
-   "id": "mcf-cf5bafd8bfb12fcfc8a60ae447839f7b",
-   "text": "Closing 2026-12-18: Medical Laboratory Technician (NGS) I/II – Gene Solutions Sgp Pte. Ltd."
-  },
-  {
-   "type": "closing",
-   "id": "mcf-4af9a456da7a1ad962090983e94ca9a5",
-   "text": "Closing 2026-12-18: Production Specialist – Mirxes Pte. Ltd."
-  },
-  {
-   "type": "closing",
-   "id": "mcf-9dd2aa48cf1817cf2904331fb5f37ab8",
-   "text": "Closing 2026-12-18: Medical Laboratory Technologist (Microbiology) – Woodlandshealth Pte. Ltd."
+   "id": "mcf-f9a3a10e6299d8820c41ac0c7ec87a93",
+   "text": "NEW: Medical Laboratory Technologist (Microbiology) – Woodlandshealth Pte. Ltd."
   },
   {
    "type": "closing",
@@ -79,21 +35,36 @@
    "type": "closing",
    "id": "mcf-a555623a21912a67900c6f9c7742b518",
    "text": "Closing 2026-12-19: Scientist (LBA) – Labcorp Development (Asia) Pte. Ltd."
+  },
+  {
+   "type": "closing",
+   "id": "mcf-dafaceaa110dffde05be72cac66503bc",
+   "text": "Closing 2026-12-20: Research Assistant (Dept of Biochemistry) – NUS"
+  },
+  {
+   "type": "closing",
+   "id": "mcf-d7d9dd831bbbcb713f6a27c741f55217",
+   "text": "Closing 2026-12-21: Research Assistant (Bioinformatics and AI) – NTU"
+  },
+  {
+   "type": "closing",
+   "id": "mcf-c3da8b8fcc8e263bd9cef7ecda0bcd0f",
+   "text": "Closing 2026-12-21: Senior Medical Technologist – Igene Laboratory Private Limited"
   }
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 698,
+   "fetched": 683,
    "status": "ok",
-   "kept": 60
+   "kept": 57
   },
   "NUS Careers": {
-   "fetched": 135,
+   "fetched": 137,
    "status": "ok",
    "kept": 17
   },
   "A*STAR Careers": {
-   "fetched": 130,
+   "fetched": 129,
    "status": "ok",
    "kept": 17
   },
@@ -113,7 +84,7 @@
   }
  },
  "removed_for_degree": {
-  "postdoc / research fellow title": 48,
+  "postdoc / research fellow title": 47,
   "PhD required": 42
  },
  "benchmarks": {
@@ -221,12 +192,12 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 471,
+ "run_seconds": 274,
  "log": [
-  "Run started 2026-12-18T18:45+08:00 SGT",
-  "MyCareersFuture: 698 unique postings from 30 searches",
-  "NUS Careers: 135 unique postings",
-  "A*STAR Careers: 130 unique postings",
+  "Run started 2026-12-19T10:04+08:00 SGT",
+  "MyCareersFuture: 683 unique postings from 30 searches",
+  "NUS Careers: 137 unique postings",
+  "A*STAR Careers: 129 unique postings",
   "SingHealth Careers: 136 unique postings",
   "NHG Health Careers: 123 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
