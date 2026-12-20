@@ -1,36 +1,22 @@
 {
- "updated": "2026-12-19T18:16+08:00",
- "today": "2026-12-19",
+ "updated": "2026-12-20T09:52+08:00",
+ "today": "2026-12-20",
  "counts": {
-  "active": 123,
-  "new_today": 1,
-  "closed_today": 0,
+  "active": 121,
+  "new_today": 0,
+  "closed_today": 2,
   "tracked": 140,
   "ai_enriched_this_run": 0
  },
- "new_ids": [
-  "astar-54582044"
+ "new_ids": [],
+ "closed_ids": [
+  "mcf-e51398d884305fbc2e0765ea15aa0e9f",
+  "mcf-a555623a21912a67900c6f9c7742b518"
  ],
- "closed_ids": [],
  "news": [
   {
    "type": "summary",
-   "text": "1 new job(s) today, 0 closed, 123 open in total."
-  },
-  {
-   "type": "new",
-   "id": "astar-54582044",
-   "text": "NEW: Scientist, Molecular Diagnostics | Diagnostics Development Hub (DxD) | A*STAR – A*STAR"
-  },
-  {
-   "type": "closing",
-   "id": "mcf-e51398d884305fbc2e0765ea15aa0e9f",
-   "text": "Closing 2026-12-19: Scientist (Immunoassay) – Labcorp Development (Asia) Pte. Ltd."
-  },
-  {
-   "type": "closing",
-   "id": "mcf-a555623a21912a67900c6f9c7742b518",
-   "text": "Closing 2026-12-19: Scientist (LBA) – Labcorp Development (Asia) Pte. Ltd."
+   "text": "0 new job(s) today, 2 closed, 121 open in total."
   },
   {
    "type": "closing",
@@ -46,26 +32,36 @@
    "type": "closing",
    "id": "mcf-c3da8b8fcc8e263bd9cef7ecda0bcd0f",
    "text": "Closing 2026-12-21: Senior Medical Technologist – Igene Laboratory Private Limited"
+  },
+  {
+   "type": "closing",
+   "id": "mcf-a6dbb8557e96afece324aecf0221c313",
+   "text": "Closing 2026-12-23: Senior FM Engineer – Glaxo Wellcome Manufacturing Pte Ltd"
+  },
+  {
+   "type": "closing",
+   "id": "mcf-b53228254ed898939f6dc798db87b68b",
+   "text": "Closing 2026-12-23: Scientist, Preclinical – Hilleman Laboratories Singapore Pte. Ltd."
   }
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 686,
+   "fetched": 676,
    "status": "ok",
-   "kept": 57
+   "kept": 55
   },
   "NUS Careers": {
-   "fetched": 133,
+   "fetched": 132,
    "status": "ok",
    "kept": 17
   },
   "A*STAR Careers": {
-   "fetched": 123,
+   "fetched": 122,
    "status": "ok",
    "kept": 18
   },
   "SingHealth Careers": {
-   "fetched": 146,
+   "fetched": 142,
    "status": "ok",
    "kept": 9
   },
@@ -188,13 +184,13 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 260,
+ "run_seconds": 249,
  "log": [
-  "Run started 2026-12-19T18:16+08:00 SGT",
-  "MyCareersFuture: 686 unique postings from 30 searches",
-  "NUS Careers: 133 unique postings",
-  "A*STAR Careers: 123 unique postings",
-  "SingHealth Careers: 146 unique postings",
+  "Run started 2026-12-20T09:52+08:00 SGT",
+  "MyCareersFuture: 676 unique postings from 30 searches",
+  "NUS Careers: 132 unique postings",
+  "A*STAR Careers: 122 unique postings",
+  "SingHealth Careers: 142 unique postings",
   "NHG Health Careers: 126 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
