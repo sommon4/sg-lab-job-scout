@@ -17,8 +17,8 @@
   "employment_type": "Contract",
   "position_level": "Professional",
   "min_years": 1,
-  "applications": 61,
-  "views": 565,
+  "applications": 65,
+  "views": 572,
   "vacancies": 2,
   "skills": [
    "Microbiology",
@@ -547,7 +547,7 @@
   "position_level": "Professional",
   "min_years": 2,
   "applications": 60,
-  "views": 608,
+  "views": 617,
   "vacancies": 1,
   "skills": [
    "Liaising with cross functional teams",
@@ -1177,7 +1177,7 @@
   "position_level": "Professional",
   "min_years": 0,
   "applications": 1,
-  "views": 26,
+  "views": 30,
   "vacancies": 1,
   "skills": [
    "documentation of test results",
@@ -1268,7 +1268,7 @@
   "position_level": "Junior Executive",
   "min_years": 3,
   "applications": 38,
-  "views": 363,
+  "views": 365,
   "vacancies": 2,
   "skills": [
    "Biochemistry",
@@ -1354,7 +1354,7 @@
   "position_level": "Executive",
   "min_years": 3,
   "applications": 11,
-  "views": 190,
+  "views": 194,
   "vacancies": 1,
   "skills": [
    "Clinical Research Organization",
@@ -1448,7 +1448,7 @@
   "position_level": "Professional",
   "min_years": 2,
   "applications": 2,
-  "views": 43,
+  "views": 49,
   "vacancies": 1,
   "skills": [
    "Standard Operating Procedures",
@@ -1534,8 +1534,8 @@
   "employment_type": "Contract, Permanent",
   "position_level": "Professional",
   "min_years": 1,
-  "applications": 8,
-  "views": 119,
+  "applications": 9,
+  "views": 127,
   "vacancies": 1,
   "skills": [
    "Data Analysis",
@@ -1604,7 +1604,7 @@
    "Strong hands-on wet-lab content",
    "Broad technique exposure: Flow cytometry, Cell culture, Molecular cloning, Western blot / protein",
    "Permanent / full-time role",
-   "Low competition so far: 8 applications"
+   "Low competition so far: 9 applications"
   ],
   "cons": [
    "Contract, Permanent – check renewal and grant funding"
@@ -1744,7 +1744,7 @@
   "position_level": "Executive",
   "min_years": 5,
   "applications": 7,
-  "views": 120,
+  "views": 125,
   "vacancies": 3,
   "skills": [
    "Results analysis",
@@ -1890,8 +1890,8 @@
   "employment_type": "Contract",
   "position_level": "Professional",
   "min_years": 1,
-  "applications": 5,
-  "views": 110,
+  "applications": 6,
+  "views": 112,
   "vacancies": 2,
   "skills": [
    "Ethics",
@@ -1946,75 +1946,13 @@
   "pros": [
    "Pay is about 13% above the median for Research Assistant / Technician posts",
    "Immunology focus",
-   "Low competition so far: 5 applications",
+   "Low competition so far: 6 applications",
    "Open to Bachelor holders",
    "Academic / institute setting: publications and training"
   ],
   "cons": [
    "Contract (1-year) – check renewal and grant funding",
    "Includes animal work (in vivo) – note if this matters to you"
-  ]
- },
- {
-  "id": "nus-61252144",
-  "source": "NUS Careers",
-  "title": "Laboratory Technologist (CSI, Dr Low Jun Siong's Lab)",
-  "url": "https://careers.nus.edu.sg/NUS/job/SPECIALTY-RESEARCH-INSTCTRS-Laboratory-Technologist-%28CSI%2C-Dr-Low-Jun-Siong's-Lab%29-Kent/61252144/",
-  "description": "Job Description \n\n As a Laboratory Technician, you will be supporting laboratory staff and researchers in terms of carrying out laboratory-based scientific investigations. You will work with laboratory equipment to analyse samples, conduct experiments, and record the findings.\n\n Research \n\n• To help in carrying out assigned Molecular Biology and Cellular Biology experiments such as\n\n• Plasmid cloning and PCR\n\n• Genetic manipulation experiments in cells using lentiviruses or CRISPR-Cas9 system\n\n• Harvest protein, RNA, or DNA from tissue, cell lines, and bacteria\n\n• Measure protein or RNA level changes by Western blot, immunostaining, qRT-PCR\n\n• Monitor changes cellular phenotypes by fluorescent microscopy and flow cytometry\n\n• Long term tissue culture \n\n• Processing of patient blood and tissue samples \n\n• Protein production and purification\n\n• Collecting, receiving, labelling, and/or analysing samples using the correct testing equipment, when necessary\n\n• Designing and executing laboratory testing in line with standard testing procedures, recording observations, and interpreting findings\n\n• Recording all experimental data and test results accurately\n\n Administrative \n\n• Organizing and storing all chemical substances, fluids, and compressed gases according to safety instructions\n\n• Ensuring that safety guidelines are always adhered to within the laboratory\n\n• Maintaining daily logs and equipment record books\n\n• Cleaning, sterilizing, maintaining, and calibrating laboratory equipment\n\n• Procurement of laboratory supplies and consumables\n\n Qualifications \n\n• Diploma in Biology, Chemistry, or a related field\n\n• Comfortable handling potentially hazardous substances and chemicals (flammable liquids, biohazards etc)\n\n• Knowledge of QHSE management systems, preventative measures, and laboratory best practices\n\n• Microsoft Office Suite and database systems",
-  "posted": "2026-12-03",
-  "expiry": null,
-  "salary": null,
-  "employment_type": null,
-  "location": "SPECIALTY RESEARCH INST/CTRS, Kent Ridge Campus, SG",
-  "employer": "NUS",
-  "sector": "University",
-  "score": 21.0,
-  "focus": [
-   "Immunology",
-   "Molecular biology"
-  ],
-  "hands_on": "High",
-  "immuno_terms": [
-   "flow cytometr"
-  ],
-  "role_family": "Lab Technologist / Executive",
-  "techniques": [
-   "Flow cytometry",
-   "Cell culture",
-   "PCR / qPCR",
-   "Molecular cloning",
-   "CRISPR / gene editing",
-   "Western blot / protein",
-   "Microscopy / imaging",
-   "Virology / BSL-2+",
-   "Microbiology"
-  ],
-  "degree": "Diploma",
-  "contract": "Not stated",
-  "min_years": null,
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-20",
-  "active": true,
-  "last_checked": "2026-12-20",
-  "salary_compare": {
-   "family": "Lab Technologist / Executive",
-   "n": 21,
-   "p25": 3000,
-   "median": 3750,
-   "p75": 4700,
-   "min": 12,
-   "max": 5550,
-   "label": "Not stated – typical range shown"
-  },
-  "pros": [
-   "Immunology focus",
-   "Strong hands-on wet-lab content",
-   "Broad technique exposure: Flow cytometry, Cell culture, PCR / qPCR, Molecular cloning",
-   "Open to Diploma holders",
-   "Academic / institute setting: publications and training"
-  ],
-  "cons": [
-   "Salary is not stated in the post"
   ]
  },
  {
@@ -2243,6 +2181,68 @@
   ]
  },
  {
+  "id": "nus-61252144",
+  "source": "NUS Careers",
+  "title": "Laboratory Technologist (CSI, Dr Low Jun Siong's Lab)",
+  "url": "https://careers.nus.edu.sg/NUS/job/SPECIALTY-RESEARCH-INSTCTRS-Laboratory-Technologist-%28CSI%2C-Dr-Low-Jun-Siong's-Lab%29-Kent/61252144/",
+  "description": "Job Description \n\n As a Laboratory Technician, you will be supporting laboratory staff and researchers in terms of carrying out laboratory-based scientific investigations. You will work with laboratory equipment to analyse samples, conduct experiments, and record the findings.\n\n Research \n\n• To help in carrying out assigned Molecular Biology and Cellular Biology experiments such as\n\n• Plasmid cloning and PCR\n\n• Genetic manipulation experiments in cells using lentiviruses or CRISPR-Cas9 system\n\n• Harvest protein, RNA, or DNA from tissue, cell lines, and bacteria\n\n• Measure protein or RNA level changes by Western blot, immunostaining, qRT-PCR\n\n• Monitor changes cellular phenotypes by fluorescent microscopy and flow cytometry\n\n• Long term tissue culture \n\n• Processing of patient blood and tissue samples \n\n• Protein production and purification\n\n• Collecting, receiving, labelling, and/or analysing samples using the correct testing equipment, when necessary\n\n• Designing and executing laboratory testing in line with standard testing procedures, recording observations, and interpreting findings\n\n• Recording all experimental data and test results accurately\n\n Administrative \n\n• Organizing and storing all chemical substances, fluids, and compressed gases according to safety instructions\n\n• Ensuring that safety guidelines are always adhered to within the laboratory\n\n• Maintaining daily logs and equipment record books\n\n• Cleaning, sterilizing, maintaining, and calibrating laboratory equipment\n\n• Procurement of laboratory supplies and consumables\n\n Qualifications \n\n• Diploma in Biology, Chemistry, or a related field\n\n• Comfortable handling potentially hazardous substances and chemicals (flammable liquids, biohazards etc)\n\n• Knowledge of QHSE management systems, preventative measures, and laboratory best practices\n\n• Microsoft Office Suite and database systems",
+  "posted": "2026-12-03",
+  "expiry": null,
+  "salary": null,
+  "employment_type": null,
+  "location": "SPECIALTY RESEARCH INST/CTRS, Kent Ridge Campus, SG",
+  "employer": "NUS",
+  "sector": "University",
+  "score": 21.0,
+  "focus": [
+   "Immunology",
+   "Molecular biology"
+  ],
+  "hands_on": "High",
+  "immuno_terms": [
+   "flow cytometr"
+  ],
+  "role_family": "Lab Technologist / Executive",
+  "techniques": [
+   "Flow cytometry",
+   "Cell culture",
+   "PCR / qPCR",
+   "Molecular cloning",
+   "CRISPR / gene editing",
+   "Western blot / protein",
+   "Microscopy / imaging",
+   "Virology / BSL-2+",
+   "Microbiology"
+  ],
+  "degree": "Diploma",
+  "contract": "Not stated",
+  "min_years": null,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-20",
+  "active": true,
+  "last_checked": "2026-12-20",
+  "salary_compare": {
+   "family": "Lab Technologist / Executive",
+   "n": 21,
+   "p25": 3000,
+   "median": 3750,
+   "p75": 4700,
+   "min": 12,
+   "max": 5550,
+   "label": "Not stated – typical range shown"
+  },
+  "pros": [
+   "Immunology focus",
+   "Strong hands-on wet-lab content",
+   "Broad technique exposure: Flow cytometry, Cell culture, PCR / qPCR, Molecular cloning",
+   "Open to Diploma holders",
+   "Academic / institute setting: publications and training"
+  ],
+  "cons": [
+   "Salary is not stated in the post"
+  ]
+ },
+ {
   "id": "ntu-R00026564",
   "source": "NTU Careers",
   "title": "Research Assistant [LKCMedicine]",
@@ -2379,7 +2379,7 @@
   "position_level": "Senior Executive",
   "min_years": 5,
   "applications": 44,
-  "views": 465,
+  "views": 471,
   "vacancies": 1,
   "skills": [
    "qPCR",
@@ -2470,7 +2470,7 @@
   "position_level": "Executive",
   "min_years": 4,
   "applications": 153,
-  "views": 1134,
+  "views": 1136,
   "vacancies": 1,
   "skills": [
    "Communication",
@@ -2787,7 +2787,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 3,
-  "views": 114,
+  "views": 116,
   "vacancies": 1,
   "skills": [
    "Internships",
@@ -2874,7 +2874,7 @@
   "position_level": "Junior Executive",
   "min_years": 2,
   "applications": 75,
-  "views": 736,
+  "views": 739,
   "vacancies": 3,
   "skills": [
    "Standard Operating Procedures",
@@ -2955,7 +2955,7 @@
   "position_level": "Senior Executive",
   "min_years": 1,
   "applications": 67,
-  "views": 417,
+  "views": 426,
   "vacancies": 1,
   "skills": [
    "Cell",
@@ -3037,7 +3037,7 @@
   "position_level": "Junior Executive",
   "min_years": 2,
   "applications": 84,
-  "views": 890,
+  "views": 895,
   "vacancies": 2,
   "skills": [
    "Assay Development",
@@ -3772,7 +3772,7 @@
   "position_level": "Senior Executive",
   "min_years": 7,
   "applications": 2,
-  "views": 76,
+  "views": 79,
   "vacancies": 1,
   "skills": [
    "Liaising with cross functional teams",
@@ -3915,7 +3915,7 @@
   "position_level": "Junior Executive",
   "min_years": 1,
   "applications": 30,
-  "views": 270,
+  "views": 284,
   "vacancies": 1,
   "skills": [
    "Analytical Chemistry",
@@ -4001,7 +4001,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 1,
   "applications": 46,
-  "views": 475,
+  "views": 476,
   "vacancies": 1,
   "skills": [
    "Genomics",
@@ -4295,7 +4295,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 3,
-  "views": 89,
+  "views": 91,
   "vacancies": 2,
   "skills": [
    "Communication",
@@ -4374,7 +4374,7 @@
   "position_level": "Professional",
   "min_years": 5,
   "applications": 9,
-  "views": 111,
+  "views": 116,
   "vacancies": 1,
   "skills": [
    "Liaising with cross functional teams",
@@ -4465,7 +4465,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 20,
-  "views": 334,
+  "views": 335,
   "vacancies": 3,
   "skills": [
    "Literacy",
@@ -4545,7 +4545,7 @@
   "position_level": "Executive",
   "min_years": 0,
   "applications": 0,
-  "views": 9,
+  "views": 12,
   "vacancies": 1,
   "skills": [
    "Clinical Research Associate",
@@ -4626,8 +4626,8 @@
   "employment_type": "Full Time",
   "position_level": "Junior Executive",
   "min_years": 1,
-  "applications": 20,
-  "views": 147,
+  "applications": 23,
+  "views": 152,
   "vacancies": 2,
   "skills": [
    "Standard Operating Procedures",
@@ -4708,7 +4708,7 @@
   "position_level": "Executive",
   "min_years": 1,
   "applications": 24,
-  "views": 301,
+  "views": 304,
   "vacancies": 1,
   "skills": [
    "Fish biology",
@@ -4794,8 +4794,8 @@
   "employment_type": "Contract, Full Time",
   "position_level": "Executive",
   "min_years": 1,
-  "applications": 29,
-  "views": 354,
+  "applications": 32,
+  "views": 357,
   "vacancies": 1,
   "skills": [
    "Fish biology",
@@ -4879,7 +4879,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 72,
-  "views": 471,
+  "views": 474,
   "vacancies": 1,
   "skills": [
    "Molecular Diagnostics",
@@ -5043,7 +5043,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 20,
-  "views": 461,
+  "views": 462,
   "vacancies": 2,
   "skills": [
    "Biochemistry",
@@ -5118,7 +5118,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 2,
-  "views": 54,
+  "views": 60,
   "vacancies": 1,
   "skills": [
    "Leadership",
@@ -5202,8 +5202,8 @@
   "employment_type": "Full Time",
   "position_level": "Executive",
   "min_years": 2,
-  "applications": 13,
-  "views": 227,
+  "applications": 14,
+  "views": 234,
   "vacancies": 1,
   "skills": [
    "Sampling",
@@ -5266,7 +5266,7 @@
   "pros": [
    "Immunology focus",
    "Permanent / full-time role",
-   "Low competition so far: 13 applications",
+   "Low competition so far: 14 applications",
    "Open to Diploma holders",
    "Industry setting: often better pay progression"
   ],
@@ -5291,7 +5291,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 42,
-  "views": 327,
+  "views": 328,
   "vacancies": 3,
   "skills": [
    "Operational Requirements",
@@ -5743,8 +5743,8 @@
   "employment_type": "Full Time",
   "position_level": "Professional",
   "min_years": 3,
-  "applications": 145,
-  "views": 895,
+  "applications": 146,
+  "views": 897,
   "vacancies": 2,
   "skills": [
    "Release Testing",
@@ -5806,7 +5806,7 @@
    "Academic / institute setting: publications and training"
   ],
   "cons": [
-   "High competition: 145 applications already"
+   "High competition: 146 applications already"
   ]
  },
  {
@@ -5828,7 +5828,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 151,
-  "views": 972,
+  "views": 974,
   "vacancies": 2,
   "skills": [
    "Release Testing",
@@ -6064,7 +6064,7 @@
   "position_level": "Senior Executive",
   "min_years": 2,
   "applications": 21,
-  "views": 322,
+  "views": 323,
   "vacancies": 1,
   "skills": [
    "Internal Audit Function Management",
@@ -6146,7 +6146,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 1,
-  "views": 66,
+  "views": 68,
   "vacancies": 1,
   "skills": [
    "Scientific Writing and Communication",
@@ -6232,7 +6232,7 @@
   "position_level": "Non-executive",
   "min_years": 5,
   "applications": 5,
-  "views": 82,
+  "views": 84,
   "vacancies": 1,
   "skills": [
    "Constructability",
@@ -6334,7 +6334,7 @@
    }
   ],
   "applications": 35,
-  "views": 448,
+  "views": 450,
   "skills": [
    "Cancer Research",
    "Informed Consent",
@@ -6526,7 +6526,7 @@
   "position_level": "Senior Executive",
   "min_years": 5,
   "applications": 4,
-  "views": 127,
+  "views": 129,
   "vacancies": 2,
   "skills": [
    "Enquiries From Patients",
@@ -6608,7 +6608,7 @@
   "position_level": "Executive",
   "min_years": 1,
   "applications": 111,
-  "views": 910,
+  "views": 911,
   "vacancies": 2,
   "skills": [
    "Enquiries From Patients",
@@ -6689,7 +6689,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 0,
   "applications": 7,
-  "views": 151,
+  "views": 152,
   "vacancies": 10,
   "skills": [
    "Biochemistry",
@@ -6773,7 +6773,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 3,
-  "views": 100,
+  "views": 103,
   "vacancies": 2,
   "skills": [
    "Deep Learning",
@@ -6851,8 +6851,8 @@
   "employment_type": "Permanent, Full Time",
   "position_level": "Junior Executive",
   "min_years": 1,
-  "applications": 109,
-  "views": 820,
+  "applications": 114,
+  "views": 830,
   "vacancies": 1,
   "skills": [
    "Environmental Monitoring",
@@ -6912,7 +6912,7 @@
    "Industry setting: often better pay progression"
   ],
   "cons": [
-   "High competition: 109 applications already"
+   "High competition: 114 applications already"
   ]
  },
  {
@@ -6934,7 +6934,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 0,
   "applications": 31,
-  "views": 330,
+  "views": 333,
   "vacancies": 1,
   "skills": [
    "Manufacturing Operations Management",
@@ -7020,7 +7020,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 19,
-  "views": 232,
+  "views": 236,
   "vacancies": 2,
   "skills": [
    "Manufacturing Operations Management",
@@ -7106,7 +7106,7 @@
   "position_level": "Senior Executive",
   "min_years": 3,
   "applications": 14,
-  "views": 125,
+  "views": 128,
   "vacancies": 1,
   "skills": [
    "Clinical Management",
@@ -7294,7 +7294,7 @@
   "position_level": "Senior Executive",
   "min_years": 5,
   "applications": 11,
-  "views": 190,
+  "views": 193,
   "vacancies": 1,
   "skills": [
    "Applications",
@@ -7458,7 +7458,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 0,
   "applications": 122,
-  "views": 959,
+  "views": 964,
   "vacancies": 1,
   "skills": [
    "GMP Environment",
@@ -7543,7 +7543,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 6,
-  "views": 73,
+  "views": 81,
   "vacancies": 1,
   "skills": [
    "Laboratory Equipment Maintenance and Calibration Management",
@@ -7707,7 +7707,7 @@
   "position_level": "Non-executive",
   "min_years": 1,
   "applications": 6,
-  "views": 155,
+  "views": 160,
   "vacancies": 2,
   "skills": [
    "Microsoft Office",
@@ -7788,7 +7788,7 @@
   "position_level": "Professional",
   "min_years": 5,
   "applications": 4,
-  "views": 207,
+  "views": 208,
   "vacancies": 1,
   "skills": [
    "Requirement Specification",
@@ -7873,7 +7873,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 20,
-  "views": 187,
+  "views": 192,
   "vacancies": 1,
   "skills": [
    "Troubleshooting",

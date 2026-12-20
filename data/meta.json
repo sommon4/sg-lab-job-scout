@@ -1,22 +1,19 @@
 {
- "updated": "2026-12-20T09:52+08:00",
+ "updated": "2026-12-20T18:22+08:00",
  "today": "2026-12-20",
  "counts": {
   "active": 121,
   "new_today": 0,
-  "closed_today": 2,
+  "closed_today": 0,
   "tracked": 140,
   "ai_enriched_this_run": 0
  },
  "new_ids": [],
- "closed_ids": [
-  "mcf-e51398d884305fbc2e0765ea15aa0e9f",
-  "mcf-a555623a21912a67900c6f9c7742b518"
- ],
+ "closed_ids": [],
  "news": [
   {
    "type": "summary",
-   "text": "0 new job(s) today, 2 closed, 121 open in total."
+   "text": "0 new job(s) today, 0 closed, 121 open in total."
   },
   {
    "type": "closing",
@@ -46,27 +43,27 @@
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 676,
+   "fetched": 678,
    "status": "ok",
    "kept": 55
   },
   "NUS Careers": {
-   "fetched": 132,
+   "fetched": 130,
+   "status": "ok",
+   "kept": 16
+  },
+  "A*STAR Careers": {
+   "fetched": 126,
    "status": "ok",
    "kept": 17
   },
-  "A*STAR Careers": {
-   "fetched": 122,
-   "status": "ok",
-   "kept": 18
-  },
   "SingHealth Careers": {
-   "fetched": 142,
+   "fetched": 145,
    "status": "ok",
    "kept": 9
   },
   "NHG Health Careers": {
-   "fetched": 126,
+   "fetched": 127,
    "status": "ok",
    "kept": 12
   },
@@ -76,8 +73,8 @@
   }
  },
  "removed_for_degree": {
-  "postdoc / research fellow title": 47,
-  "PhD required": 38
+  "postdoc / research fellow title": 46,
+  "PhD required": 39
  },
  "benchmarks": {
   "Research Assistant / Technician": {
@@ -184,14 +181,14 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 249,
+ "run_seconds": 256,
  "log": [
-  "Run started 2026-12-20T09:52+08:00 SGT",
-  "MyCareersFuture: 676 unique postings from 30 searches",
-  "NUS Careers: 132 unique postings",
-  "A*STAR Careers: 122 unique postings",
-  "SingHealth Careers: 142 unique postings",
-  "NHG Health Careers: 126 unique postings",
+  "Run started 2026-12-20T18:22+08:00 SGT",
+  "MyCareersFuture: 678 unique postings from 30 searches",
+  "NUS Careers: 130 unique postings",
+  "A*STAR Careers: 126 unique postings",
+  "SingHealth Careers: 145 unique postings",
+  "NHG Health Careers: 127 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
  "ai_enabled": false
