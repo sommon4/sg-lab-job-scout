@@ -1,24 +1,52 @@
 {
- "updated": "2026-12-20T18:22+08:00",
- "today": "2026-12-20",
+ "updated": "2026-12-21T10:00+08:00",
+ "today": "2026-12-21",
  "counts": {
   "active": 121,
-  "new_today": 0,
-  "closed_today": 0,
-  "tracked": 140,
+  "new_today": 3,
+  "closed_today": 3,
+  "tracked": 143,
   "ai_enriched_this_run": 0
  },
- "new_ids": [],
- "closed_ids": [],
+ "new_ids": [
+  "nus-41009144",
+  "nus-41008444",
+  "astar-59252044"
+ ],
+ "closed_ids": [
+  "ntu-R00026564",
+  "ntu-R00026389",
+  "mcf-dafaceaa110dffde05be72cac66503bc"
+ ],
  "news": [
   {
    "type": "summary",
-   "text": "0 new job(s) today, 0 closed, 121 open in total."
+   "text": "3 new job(s) today, 3 closed, 121 open in total."
   },
   {
-   "type": "closing",
-   "id": "mcf-dafaceaa110dffde05be72cac66503bc",
-   "text": "Closing 2026-12-20: Research Assistant (Dept of Biochemistry) – NUS"
+   "type": "new",
+   "id": "nus-41009144",
+   "text": "NEW: Research Associate (Cancer Science Institute) – NUS"
+  },
+  {
+   "type": "new",
+   "id": "nus-41008444",
+   "text": "NEW: Research Assistant (Cancer Science Institute) – NUS"
+  },
+  {
+   "type": "new",
+   "id": "astar-59252044",
+   "text": "NEW: Research Officer - Retinal Gene Therapy, IMCB – A*STAR"
+  },
+  {
+   "type": "immuno",
+   "id": "nus-41009144",
+   "text": "Immunology: Research Associate (Cancer Science Institute) – NUS"
+  },
+  {
+   "type": "immuno",
+   "id": "nus-41008444",
+   "text": "Immunology: Research Assistant (Cancer Science Institute) – NUS"
   },
   {
    "type": "closing",
@@ -39,31 +67,36 @@
    "type": "closing",
    "id": "mcf-b53228254ed898939f6dc798db87b68b",
    "text": "Closing 2026-12-23: Scientist, Preclinical – Hilleman Laboratories Singapore Pte. Ltd."
+  },
+  {
+   "type": "closing",
+   "id": "mcf-9dd60455329ad8c88795db7c12776095",
+   "text": "Closing 2026-12-24: Research Officer – Cytomed Therapeutics Limited"
   }
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 678,
+   "fetched": 611,
    "status": "ok",
-   "kept": 55
+   "kept": 54
   },
   "NUS Careers": {
-   "fetched": 130,
+   "fetched": 127,
    "status": "ok",
-   "kept": 16
+   "kept": 18
   },
   "A*STAR Careers": {
-   "fetched": 126,
+   "fetched": 127,
    "status": "ok",
-   "kept": 17
+   "kept": 18
   },
   "SingHealth Careers": {
-   "fetched": 145,
+   "fetched": 142,
    "status": "ok",
    "kept": 9
   },
   "NHG Health Careers": {
-   "fetched": 127,
+   "fetched": 131,
    "status": "ok",
    "kept": 12
   },
@@ -73,15 +106,15 @@
   }
  },
  "removed_for_degree": {
-  "postdoc / research fellow title": 46,
-  "PhD required": 39
+  "postdoc / research fellow title": 45,
+  "PhD required": 40
  },
  "benchmarks": {
   "Research Assistant / Technician": {
-   "n": 24,
-   "p25": 3711,
-   "median": 4412,
-   "p75": 4962,
+   "n": 25,
+   "p25": 3715,
+   "median": 4500,
+   "p75": 5000,
    "min": 3000,
    "max": 5500
   },
@@ -126,15 +159,15 @@
    "max": 11850
   },
   "Research Associate / Officer": {
-   "n": 14,
-   "p25": 4444,
-   "median": 4700,
-   "p75": 4900,
+   "n": 15,
+   "p25": 4488,
+   "median": 4750,
+   "p75": 4850,
    "min": 3250,
    "max": 7000
   }
  },
- "salary_pool_size": 135,
+ "salary_pool_size": 137,
  "quick_links": [
   {
    "name": "LinkedIn: immunology Singapore",
@@ -181,14 +214,16 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 256,
+ "run_seconds": 865,
  "log": [
-  "Run started 2026-12-20T18:22+08:00 SGT",
-  "MyCareersFuture: 678 unique postings from 30 searches",
-  "NUS Careers: 130 unique postings",
-  "A*STAR Careers: 126 unique postings",
-  "SingHealth Careers: 145 unique postings",
-  "NHG Health Careers: 127 unique postings",
+  "Run started 2026-12-21T10:00+08:00 SGT",
+  "  ! MCF query 'research assistant' failed: GET failed https://api.mycareersfuture.gov.sg/v2/jobs?search=research%20assistant&limit=100&page=2&sortBy=new_posting_date",
+  "  ! MCF query 'research officer' failed: GET failed https://api.mycareersfuture.gov.sg/v2/jobs?search=research%20officer&limit=100&page=0&sortBy=new_posting_date",
+  "MyCareersFuture: 611 unique postings from 30 searches",
+  "NUS Careers: 127 unique postings",
+  "A*STAR Careers: 127 unique postings",
+  "SingHealth Careers: 142 unique postings",
+  "NHG Health Careers: 131 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
  "ai_enabled": false
