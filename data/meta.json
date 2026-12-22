@@ -1,49 +1,43 @@
 {
- "updated": "2026-12-21T20:16+08:00",
- "today": "2026-12-21",
+ "updated": "2026-12-22T11:53+08:00",
+ "today": "2026-12-22",
  "counts": {
   "active": 123,
-  "new_today": 2,
-  "closed_today": 1,
-  "tracked": 145,
+  "new_today": 3,
+  "closed_today": 4,
+  "tracked": 148,
   "ai_enriched_this_run": 0
  },
  "new_ids": [
-  "mcf-cf8ae81f17c7c805b8549af5ef084038",
-  "astar-62538144"
+  "nus-59311944",
+  "nus-59307744",
+  "astar-58366144"
  ],
  "closed_ids": [
-  "mcf-9fc0636f52b9a77d3165a940ef4bcc39"
+  "mcf-d7d9dd831bbbcb713f6a27c741f55217",
+  "ntu-R00026629",
+  "ntu-R00026385-1",
+  "mcf-c3da8b8fcc8e263bd9cef7ecda0bcd0f"
  ],
  "news": [
   {
    "type": "summary",
-   "text": "2 new job(s) today, 1 closed, 123 open in total."
+   "text": "3 new job(s) today, 4 closed, 123 open in total."
   },
   {
    "type": "new",
-   "id": "astar-62538144",
-   "text": "NEW: Research Officer, Precision Medicine (GIS) – A*STAR"
+   "id": "nus-59311944",
+   "text": "NEW: Research Assistant (Tumor Engineering) – NUS"
   },
   {
    "type": "new",
-   "id": "mcf-cf8ae81f17c7c805b8549af5ef084038",
-   "text": "NEW: Medical Laboratory Technologist – Woodlandshealth Pte. Ltd."
+   "id": "nus-59307744",
+   "text": "NEW: Research Assistant (Dept of Biochemistry) – NUS"
   },
   {
-   "type": "immuno",
-   "id": "astar-62538144",
-   "text": "Immunology: Research Officer, Precision Medicine (GIS) – A*STAR"
-  },
-  {
-   "type": "closing",
-   "id": "mcf-d7d9dd831bbbcb713f6a27c741f55217",
-   "text": "Closing 2026-12-21: Research Assistant (Bioinformatics and AI) – NTU"
-  },
-  {
-   "type": "closing",
-   "id": "mcf-c3da8b8fcc8e263bd9cef7ecda0bcd0f",
-   "text": "Closing 2026-12-21: Senior Medical Technologist – Igene Laboratory Private Limited"
+   "type": "new",
+   "id": "astar-58366144",
+   "text": "NEW: Research Officer, Lab of AI & Compute (GIS) – A*STAR"
   },
   {
    "type": "closing",
@@ -61,26 +55,36 @@
    "text": "Closing 2026-12-24: Research Officer – Cytomed Therapeutics Limited"
   },
   {
+   "type": "closing",
+   "id": "mcf-97cfe090e60a360c3dacf5eaa778e344",
+   "text": "Closing 2026-12-24: Cell Culture Engineer – Wuxi Xdc Singapore Private Limited"
+  },
+  {
+   "type": "closing",
+   "id": "mcf-8ffab62fbdbd3342a533d1f9c7d56243",
+   "text": "Closing 2026-12-24: QC Technician – Esco Aster Pte. Ltd."
+  },
+  {
    "type": "reopened",
-   "id": "mcf-4af9a456da7a1ad962090983e94ca9a5",
-   "text": "Re-opened: Production Specialist – Mirxes Pte. Ltd."
+   "id": "mcf-f1b594f7503056d65882de1bcd8b5d8d",
+   "text": "Re-opened: MSAT Lab Scientist – Wuxi Xdc Singapore Private Limited"
   }
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 689,
+   "fetched": 673,
    "status": "ok",
-   "kept": 55
+   "kept": 54
   },
   "NUS Careers": {
-   "fetched": 128,
+   "fetched": 136,
    "status": "ok",
-   "kept": 18
+   "kept": 19
   },
   "A*STAR Careers": {
    "fetched": 131,
    "status": "ok",
-   "kept": 19
+   "kept": 20
   },
   "SingHealth Careers": {
    "fetched": 144,
@@ -88,7 +92,7 @@
    "kept": 9
   },
   "NHG Health Careers": {
-   "fetched": 130,
+   "fetched": 127,
    "status": "ok",
    "kept": 12
   },
@@ -98,15 +102,15 @@
   }
  },
  "removed_for_degree": {
-  "postdoc / research fellow title": 49,
-  "PhD required": 41
+  "postdoc / research fellow title": 53,
+  "PhD required": 42
  },
  "benchmarks": {
   "Research Assistant / Technician": {
-   "n": 25,
-   "p25": 3715,
-   "median": 4500,
-   "p75": 5000,
+   "n": 26,
+   "p25": 3704,
+   "median": 4412,
+   "p75": 4988,
    "min": 3000,
    "max": 5500
   },
@@ -159,7 +163,7 @@
    "max": 7000
   }
  },
- "salary_pool_size": 143,
+ "salary_pool_size": 144,
  "quick_links": [
   {
    "name": "LinkedIn: immunology Singapore",
@@ -206,14 +210,14 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 578,
+ "run_seconds": 448,
  "log": [
-  "Run started 2026-12-21T20:16+08:00 SGT",
-  "MyCareersFuture: 689 unique postings from 30 searches",
-  "NUS Careers: 128 unique postings",
+  "Run started 2026-12-22T11:53+08:00 SGT",
+  "MyCareersFuture: 673 unique postings from 30 searches",
+  "NUS Careers: 136 unique postings",
   "A*STAR Careers: 131 unique postings",
   "SingHealth Careers: 144 unique postings",
-  "NHG Health Careers: 130 unique postings",
+  "NHG Health Careers: 127 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
  "ai_enabled": false
