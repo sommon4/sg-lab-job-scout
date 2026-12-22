@@ -18,7 +18,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 67,
-  "views": 589,
+  "views": 590,
   "vacancies": 2,
   "skills": [
    "Microbiology",
@@ -89,6 +89,72 @@
   ],
   "cons": [
    "Contract (1-year) – check renewal and grant funding",
+   "Includes animal work (in vivo) – note if this matters to you"
+  ]
+ },
+ {
+  "id": "nus-62571344",
+  "source": "NUS Careers",
+  "title": "Research Assistant (Dept of Microbiology and Immunology)",
+  "url": "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Research-Assistant-%28Dept-of-Microbiology-and-Immunology%29-Kent/62571344/",
+  "description": "Job Description \n\n The National University of Singapore invites applications for a Research Assistant in the Department of Microbiology & Immunology , Yong Loo Lin School of Medicine, to join the newly established laboratory of Assistant Professor Emmanuel Stephen Victor, affiliated with the Immunology Translational Research Programme (TRP). Dr. Stephen Victor joins NUS after postdoctoral training at Boston Children’s Hospital (Harvard Medical School) and the University of Utah. The laboratory studies how the gut microbiome regulates host immunity, specifically how microbiome–immune interactions influence food allergy and metabolic conditions. Our work combines mouse models, mucosal immunology, anaerobic microbiology and human clinical samples. Appointments will be made on a 1-year contract basis in the first instance, supported by multi-year start-up funding, with the possibility of extension subject to performance.\n\n Purpose of the post \n\n As the first member of the laboratory, the Research Assistant (RA) will work closely with the Principal Investigator (PI) to establish core laboratory operations and start its first research projects. In the initial set-up phase, the role will balance laboratory establishment with bench preparation, moving to full-time experimental work as workflows are established. The position offers mentorship from the PI, training at the interface of mucosal immunology and microbiology, and opportunities for co-authorship on peer-reviewed publications, providing a strong launchpad for a PhD or medical school.\n\n Main duties and responsibilities \n\n The RA will be accountable to the PI and will:\n\n• Laboratory establishment and operations: coordinate equipment procurement, inventory, reagent ordering and the drafting of Standard Operating Procedures (SOPs)\n\n• Regulatory compliance: assist in preparing and maintaining institutional approvals in line with NUS Office of Safety, Health and Environment (OSHE), biosafety and Institutional Animal Care and Use Committee (IACUC) guidelines\n\n• Animal husbandry and in vivo studies: manage mouse colonies and assist with experimental procedures, including diet and allergy models, oral gavage and tissue collection\n\n• Laboratory research: perform cellular immunology and microbiology workflows, including tissue processing, flow cytometry, ELISA, mammalian cell culture, anaerobic bacterial culture and processing of human clinical samples (training will be provided for specialised techniques)\n\n• Data management: maintain accurate experimental records, analyse data and prepare figures for manuscripts and grant applications\n\n• Assist with any other duties of a similar nature delegated by the PI.\n\n Qualifications \n\n The applicant should have:\n\n• Education: A Bachelor’s (Honours) or Master’s degree in Immunology, Microbiology, Biomedical Sciences, Life Sciences or a related discipline\n\n• Essential skills: Hands-on wet-lab experience (e.g. an Honours research project or previous laboratory appointment), proficiency in basic molecular and cellular techniques, and familiarity with data analysis software (e.g. Microsoft Excel, GraphPad Prism, R);\n\n• Preferred experience: Experience in mouse handling or flow cytometry, or familiarity with NUS/A*STAR procurement and safety compliance systems, is an advantage but not mandatory,\n\n• Attributes: Good written and verbal communication skills, curiosity and a strong willingness to learn new techniques, strong organizational skills, attention to detail, reliability, and the ability to work both independently and collaboratively in a developing laboratory.\n\n Interested applicants should submit a single PDF containing their CV and the contact details of three referees , with the email subject “RA_Application_[Your Name]”. \n\n In the CV, please include the title and supervisor of any research project undertaken, and list the laboratory techniques you have performed independently and those performed as part of a team, in order of confidence, under the heading \"Bench skills\" . Applications that do not follow these instructions will not be considered.\n\n Remuneration will be commensurate with the candidate’s qualifications and experience.\n\n Only shortlisted candidates will be notified.",
+  "posted": "2026-12-22",
+  "expiry": null,
+  "salary": null,
+  "employment_type": null,
+  "location": "YONG LOO LIN SCH OF MEDICINE, Kent Ridge Campus, SG",
+  "employer": "NUS",
+  "sector": "University",
+  "score": 34.5,
+  "focus": [
+   "Immunology",
+   "Molecular biology",
+   "Cell biology",
+   "Infection / microbiology"
+  ],
+  "hands_on": "High",
+  "immuno_terms": [
+   "immunolog",
+   "immune",
+   "flow cytometr",
+   "allerg"
+  ],
+  "role_family": "Research Assistant / Technician",
+  "techniques": [
+   "Flow cytometry",
+   "ELISA / immunoassay",
+   "Cell culture",
+   "Animal work (in vivo)",
+   "Microbiology"
+  ],
+  "degree": "Bachelor",
+  "contract": "Contract (1-year)",
+  "min_years": null,
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22",
+  "active": true,
+  "last_checked": "2026-12-22",
+  "salary_compare": {
+   "family": "Research Assistant / Technician",
+   "n": 26,
+   "p25": 3704,
+   "median": 4412,
+   "p75": 4988,
+   "min": 3000,
+   "max": 5500,
+   "label": "Not stated – typical range shown"
+  },
+  "pros": [
+   "Immunology focus",
+   "Strong hands-on wet-lab content",
+   "Broad technique exposure: Flow cytometry, ELISA / immunoassay, Cell culture, Animal work (in vivo)",
+   "Open to Bachelor holders",
+   "Academic / institute setting: publications and training"
+  ],
+  "cons": [
+   "Salary is not stated in the post",
+   "Contract (1-year) – check renewal and grant funding",
+   "Mentions PhD (preferred or alternative) – check the exact wording",
    "Includes animal work (in vivo) – note if this matters to you"
   ]
  },
@@ -206,8 +272,8 @@
   "last_checked": "2026-12-22",
   "salary_compare": {
    "family": "Scientist",
-   "n": 13,
-   "p25": 5750,
+   "n": 14,
+   "p25": 5562,
    "median": 6500,
    "p75": 7125,
    "min": 3000,
@@ -270,8 +336,8 @@
   "last_checked": "2026-12-22",
   "salary_compare": {
    "family": "Scientist",
-   "n": 13,
-   "p25": 5750,
+   "n": 14,
+   "p25": 5562,
    "median": 6500,
    "p75": 7125,
    "min": 3000,
@@ -510,8 +576,8 @@
   "last_checked": "2026-12-22",
   "salary_compare": {
    "family": "Scientist",
-   "n": 13,
-   "p25": 5750,
+   "n": 14,
+   "p25": 5562,
    "median": 6500,
    "p75": 7125,
    "min": 3000,
@@ -547,7 +613,7 @@
   "position_level": "Professional",
   "min_years": 2,
   "applications": 61,
-  "views": 642,
+  "views": 647,
   "vacancies": 1,
   "skills": [
    "Liaising with cross functional teams",
@@ -601,8 +667,8 @@
   "last_checked": "2026-12-22",
   "salary_compare": {
    "family": "Scientist",
-   "n": 13,
-   "p25": 5750,
+   "n": 14,
+   "p25": 5562,
    "median": 6500,
    "p75": 7125,
    "min": 3000,
@@ -1177,7 +1243,7 @@
   "position_level": "Professional",
   "min_years": 0,
   "applications": 2,
-  "views": 43,
+  "views": 48,
   "vacancies": 1,
   "skills": [
    "documentation of test results",
@@ -1268,7 +1334,7 @@
   "position_level": "Junior Executive",
   "min_years": 3,
   "applications": 39,
-  "views": 381,
+  "views": 383,
   "vacancies": 2,
   "skills": [
    "Biochemistry",
@@ -1354,7 +1420,7 @@
   "position_level": "Executive",
   "min_years": 3,
   "applications": 14,
-  "views": 211,
+  "views": 214,
   "vacancies": 1,
   "skills": [
    "Clinical Research Organization",
@@ -1448,7 +1514,7 @@
   "position_level": "Professional",
   "min_years": 2,
   "applications": 3,
-  "views": 64,
+  "views": 68,
   "vacancies": 1,
   "skills": [
    "Standard Operating Procedures",
@@ -1497,8 +1563,8 @@
   "last_checked": "2026-12-22",
   "salary_compare": {
    "family": "Scientist",
-   "n": 13,
-   "p25": 5750,
+   "n": 14,
+   "p25": 5562,
    "median": 6500,
    "p75": 7125,
    "min": 3000,
@@ -1534,8 +1600,8 @@
   "employment_type": "Contract, Permanent",
   "position_level": "Professional",
   "min_years": 1,
-  "applications": 9,
-  "views": 155,
+  "applications": 10,
+  "views": 161,
   "vacancies": 1,
   "skills": [
    "Data Analysis",
@@ -1604,7 +1670,7 @@
    "Strong hands-on wet-lab content",
    "Broad technique exposure: Flow cytometry, Cell culture, Molecular cloning, Western blot / protein",
    "Permanent / full-time role",
-   "Low competition so far: 9 applications"
+   "Low competition so far: 10 applications"
   ],
   "cons": [
    "Contract, Permanent – check renewal and grant funding"
@@ -1744,7 +1810,7 @@
   "position_level": "Executive",
   "min_years": 5,
   "applications": 8,
-  "views": 133,
+  "views": 134,
   "vacancies": 3,
   "skills": [
    "Results analysis",
@@ -1793,8 +1859,8 @@
   "last_checked": "2026-12-22",
   "salary_compare": {
    "family": "Scientist",
-   "n": 13,
-   "p25": 5750,
+   "n": 14,
+   "p25": 5562,
    "median": 6500,
    "p75": 7125,
    "min": 3000,
@@ -1854,7 +1920,7 @@
   "last_checked": "2026-12-22",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 55,
+   "n": 56,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -1891,7 +1957,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 6,
-  "views": 124,
+  "views": 132,
   "vacancies": 2,
   "skills": [
    "Ethics",
@@ -2318,7 +2384,7 @@
   "position_level": "Senior Executive",
   "min_years": 5,
   "applications": 45,
-  "views": 493,
+  "views": 497,
   "vacancies": 1,
   "skills": [
    "qPCR",
@@ -2369,8 +2435,8 @@
   "last_checked": "2026-12-22",
   "salary_compare": {
    "family": "Scientist",
-   "n": 13,
-   "p25": 5750,
+   "n": 14,
+   "p25": 5562,
    "median": 6500,
    "p75": 7125,
    "min": 3000,
@@ -2409,7 +2475,7 @@
   "position_level": "Executive",
   "min_years": 4,
   "applications": 154,
-  "views": 1165,
+  "views": 1170,
   "vacancies": 1,
   "skills": [
    "Communication",
@@ -2635,8 +2701,8 @@
   "last_checked": "2026-12-22",
   "salary_compare": {
    "family": "Scientist",
-   "n": 13,
-   "p25": 5750,
+   "n": 14,
+   "p25": 5562,
    "median": 6500,
    "p75": 7125,
    "min": 3000,
@@ -2782,7 +2848,7 @@
   "position_level": "Junior Executive",
   "min_years": 2,
   "applications": 78,
-  "views": 770,
+  "views": 780,
   "vacancies": 3,
   "skills": [
    "Standard Operating Procedures",
@@ -2945,7 +3011,7 @@
   "position_level": "Junior Executive",
   "min_years": 2,
   "applications": 87,
-  "views": 938,
+  "views": 946,
   "vacancies": 2,
   "skills": [
    "Assay Development",
@@ -3024,7 +3090,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 36,
-  "views": 543,
+  "views": 551,
   "vacancies": 2,
   "skills": [
    "media techniques",
@@ -3077,8 +3143,8 @@
   "last_checked": "2026-12-22",
   "salary_compare": {
    "family": "Scientist",
-   "n": 13,
-   "p25": 5750,
+   "n": 14,
+   "p25": 5562,
    "median": 6500,
    "p75": 7125,
    "min": 3000,
@@ -3411,8 +3477,8 @@
   "last_checked": "2026-12-22",
   "salary_compare": {
    "family": "Scientist",
-   "n": 13,
-   "p25": 5750,
+   "n": 14,
+   "p25": 5562,
    "median": 6500,
    "p75": 7125,
    "min": 3000,
@@ -3734,8 +3800,8 @@
   "last_checked": "2026-12-22",
   "salary_compare": {
    "family": "Scientist",
-   "n": 13,
-   "p25": 5750,
+   "n": 14,
+   "p25": 5562,
    "median": 6500,
    "p75": 7125,
    "min": 3000,
@@ -3887,7 +3953,7 @@
   "position_level": "Senior Executive",
   "min_years": 7,
   "applications": 2,
-  "views": 93,
+  "views": 94,
   "vacancies": 1,
   "skills": [
    "Liaising with cross functional teams",
@@ -3937,7 +4003,7 @@
   "last_checked": "2026-12-22",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 55,
+   "n": 56,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -4030,7 +4096,7 @@
   "position_level": "Junior Executive",
   "min_years": 1,
   "applications": 35,
-  "views": 340,
+  "views": 351,
   "vacancies": 1,
   "skills": [
    "Analytical Chemistry",
@@ -4325,7 +4391,7 @@
   "last_checked": "2026-12-22",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 55,
+   "n": 56,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -4410,7 +4476,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 3,
-  "views": 98,
+  "views": 100,
   "vacancies": 2,
   "skills": [
    "Communication",
@@ -4488,8 +4554,8 @@
   "employment_type": "Full Time",
   "position_level": "Professional",
   "min_years": 5,
-  "applications": 10,
-  "views": 130,
+  "applications": 13,
+  "views": 135,
   "vacancies": 1,
   "skills": [
    "Liaising with cross functional teams",
@@ -4539,7 +4605,7 @@
   "last_checked": "2026-12-22",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 55,
+   "n": 56,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -4552,7 +4618,7 @@
    "Pay is about 60% above the median for Other lab role posts",
    "Immunology focus",
    "Permanent / full-time role",
-   "Low competition so far: 10 applications",
+   "Low competition so far: 13 applications",
    "Open to Bachelor holders",
    "Industry setting: often better pay progression"
   ],
@@ -4579,8 +4645,8 @@
   "employment_type": "Contract",
   "position_level": "Professional",
   "min_years": 1,
-  "applications": 24,
-  "views": 356,
+  "applications": 26,
+  "views": 360,
   "vacancies": 3,
   "skills": [
    "Literacy",
@@ -4660,7 +4726,7 @@
   "position_level": "Executive",
   "min_years": 0,
   "applications": 2,
-  "views": 26,
+  "views": 27,
   "vacancies": 1,
   "skills": [
    "Clinical Research Associate",
@@ -4741,8 +4807,8 @@
   "employment_type": "Full Time",
   "position_level": "Junior Executive",
   "min_years": 1,
-  "applications": 27,
-  "views": 201,
+  "applications": 29,
+  "views": 213,
   "vacancies": 2,
   "skills": [
    "Standard Operating Procedures",
@@ -4822,8 +4888,8 @@
   "employment_type": "Contract, Full Time",
   "position_level": "Executive",
   "min_years": 1,
-  "applications": 26,
-  "views": 322,
+  "applications": 27,
+  "views": 326,
   "vacancies": 1,
   "skills": [
    "Fish biology",
@@ -4909,8 +4975,8 @@
   "employment_type": "Contract, Full Time",
   "position_level": "Executive",
   "min_years": 1,
-  "applications": 32,
-  "views": 371,
+  "applications": 33,
+  "views": 372,
   "vacancies": 1,
   "skills": [
    "Fish biology",
@@ -4994,7 +5060,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 77,
-  "views": 517,
+  "views": 520,
   "vacancies": 1,
   "skills": [
    "Molecular Diagnostics",
@@ -5076,7 +5142,7 @@
   "position_level": "Executive",
   "min_years": 1,
   "applications": 3,
-  "views": 132,
+  "views": 134,
   "vacancies": 1,
   "skills": [
    "Biochemistry",
@@ -5157,8 +5223,8 @@
   "employment_type": "Full Time",
   "position_level": "Professional",
   "min_years": 3,
-  "applications": 4,
-  "views": 107,
+  "applications": 5,
+  "views": 117,
   "vacancies": 1,
   "skills": [
    "Leadership",
@@ -5204,8 +5270,8 @@
   "last_checked": "2026-12-22",
   "salary_compare": {
    "family": "Scientist",
-   "n": 13,
-   "p25": 5750,
+   "n": 14,
+   "p25": 5562,
    "median": 6500,
    "p75": 7125,
    "min": 3000,
@@ -5216,7 +5282,7 @@
   "pros": [
    "Immunology focus",
    "Permanent / full-time role",
-   "Low competition so far: 4 applications",
+   "Low competition so far: 5 applications",
    "Industry setting: often better pay progression"
   ],
   "cons": [
@@ -5242,8 +5308,8 @@
   "employment_type": "Full Time",
   "position_level": "Executive",
   "min_years": 2,
-  "applications": 16,
-  "views": 255,
+  "applications": 17,
+  "views": 260,
   "vacancies": 1,
   "skills": [
    "Sampling",
@@ -5294,7 +5360,7 @@
   "last_checked": "2026-12-22",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 55,
+   "n": 56,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -5330,7 +5396,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 42,
-  "views": 344,
+  "views": 347,
   "vacancies": 3,
   "skills": [
    "Operational Requirements",
@@ -5381,7 +5447,7 @@
   "last_checked": "2026-12-22",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 55,
+   "n": 56,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -5830,8 +5896,8 @@
   "employment_type": "Full Time",
   "position_level": "Professional",
   "min_years": 3,
-  "applications": 148,
-  "views": 905,
+  "applications": 149,
+  "views": 907,
   "vacancies": 2,
   "skills": [
    "Release Testing",
@@ -5893,7 +5959,7 @@
    "Academic / institute setting: publications and training"
   ],
   "cons": [
-   "High competition: 148 applications already"
+   "High competition: 149 applications already"
   ]
  },
  {
@@ -5915,7 +5981,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 153,
-  "views": 990,
+  "views": 993,
   "vacancies": 2,
   "skills": [
    "Release Testing",
@@ -6144,7 +6210,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 1,
-  "views": 77,
+  "views": 78,
   "vacancies": 1,
   "skills": [
    "Scientific Writing and Communication",
@@ -6190,7 +6256,7 @@
   "last_checked": "2026-12-22",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 55,
+   "n": 56,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -6230,7 +6296,7 @@
   "position_level": "Non-executive",
   "min_years": 5,
   "applications": 5,
-  "views": 87,
+  "views": 88,
   "vacancies": 1,
   "skills": [
    "Constructability",
@@ -6274,7 +6340,7 @@
   "last_checked": "2026-12-22",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 55,
+   "n": 56,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -6332,7 +6398,7 @@
    }
   ],
   "applications": 38,
-  "views": 464,
+  "views": 467,
   "skills": [
    "Cancer Research",
    "Informed Consent",
@@ -6524,7 +6590,7 @@
   "position_level": "Senior Executive",
   "min_years": 5,
   "applications": 4,
-  "views": 138,
+  "views": 140,
   "vacancies": 2,
   "skills": [
    "Enquiries From Patients",
@@ -6606,7 +6672,7 @@
   "position_level": "Executive",
   "min_years": 1,
   "applications": 116,
-  "views": 921,
+  "views": 924,
   "vacancies": 2,
   "skills": [
    "Enquiries From Patients",
@@ -6687,7 +6753,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 0,
   "applications": 7,
-  "views": 155,
+  "views": 157,
   "vacancies": 10,
   "skills": [
    "Biochemistry",
@@ -6771,7 +6837,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 3,
-  "views": 112,
+  "views": 113,
   "vacancies": 2,
   "skills": [
    "Deep Learning",
@@ -6849,8 +6915,8 @@
   "employment_type": "Permanent, Full Time",
   "position_level": "Junior Executive",
   "min_years": 1,
-  "applications": 116,
-  "views": 864,
+  "applications": 118,
+  "views": 871,
   "vacancies": 1,
   "skills": [
    "Environmental Monitoring",
@@ -6910,7 +6976,7 @@
    "Industry setting: often better pay progression"
   ],
   "cons": [
-   "High competition: 116 applications already"
+   "High competition: 118 applications already"
   ]
  },
  {
@@ -6931,8 +6997,8 @@
   "employment_type": "Full Time",
   "position_level": "Fresh/entry level",
   "min_years": 0,
-  "applications": 32,
-  "views": 370,
+  "applications": 35,
+  "views": 379,
   "vacancies": 1,
   "skills": [
    "Manufacturing Operations Management",
@@ -6980,7 +7046,7 @@
   "last_checked": "2026-12-22",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 55,
+   "n": 56,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -7017,8 +7083,8 @@
   "employment_type": "Full Time",
   "position_level": "Executive",
   "min_years": 2,
-  "applications": 19,
-  "views": 244,
+  "applications": 20,
+  "views": 245,
   "vacancies": 2,
   "skills": [
    "Manufacturing Operations Management",
@@ -7066,7 +7132,7 @@
   "last_checked": "2026-12-22",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 55,
+   "n": 56,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -7103,8 +7169,8 @@
   "employment_type": "Full Time",
   "position_level": "Senior Executive",
   "min_years": 3,
-  "applications": 15,
-  "views": 142,
+  "applications": 16,
+  "views": 150,
   "vacancies": 1,
   "skills": [
    "Clinical Management",
@@ -7150,7 +7216,7 @@
   "last_checked": "2026-12-22",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 55,
+   "n": 56,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -7162,7 +7228,6 @@
   "pros": [
    "Immunology focus",
    "Permanent / full-time role",
-   "Low competition so far: 15 applications",
    "Industry setting: often better pay progression"
   ],
   "cons": [
@@ -7292,7 +7357,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 4,
-  "views": 163,
+  "views": 165,
   "vacancies": 1,
   "skills": [
    "Biochemistry",
@@ -7338,7 +7403,7 @@
   "last_checked": "2026-12-22",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 55,
+   "n": 56,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -7375,8 +7440,8 @@
   "employment_type": "Full Time",
   "position_level": "Senior Executive",
   "min_years": 5,
-  "applications": 11,
-  "views": 205,
+  "applications": 12,
+  "views": 208,
   "vacancies": 1,
   "skills": [
    "Applications",
@@ -7417,8 +7482,8 @@
   "last_checked": "2026-12-22",
   "salary_compare": {
    "family": "Scientist",
-   "n": 13,
-   "p25": 5750,
+   "n": 14,
+   "p25": 5562,
    "median": 6500,
    "p75": 7125,
    "min": 3000,
@@ -7429,7 +7494,7 @@
   "pros": [
    "Pay is about 35% above the median for Scientist posts",
    "Permanent / full-time role",
-   "Low competition so far: 11 applications",
+   "Low competition so far: 12 applications",
    "Open to Bachelor holders",
    "Industry setting: often better pay progression"
   ],
@@ -7456,7 +7521,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 9,
-  "views": 142,
+  "views": 144,
   "vacancies": 1,
   "skills": [
    "Biochemistry",
@@ -7503,7 +7568,7 @@
   "last_checked": "2026-12-22",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 55,
+   "n": 56,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -7540,7 +7605,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 0,
   "applications": 124,
-  "views": 971,
+  "views": 975,
   "vacancies": 1,
   "skills": [
    "GMP Environment",
@@ -7625,7 +7690,7 @@
   "position_level": "Non-executive",
   "min_years": 1,
   "applications": 11,
-  "views": 391,
+  "views": 392,
   "vacancies": 2,
   "skills": [
    "Communication",
@@ -7667,7 +7732,7 @@
   "last_checked": "2026-12-22",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 55,
+   "n": 56,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -7705,7 +7770,7 @@
   "position_level": "Non-executive",
   "min_years": 1,
   "applications": 7,
-  "views": 169,
+  "views": 170,
   "vacancies": 2,
   "skills": [
    "Microsoft Office",
@@ -7748,7 +7813,7 @@
   "last_checked": "2026-12-22",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 55,
+   "n": 56,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -7786,7 +7851,7 @@
   "position_level": "Professional",
   "min_years": 5,
   "applications": 4,
-  "views": 217,
+  "views": 221,
   "vacancies": 1,
   "skills": [
    "Requirement Specification",
@@ -7832,7 +7897,7 @@
   "last_checked": "2026-12-22",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 55,
+   "n": 56,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -7870,8 +7935,8 @@
   "employment_type": "Full Time",
   "position_level": "Junior Executive",
   "min_years": 2,
-  "applications": 1,
-  "views": 28,
+  "applications": 4,
+  "views": 37,
   "vacancies": 5,
   "skills": [
    "Critical Appraisal",
@@ -7927,7 +7992,7 @@
   },
   "pros": [
    "Permanent / full-time role",
-   "Low competition so far: 1 applications",
+   "Low competition so far: 4 applications",
    "Open to Diploma holders"
   ],
   "cons": []
@@ -7951,7 +8016,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 29,
-  "views": 230,
+  "views": 242,
   "vacancies": 1,
   "skills": [
    "Troubleshooting",
@@ -8218,7 +8283,7 @@
   "last_checked": "2026-12-22",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 55,
+   "n": 56,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -8268,7 +8333,7 @@
   "last_checked": "2026-12-22",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 55,
+   "n": 56,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -8573,8 +8638,8 @@
   "last_checked": "2026-12-19",
   "salary_compare": {
    "family": "Scientist",
-   "n": 13,
-   "p25": 5750,
+   "n": 14,
+   "p25": 5562,
    "median": 6500,
    "p75": 7125,
    "min": 3000,
@@ -8664,8 +8729,8 @@
   "last_checked": "2026-12-13",
   "salary_compare": {
    "family": "Scientist",
-   "n": 13,
-   "p25": 5750,
+   "n": 14,
+   "p25": 5562,
    "median": 6500,
    "p75": 7125,
    "min": 3000,
@@ -9082,8 +9147,8 @@
   "last_checked": "2026-12-19",
   "salary_compare": {
    "family": "Scientist",
-   "n": 13,
-   "p25": 5750,
+   "n": 14,
+   "p25": 5562,
    "median": 6500,
    "p75": 7125,
    "min": 3000,
@@ -9725,7 +9790,7 @@
   "last_checked": "2026-12-13",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 55,
+   "n": 56,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -9810,7 +9875,7 @@
   "last_checked": "2026-12-12",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 55,
+   "n": 56,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -10032,7 +10097,7 @@
   "last_checked": "2026-12-21",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 55,
+   "n": 56,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -10285,7 +10350,7 @@
   "last_checked": "2026-12-14",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 55,
+   "n": 56,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,

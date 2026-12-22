@@ -1,43 +1,31 @@
 {
- "updated": "2026-12-22T11:53+08:00",
+ "updated": "2026-12-22T20:00+08:00",
  "today": "2026-12-22",
  "counts": {
-  "active": 123,
-  "new_today": 3,
-  "closed_today": 4,
-  "tracked": 148,
+  "active": 124,
+  "new_today": 1,
+  "closed_today": 0,
+  "tracked": 149,
   "ai_enriched_this_run": 0
  },
  "new_ids": [
-  "nus-59311944",
-  "nus-59307744",
-  "astar-58366144"
+  "nus-62571344"
  ],
- "closed_ids": [
-  "mcf-d7d9dd831bbbcb713f6a27c741f55217",
-  "ntu-R00026629",
-  "ntu-R00026385-1",
-  "mcf-c3da8b8fcc8e263bd9cef7ecda0bcd0f"
- ],
+ "closed_ids": [],
  "news": [
   {
    "type": "summary",
-   "text": "3 new job(s) today, 4 closed, 123 open in total."
+   "text": "1 new job(s) today, 0 closed, 124 open in total."
   },
   {
    "type": "new",
-   "id": "nus-59311944",
-   "text": "NEW: Research Assistant (Tumor Engineering) – NUS"
+   "id": "nus-62571344",
+   "text": "NEW: Research Assistant (Dept of Microbiology and Immunology) – NUS"
   },
   {
-   "type": "new",
-   "id": "nus-59307744",
-   "text": "NEW: Research Assistant (Dept of Biochemistry) – NUS"
-  },
-  {
-   "type": "new",
-   "id": "astar-58366144",
-   "text": "NEW: Research Officer, Lab of AI & Compute (GIS) – A*STAR"
+   "type": "immuno",
+   "id": "nus-62571344",
+   "text": "Immunology: Research Assistant (Dept of Microbiology and Immunology) – NUS"
   },
   {
    "type": "closing",
@@ -63,26 +51,21 @@
    "type": "closing",
    "id": "mcf-8ffab62fbdbd3342a533d1f9c7d56243",
    "text": "Closing 2026-12-24: QC Technician – Esco Aster Pte. Ltd."
-  },
-  {
-   "type": "reopened",
-   "id": "mcf-f1b594f7503056d65882de1bcd8b5d8d",
-   "text": "Re-opened: MSAT Lab Scientist – Wuxi Xdc Singapore Private Limited"
   }
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 673,
+   "fetched": 699,
    "status": "ok",
    "kept": 54
   },
   "NUS Careers": {
-   "fetched": 136,
+   "fetched": 133,
    "status": "ok",
-   "kept": 19
+   "kept": 20
   },
   "A*STAR Careers": {
-   "fetched": 131,
+   "fetched": 132,
    "status": "ok",
    "kept": 20
   },
@@ -92,7 +75,7 @@
    "kept": 9
   },
   "NHG Health Careers": {
-   "fetched": 127,
+   "fetched": 131,
    "status": "ok",
    "kept": 12
   },
@@ -123,15 +106,15 @@
    "max": 5550
   },
   "Scientist": {
-   "n": 13,
-   "p25": 5750,
+   "n": 14,
+   "p25": 5562,
    "median": 6500,
    "p75": 7125,
    "min": 3000,
    "max": 11850
   },
   "Other lab role": {
-   "n": 55,
+   "n": 56,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -163,7 +146,7 @@
    "max": 7000
   }
  },
- "salary_pool_size": 144,
+ "salary_pool_size": 146,
  "quick_links": [
   {
    "name": "LinkedIn: immunology Singapore",
@@ -210,14 +193,14 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 448,
+ "run_seconds": 522,
  "log": [
-  "Run started 2026-12-22T11:53+08:00 SGT",
-  "MyCareersFuture: 673 unique postings from 30 searches",
-  "NUS Careers: 136 unique postings",
-  "A*STAR Careers: 131 unique postings",
+  "Run started 2026-12-22T20:00+08:00 SGT",
+  "MyCareersFuture: 699 unique postings from 30 searches",
+  "NUS Careers: 133 unique postings",
+  "A*STAR Careers: 132 unique postings",
   "SingHealth Careers: 144 unique postings",
-  "NHG Health Careers: 127 unique postings",
+  "NHG Health Careers: 131 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
  "ai_enabled": false
