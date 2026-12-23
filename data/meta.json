@@ -1,36 +1,23 @@
 {
- "updated": "2026-12-22T20:00+08:00",
- "today": "2026-12-22",
+ "updated": "2026-12-23T11:17+08:00",
+ "today": "2026-12-23",
  "counts": {
   "active": 124,
-  "new_today": 1,
+  "new_today": 0,
   "closed_today": 0,
   "tracked": 149,
   "ai_enriched_this_run": 0
  },
- "new_ids": [
-  "nus-62571344"
- ],
+ "new_ids": [],
  "closed_ids": [],
  "news": [
   {
    "type": "summary",
-   "text": "1 new job(s) today, 0 closed, 124 open in total."
+   "text": "0 new job(s) today, 0 closed, 124 open in total."
   },
   {
-   "type": "new",
-   "id": "nus-62571344",
-   "text": "NEW: Research Assistant (Dept of Microbiology and Immunology) – NUS"
-  },
-  {
-   "type": "immuno",
-   "id": "nus-62571344",
-   "text": "Immunology: Research Assistant (Dept of Microbiology and Immunology) – NUS"
-  },
-  {
-   "type": "closing",
-   "id": "mcf-a6dbb8557e96afece324aecf0221c313",
-   "text": "Closing 2026-12-23: Senior FM Engineer – Glaxo Wellcome Manufacturing Pte Ltd"
+   "type": "summary",
+   "text": "MyCareersFuture did not answer today – its jobs are shown from the last good run."
   },
   {
    "type": "closing",
@@ -39,8 +26,8 @@
   },
   {
    "type": "closing",
-   "id": "mcf-9dd60455329ad8c88795db7c12776095",
-   "text": "Closing 2026-12-24: Research Officer – Cytomed Therapeutics Limited"
+   "id": "mcf-a6dbb8557e96afece324aecf0221c313",
+   "text": "Closing 2026-12-23: Senior FM Engineer – Glaxo Wellcome Manufacturing Pte Ltd"
   },
   {
    "type": "closing",
@@ -49,33 +36,37 @@
   },
   {
    "type": "closing",
-   "id": "mcf-8ffab62fbdbd3342a533d1f9c7d56243",
-   "text": "Closing 2026-12-24: QC Technician – Esco Aster Pte. Ltd."
+   "id": "mcf-350d2b854e708a1257eb264377bcdb13",
+   "text": "Closing 2026-12-24: Drug Substance Technician (Purification/Bioconjugation) – Wuxi Xdc Singapore Private Limited"
+  },
+  {
+   "type": "closing",
+   "id": "mcf-ce2c16b82c041109af6d1624c348e904",
+   "text": "Closing 2026-12-24: Manufacturing Engineer (Drug Substance, Purification/Bioconjugation) – Wuxi Xdc Singapore Private Limited"
   }
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 699,
-   "status": "ok",
-   "kept": 54
+   "fetched": 0,
+   "status": "down"
   },
   "NUS Careers": {
-   "fetched": 133,
+   "fetched": 127,
    "status": "ok",
-   "kept": 20
+   "kept": 19
   },
   "A*STAR Careers": {
-   "fetched": 132,
+   "fetched": 135,
    "status": "ok",
-   "kept": 20
+   "kept": 21
   },
   "SingHealth Careers": {
-   "fetched": 144,
+   "fetched": 151,
    "status": "ok",
    "kept": 9
   },
   "NHG Health Careers": {
-   "fetched": 131,
+   "fetched": 121,
    "status": "ok",
    "kept": 12
   },
@@ -85,8 +76,8 @@
   }
  },
  "removed_for_degree": {
-  "postdoc / research fellow title": 53,
-  "PhD required": 42
+  "postdoc / research fellow title": 29,
+  "PhD required": 25
  },
  "benchmarks": {
   "Research Assistant / Technician": {
@@ -193,14 +184,14 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 522,
+ "run_seconds": 108,
  "log": [
-  "Run started 2026-12-22T20:00+08:00 SGT",
-  "MyCareersFuture: 699 unique postings from 30 searches",
-  "NUS Careers: 133 unique postings",
-  "A*STAR Careers: 132 unique postings",
-  "SingHealth Careers: 144 unique postings",
-  "NHG Health Careers: 131 unique postings",
+  "Run started 2026-12-23T11:17+08:00 SGT",
+  "  ! MyCareersFuture did not answer (ReadTimeout) – skipped today; its jobs are kept from the last good run",
+  "NUS Careers: 127 unique postings",
+  "A*STAR Careers: 135 unique postings",
+  "SingHealth Careers: 151 unique postings",
+  "NHG Health Careers: 121 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
  "ai_enabled": false
