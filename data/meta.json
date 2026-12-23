@@ -1,28 +1,48 @@
 {
- "updated": "2026-12-23T11:17+08:00",
+ "updated": "2026-12-23T19:46+08:00",
  "today": "2026-12-23",
  "counts": {
-  "active": 124,
-  "new_today": 0,
+  "active": 127,
+  "new_today": 3,
   "closed_today": 0,
-  "tracked": 149,
+  "tracked": 152,
   "ai_enriched_this_run": 0
  },
- "new_ids": [],
+ "new_ids": [
+  "mcf-178455a7b866c9d461b85ce4e22bf73b",
+  "mcf-b7e737f14da7b5604a103ab17e4214dd",
+  "mcf-903fe30d2cbd3700a6d63f02ce592b45"
+ ],
  "closed_ids": [],
  "news": [
   {
    "type": "summary",
-   "text": "0 new job(s) today, 0 closed, 124 open in total."
+   "text": "3 new job(s) today, 0 closed, 127 open in total."
   },
   {
-   "type": "summary",
-   "text": "MyCareersFuture did not answer today – its jobs are shown from the last good run."
+   "type": "new",
+   "id": "mcf-178455a7b866c9d461b85ce4e22bf73b",
+   "text": "NEW: Research Assistant (Dept of Microbiology and Immunology) – NUS"
   },
   {
-   "type": "closing",
-   "id": "mcf-b53228254ed898939f6dc798db87b68b",
-   "text": "Closing 2026-12-23: Scientist, Preclinical – Hilleman Laboratories Singapore Pte. Ltd."
+   "type": "new",
+   "id": "mcf-903fe30d2cbd3700a6d63f02ce592b45",
+   "text": "NEW: Locum Medical Laboratory Technologist (Microbiology, Culture Plating & Reading) #HCG – Recruit Express Pte Ltd"
+  },
+  {
+   "type": "new",
+   "id": "mcf-b7e737f14da7b5604a103ab17e4214dd",
+   "text": "NEW: Clinical Application Specialist – Medical Device – Randstad Pte. Limited"
+  },
+  {
+   "type": "immuno",
+   "id": "mcf-178455a7b866c9d461b85ce4e22bf73b",
+   "text": "Immunology: Research Assistant (Dept of Microbiology and Immunology) – NUS"
+  },
+  {
+   "type": "immuno",
+   "id": "mcf-b7e737f14da7b5604a103ab17e4214dd",
+   "text": "Immunology: Clinical Application Specialist – Medical Device – Randstad Pte. Limited"
   },
   {
    "type": "closing",
@@ -31,37 +51,43 @@
   },
   {
    "type": "closing",
+   "id": "mcf-b53228254ed898939f6dc798db87b68b",
+   "text": "Closing 2026-12-23: Scientist, Preclinical – Hilleman Laboratories Singapore Pte. Ltd."
+  },
+  {
+   "type": "closing",
+   "id": "mcf-9dd60455329ad8c88795db7c12776095",
+   "text": "Closing 2026-12-24: Research Officer – Cytomed Therapeutics Limited"
+  },
+  {
+   "type": "closing",
    "id": "mcf-97cfe090e60a360c3dacf5eaa778e344",
    "text": "Closing 2026-12-24: Cell Culture Engineer – Wuxi Xdc Singapore Private Limited"
   },
   {
    "type": "closing",
-   "id": "mcf-350d2b854e708a1257eb264377bcdb13",
-   "text": "Closing 2026-12-24: Drug Substance Technician (Purification/Bioconjugation) – Wuxi Xdc Singapore Private Limited"
-  },
-  {
-   "type": "closing",
-   "id": "mcf-ce2c16b82c041109af6d1624c348e904",
-   "text": "Closing 2026-12-24: Manufacturing Engineer (Drug Substance, Purification/Bioconjugation) – Wuxi Xdc Singapore Private Limited"
+   "id": "mcf-8ffab62fbdbd3342a533d1f9c7d56243",
+   "text": "Closing 2026-12-24: QC Technician – Esco Aster Pte. Ltd."
   }
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 0,
-   "status": "down"
+   "fetched": 705,
+   "status": "ok",
+   "kept": 57
   },
   "NUS Careers": {
-   "fetched": 127,
+   "fetched": 126,
    "status": "ok",
    "kept": 19
   },
   "A*STAR Careers": {
-   "fetched": 135,
+   "fetched": 138,
    "status": "ok",
    "kept": 21
   },
   "SingHealth Careers": {
-   "fetched": 151,
+   "fetched": 145,
    "status": "ok",
    "kept": 9
   },
@@ -76,25 +102,25 @@
   }
  },
  "removed_for_degree": {
-  "postdoc / research fellow title": 29,
-  "PhD required": 25
+  "postdoc / research fellow title": 56,
+  "PhD required": 42
  },
  "benchmarks": {
   "Research Assistant / Technician": {
-   "n": 26,
-   "p25": 3704,
-   "median": 4412,
-   "p75": 4988,
+   "n": 27,
+   "p25": 3708,
+   "median": 4500,
+   "p75": 5000,
    "min": 3000,
    "max": 5500
   },
   "Lab Technologist / Executive": {
-   "n": 22,
-   "p25": 3038,
+   "n": 23,
+   "p25": 3075,
    "median": 3750,
-   "p75": 4650,
+   "p75": 4850,
    "min": 12,
-   "max": 5550
+   "max": 6000
   },
   "Scientist": {
    "n": 14,
@@ -105,7 +131,7 @@
    "max": 11850
   },
   "Other lab role": {
-   "n": 56,
+   "n": 57,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -137,7 +163,7 @@
    "max": 7000
   }
  },
- "salary_pool_size": 146,
+ "salary_pool_size": 149,
  "quick_links": [
   {
    "name": "LinkedIn: immunology Singapore",
@@ -184,13 +210,13 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 108,
+ "run_seconds": 268,
  "log": [
-  "Run started 2026-12-23T11:17+08:00 SGT",
-  "  ! MyCareersFuture did not answer (ReadTimeout) – skipped today; its jobs are kept from the last good run",
-  "NUS Careers: 127 unique postings",
-  "A*STAR Careers: 135 unique postings",
-  "SingHealth Careers: 151 unique postings",
+  "Run started 2026-12-23T19:46+08:00 SGT",
+  "MyCareersFuture: 705 unique postings from 30 searches",
+  "NUS Careers: 126 unique postings",
+  "A*STAR Careers: 138 unique postings",
+  "SingHealth Careers: 145 unique postings",
   "NHG Health Careers: 121 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
