@@ -1,58 +1,70 @@
 {
- "updated": "2026-12-23T19:46+08:00",
- "today": "2026-12-23",
+ "updated": "2026-12-24T11:13+08:00",
+ "today": "2026-12-24",
  "counts": {
-  "active": 127,
-  "new_today": 3,
-  "closed_today": 0,
-  "tracked": 152,
+  "active": 132,
+  "new_today": 7,
+  "closed_today": 2,
+  "tracked": 159,
   "ai_enriched_this_run": 0
  },
  "new_ids": [
-  "mcf-178455a7b866c9d461b85ce4e22bf73b",
-  "mcf-b7e737f14da7b5604a103ab17e4214dd",
-  "mcf-903fe30d2cbd3700a6d63f02ce592b45"
+  "mcf-ce7c051a6163fd1d1e9a625ad0ab8693",
+  "mcf-42ef1709a8abbfe9af60f5d25356c362",
+  "mcf-f08d1e17c55331142be4d9e96456c5f2",
+  "nus-57531044",
+  "nus-59389444",
+  "nus-16582044",
+  "astar-61304444"
  ],
- "closed_ids": [],
+ "closed_ids": [
+  "mcf-b53228254ed898939f6dc798db87b68b",
+  "mcf-a6dbb8557e96afece324aecf0221c313"
+ ],
  "news": [
   {
    "type": "summary",
-   "text": "3 new job(s) today, 0 closed, 127 open in total."
+   "text": "7 new job(s) today, 2 closed, 132 open in total."
   },
   {
    "type": "new",
-   "id": "mcf-178455a7b866c9d461b85ce4e22bf73b",
-   "text": "NEW: Research Assistant (Dept of Microbiology and Immunology) – NUS"
+   "id": "astar-61304444",
+   "text": "NEW: Research Officer – A*STAR"
   },
   {
    "type": "new",
-   "id": "mcf-903fe30d2cbd3700a6d63f02ce592b45",
-   "text": "NEW: Locum Medical Laboratory Technologist (Microbiology, Culture Plating & Reading) #HCG – Recruit Express Pte Ltd"
+   "id": "mcf-ce7c051a6163fd1d1e9a625ad0ab8693",
+   "text": "NEW: Research Associate (SGCC) – NUS"
   },
   {
    "type": "new",
-   "id": "mcf-b7e737f14da7b5604a103ab17e4214dd",
-   "text": "NEW: Clinical Application Specialist – Medical Device – Randstad Pte. Limited"
+   "id": "mcf-42ef1709a8abbfe9af60f5d25356c362",
+   "text": "NEW: Research Associate (Biochemistry) – NUS"
+  },
+  {
+   "type": "new",
+   "id": "nus-57531044",
+   "text": "NEW: Research Associate (Biochemistry) – NUS"
+  },
+  {
+   "type": "new",
+   "id": "nus-59389444",
+   "text": "NEW: Research Assistant / Associate(Medicine) Diabetes and Cardiovascular Diseases – NUS"
+  },
+  {
+   "type": "new",
+   "id": "nus-16582044",
+   "text": "NEW: Research Associate (SGCC) – NUS"
+  },
+  {
+   "type": "new",
+   "id": "mcf-f08d1e17c55331142be4d9e96456c5f2",
+   "text": "NEW: Research Technologist – Mp Biomedicals Asia Pacific Pte. Ltd."
   },
   {
    "type": "immuno",
-   "id": "mcf-178455a7b866c9d461b85ce4e22bf73b",
-   "text": "Immunology: Research Assistant (Dept of Microbiology and Immunology) – NUS"
-  },
-  {
-   "type": "immuno",
-   "id": "mcf-b7e737f14da7b5604a103ab17e4214dd",
-   "text": "Immunology: Clinical Application Specialist – Medical Device – Randstad Pte. Limited"
-  },
-  {
-   "type": "closing",
-   "id": "mcf-a6dbb8557e96afece324aecf0221c313",
-   "text": "Closing 2026-12-23: Senior FM Engineer – Glaxo Wellcome Manufacturing Pte Ltd"
-  },
-  {
-   "type": "closing",
-   "id": "mcf-b53228254ed898939f6dc798db87b68b",
-   "text": "Closing 2026-12-23: Scientist, Preclinical – Hilleman Laboratories Singapore Pte. Ltd."
+   "id": "astar-61304444",
+   "text": "Immunology: Research Officer – A*STAR"
   },
   {
    "type": "closing",
@@ -68,33 +80,43 @@
    "type": "closing",
    "id": "mcf-8ffab62fbdbd3342a533d1f9c7d56243",
    "text": "Closing 2026-12-24: QC Technician – Esco Aster Pte. Ltd."
+  },
+  {
+   "type": "closing",
+   "id": "mcf-10d691baa6e70473c9945ef4ca08b521",
+   "text": "Closing 2026-12-24: Manufacturing Leadership Associate – Upstream Manufacturing – Wuxi Xdc Singapore Private Limited"
+  },
+  {
+   "type": "closing",
+   "id": "mcf-350d2b854e708a1257eb264377bcdb13",
+   "text": "Closing 2026-12-24: Drug Substance Technician (Purification/Bioconjugation) – Wuxi Xdc Singapore Private Limited"
   }
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 705,
+   "fetched": 684,
    "status": "ok",
-   "kept": 57
+   "kept": 60
   },
   "NUS Careers": {
    "fetched": 126,
    "status": "ok",
-   "kept": 19
+   "kept": 22
   },
   "A*STAR Careers": {
-   "fetched": 138,
+   "fetched": 142,
    "status": "ok",
-   "kept": 21
+   "kept": 20
   },
   "SingHealth Careers": {
-   "fetched": 145,
+   "fetched": 143,
    "status": "ok",
    "kept": 9
   },
   "NHG Health Careers": {
-   "fetched": 121,
+   "fetched": 122,
    "status": "ok",
-   "kept": 12
+   "kept": 11
   },
   "NTU Careers": {
    "fetched": 0,
@@ -102,14 +124,14 @@
   }
  },
  "removed_for_degree": {
-  "postdoc / research fellow title": 56,
-  "PhD required": 42
+  "postdoc / research fellow title": 57,
+  "PhD required": 40
  },
  "benchmarks": {
   "Research Assistant / Technician": {
-   "n": 27,
-   "p25": 3708,
-   "median": 4500,
+   "n": 30,
+   "p25": 3724,
+   "median": 4750,
    "p75": 5000,
    "min": 3000,
    "max": 5500
@@ -131,18 +153,18 @@
    "max": 11850
   },
   "Other lab role": {
-   "n": 57,
+   "n": 58,
    "p25": 4000,
    "median": 5000,
-   "p75": 7000,
+   "p75": 6875,
    "min": 2600,
    "max": 18250
   },
   "Lab / Research Manager": {
-   "n": 5,
-   "p25": 6500,
+   "n": 6,
+   "p25": 6750,
    "median": 7500,
-   "p75": 8500,
+   "p75": 8250,
    "min": 6000,
    "max": 14400
   },
@@ -155,15 +177,15 @@
    "max": 11850
   },
   "Research Associate / Officer": {
-   "n": 15,
-   "p25": 4488,
+   "n": 17,
+   "p25": 4575,
    "median": 4750,
-   "p75": 4850,
+   "p75": 5250,
    "min": 3250,
    "max": 7000
   }
  },
- "salary_pool_size": 149,
+ "salary_pool_size": 156,
  "quick_links": [
   {
    "name": "LinkedIn: immunology Singapore",
@@ -210,14 +232,14 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 268,
+ "run_seconds": 331,
  "log": [
-  "Run started 2026-12-23T19:46+08:00 SGT",
-  "MyCareersFuture: 705 unique postings from 30 searches",
+  "Run started 2026-12-24T11:13+08:00 SGT",
+  "MyCareersFuture: 684 unique postings from 30 searches",
   "NUS Careers: 126 unique postings",
-  "A*STAR Careers: 138 unique postings",
-  "SingHealth Careers: 145 unique postings",
-  "NHG Health Careers: 121 unique postings",
+  "A*STAR Careers: 142 unique postings",
+  "SingHealth Careers: 143 unique postings",
+  "NHG Health Careers: 122 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
  "ai_enabled": false
