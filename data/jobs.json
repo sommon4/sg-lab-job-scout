@@ -17,8 +17,8 @@
   "employment_type": "Contract",
   "position_level": "Professional",
   "min_years": 1,
-  "applications": 1,
-  "views": 26,
+  "applications": 2,
+  "views": 30,
   "vacancies": 2,
   "skills": [
    "GraphPad Prism",
@@ -69,8 +69,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -82,7 +82,7 @@
    "Immunology focus",
    "Strong hands-on wet-lab content",
    "Broad technique exposure: Flow cytometry, ELISA / immunoassay, Cell culture, Animal work (in vivo)",
-   "Low competition so far: 1 applications",
+   "Low competition so far: 2 applications",
    "Open to Bachelor holders",
    "Academic / institute setting: publications and training"
   ],
@@ -111,7 +111,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 68,
-  "views": 603,
+  "views": 605,
   "vacancies": 2,
   "skills": [
    "Microbiology",
@@ -163,8 +163,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -228,8 +228,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -295,8 +295,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -509,12 +509,12 @@
   ]
  },
  {
-  "id": "astar-61304444",
+  "id": "astar-56788444",
   "source": "A*STAR Careers",
   "title": "Research Officer",
-  "url": "https://careers.a-star.edu.sg/job/Research-Officer/61304444/",
-  "description": "The Singapore Immunology Network (SIgN) at A*STAR is seeking to recruit a highly motivated Research Officer to join the laboratory of Dr. Florian Winau. \n\n The successful candidate will be part of a dynamic and original research team investigating the biology of antigen presentation, T and B lymphocyte regulation, and the role of lipids in Immunology. The Research Officer will contribute to projects studying innate-like immune cells and tissue immunity, tumor protection, and autoimmune responses, including an angle on carbohydrate and lipid biochemistry.\n\n A background in Immunology is desired, including a methodological spectrum covering cell biology, molecular biology, and experience with in vivo models.\n\n The scope in methods includes cell culture, flow cytometry, microscopy, functional assays, cloning, PCR/q-RT-PCR, immunoblot and biochemistry analysis, as well as work with experimental mice.\n\n Moreover, the Research Officer will support overall laboratory management and procurement.\n\n Key Qualifications/Requirements:\n\n• Degree in Biology, Life Sciences, or fields related to Biomedical Science\n\n• Prior experience in conducting experimental research\n\n• Strong commitment and interest in research and science\n\n• Proficiency in various techniques of cell biology, molecular biology, and biochemistry as listed above\n\n• Experience in handling mice and experimental animal work\n\n Interested candidates are invited to apply with a cover letter stating research motivation and experience, curriculum vitae, and the names and addresses of three references.",
-  "posted": "2026-12-04",
+  "url": "https://careers.a-star.edu.sg/job/Research-Officer/56788444/",
+  "description": "Job Description\n\n The Singapore Immunology Network (SIgN) is seeking a motivated Research Officer position to contribute to high-impact research on inflammation signalling and cancer biology. This position is offered in the Laboratory of Inflammation, Epigenetics and Translational Oncology which is interested in understanding the mechanisms of metastasis and treatment resistance in aggressive cancers during inflammation signalling. We focus on the discovery and characterization of novel oncology targets including long non-coding RNAs and epigenomics signatures in various solid and haematological malignancies, with a mission to catalyze a path towards targeted cancer treatments.\n\n The successful candidate will be expected to be proficient in standard mammalian cell culture, mouse work, and perform a variety of molecular biology techniques including molecular cloning, PCR, western blotting, DNA extraction, RNA isolation, lentivirus production and transduction, and cell-based assays. Additionally, the candidate will assist in laboratory administrative duties such as procurement, inventory monitoring and equipment maintenance.\n\n Key Responsibilities\n\n• Design and conduct experiments using standard cell and molecular biology techniques.\n\n• Perform data analysis of western blotting, cell-based assays and/or molecular cloning results.\n\n• Able to plan tasks independently, work productively and demonstrate good troubleshooting skills.\n\n• Assist in the maintenance of mouse colonies and monitoring of animal experiments.\n\n• Assist in administrative tasks including procurement, inventory monitoring, safety/risk assessment and equipment maintenance.\n\n• Organize and document experimental procedures and data in the laboratory logbook.\n\n• Assist in organizing lab inventories and induction of new lab members.\n\n• Mentor trainees/FYP students/interns, fostering a productive and supportive lab environment.\n\n• Present findings at lab meetings.\n\n Key Qualifications/Requirements\n\n• Excellent degree in Cancer Biology, Life Sciences, Molecular Biology or Biomedical Science related fields.\n\n• Prior experience in driving a wet-lab based FYP project and/or 1-2 years work experience in a relevant research area will be essential.\n\n• Strong commitment and interest in research, demonstrated from previous research experience.\n\n• Proficient in mammalian cell culture and various molecular biology techniques.\n\n• Experienced in animal work and adept in handling mice.\n\n• Prior experience in spatial transcriptomics, flow cytometry and modern genomics methods (CUT&RUN, ChIP, RNA-seq) will be highly advantageous.\n\n• Ability to multitask and thrive in a fast-paced multi-disciplinary work environment.\n\n• Strong team player, independent and meticulous.\n\n Interested candidates are invited to apply with a cover letter stating your research motivation and experience, curriculum vitae and the names and email addresses of three references.",
+  "posted": "2026-12-01",
   "expiry": null,
   "salary": null,
   "employment_type": null,
@@ -531,10 +531,8 @@
   "hands_on": "High",
   "immuno_terms": [
    "immunolog",
-   "immune",
    "flow cytometr",
-   "autoimmun",
-   "lymphocyte"
+   "inflammat"
   ],
   "role_family": "Research Associate / Officer",
   "techniques": [
@@ -542,13 +540,15 @@
    "Cell culture",
    "PCR / qPCR",
    "Molecular cloning",
-   "Microscopy / imaging",
-   "Animal work (in vivo)"
+   "Western blot / protein",
+   "Sequencing / NGS",
+   "Animal work (in vivo)",
+   "Virology / BSL-2+"
   ],
   "degree": "Not stated",
   "contract": "Not stated",
-  "min_years": null,
-  "first_seen": "2026-12-24",
+  "min_years": 1,
+  "first_seen": "2026-12-11",
   "last_seen": "2026-12-24",
   "active": true,
   "last_checked": "2026-12-24",
@@ -629,12 +629,12 @@
   ]
  },
  {
-  "id": "astar-56788444",
+  "id": "astar-61304444",
   "source": "A*STAR Careers",
   "title": "Research Officer",
-  "url": "https://careers.a-star.edu.sg/job/Research-Officer/56788444/",
-  "description": "Job Description\n\n The Singapore Immunology Network (SIgN) is seeking a motivated Research Officer position to contribute to high-impact research on inflammation signalling and cancer biology. This position is offered in the Laboratory of Inflammation, Epigenetics and Translational Oncology which is interested in understanding the mechanisms of metastasis and treatment resistance in aggressive cancers during inflammation signalling. We focus on the discovery and characterization of novel oncology targets including long non-coding RNAs and epigenomics signatures in various solid and haematological malignancies, with a mission to catalyze a path towards targeted cancer treatments.\n\n The successful candidate will be expected to be proficient in standard mammalian cell culture, mouse work, and perform a variety of molecular biology techniques including molecular cloning, PCR, western blotting, DNA extraction, RNA isolation, lentivirus production and transduction, and cell-based assays. Additionally, the candidate will assist in laboratory administrative duties such as procurement, inventory monitoring and equipment maintenance.\n\n Key Responsibilities\n\n• Design and conduct experiments using standard cell and molecular biology techniques.\n\n• Perform data analysis of western blotting, cell-based assays and/or molecular cloning results.\n\n• Able to plan tasks independently, work productively and demonstrate good troubleshooting skills.\n\n• Assist in the maintenance of mouse colonies and monitoring of animal experiments.\n\n• Assist in administrative tasks including procurement, inventory monitoring, safety/risk assessment and equipment maintenance.\n\n• Organize and document experimental procedures and data in the laboratory logbook.\n\n• Assist in organizing lab inventories and induction of new lab members.\n\n• Mentor trainees/FYP students/interns, fostering a productive and supportive lab environment.\n\n• Present findings at lab meetings.\n\n Key Qualifications/Requirements\n\n• Excellent degree in Cancer Biology, Life Sciences, Molecular Biology or Biomedical Science related fields.\n\n• Prior experience in driving a wet-lab based FYP project and/or 1-2 years work experience in a relevant research area will be essential.\n\n• Strong commitment and interest in research, demonstrated from previous research experience.\n\n• Proficient in mammalian cell culture and various molecular biology techniques.\n\n• Experienced in animal work and adept in handling mice.\n\n• Prior experience in spatial transcriptomics, flow cytometry and modern genomics methods (CUT&RUN, ChIP, RNA-seq) will be highly advantageous.\n\n• Ability to multitask and thrive in a fast-paced multi-disciplinary work environment.\n\n• Strong team player, independent and meticulous.\n\n Interested candidates are invited to apply with a cover letter stating your research motivation and experience, curriculum vitae and the names and email addresses of three references.",
-  "posted": "2026-12-01",
+  "url": "https://careers.a-star.edu.sg/job/Research-Officer/61304444/",
+  "description": "The Singapore Immunology Network (SIgN) at A*STAR is seeking to recruit a highly motivated Research Officer to join the laboratory of Dr. Florian Winau. \n\n The successful candidate will be part of a dynamic and original research team investigating the biology of antigen presentation, T and B lymphocyte regulation, and the role of lipids in Immunology. The Research Officer will contribute to projects studying innate-like immune cells and tissue immunity, tumor protection, and autoimmune responses, including an angle on carbohydrate and lipid biochemistry.\n\n A background in Immunology is desired, including a methodological spectrum covering cell biology, molecular biology, and experience with in vivo models.\n\n The scope in methods includes cell culture, flow cytometry, microscopy, functional assays, cloning, PCR/q-RT-PCR, immunoblot and biochemistry analysis, as well as work with experimental mice.\n\n Moreover, the Research Officer will support overall laboratory management and procurement.\n\n Key Qualifications/Requirements:\n\n• Degree in Biology, Life Sciences, or fields related to Biomedical Science\n\n• Prior experience in conducting experimental research\n\n• Strong commitment and interest in research and science\n\n• Proficiency in various techniques of cell biology, molecular biology, and biochemistry as listed above\n\n• Experience in handling mice and experimental animal work\n\n Interested candidates are invited to apply with a cover letter stating research motivation and experience, curriculum vitae, and the names and addresses of three references.",
+  "posted": "2026-12-04",
   "expiry": null,
   "salary": null,
   "employment_type": null,
@@ -651,8 +651,10 @@
   "hands_on": "High",
   "immuno_terms": [
    "immunolog",
+   "immune",
    "flow cytometr",
-   "inflammat"
+   "autoimmun",
+   "lymphocyte"
   ],
   "role_family": "Research Associate / Officer",
   "techniques": [
@@ -660,15 +662,13 @@
    "Cell culture",
    "PCR / qPCR",
    "Molecular cloning",
-   "Western blot / protein",
-   "Sequencing / NGS",
-   "Animal work (in vivo)",
-   "Virology / BSL-2+"
+   "Microscopy / imaging",
+   "Animal work (in vivo)"
   ],
   "degree": "Not stated",
   "contract": "Not stated",
-  "min_years": 1,
-  "first_seen": "2026-12-11",
+  "min_years": null,
+  "first_seen": "2026-12-24",
   "last_seen": "2026-12-24",
   "active": true,
   "last_checked": "2026-12-24",
@@ -851,8 +851,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -979,8 +979,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -1033,8 +1033,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -1092,8 +1092,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -1268,8 +1268,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -1397,7 +1397,7 @@
   "position_level": "Junior Executive",
   "min_years": 3,
   "applications": 40,
-  "views": 392,
+  "views": 396,
   "vacancies": 2,
   "skills": [
    "Biochemistry",
@@ -1483,7 +1483,7 @@
   "position_level": "Executive",
   "min_years": 3,
   "applications": 16,
-  "views": 226,
+  "views": 229,
   "vacancies": 1,
   "skills": [
    "Clinical Research Organization",
@@ -1576,8 +1576,8 @@
   "employment_type": "Contract, Full Time",
   "position_level": "Professional",
   "min_years": 2,
-  "applications": 3,
-  "views": 81,
+  "applications": 5,
+  "views": 89,
   "vacancies": 1,
   "skills": [
    "Standard Operating Procedures",
@@ -1638,7 +1638,7 @@
   "pros": [
    "Immunology focus",
    "Permanent / full-time role",
-   "Low competition so far: 3 applications"
+   "Low competition so far: 5 applications"
   ],
   "cons": [
    "Pay is about 54% below the median for Scientist posts",
@@ -1664,7 +1664,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 12,
-  "views": 178,
+  "views": 181,
   "vacancies": 1,
   "skills": [
    "Data Analysis",
@@ -1718,8 +1718,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -1873,7 +1873,7 @@
   "position_level": "Executive",
   "min_years": 5,
   "applications": 9,
-  "views": 148,
+  "views": 150,
   "vacancies": 3,
   "skills": [
    "Results analysis",
@@ -1983,11 +1983,11 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 58,
+   "n": 59,
    "p25": 4000,
    "median": 5000,
-   "p75": 6875,
-   "min": 2600,
+   "p75": 6750,
+   "min": 2425,
    "max": 18250,
    "label": "Not stated – typical range shown"
   },
@@ -2020,7 +2020,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 6,
-  "views": 150,
+  "views": 152,
   "vacancies": 2,
   "skills": [
    "Ethics",
@@ -2063,8 +2063,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -2176,8 +2176,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -2446,7 +2446,7 @@
   "position_level": "Senior Executive",
   "min_years": 5,
   "applications": 46,
-  "views": 521,
+  "views": 525,
   "vacancies": 1,
   "skills": [
    "qPCR",
@@ -2536,8 +2536,8 @@
   "employment_type": "Contract",
   "position_level": "Executive",
   "min_years": 4,
-  "applications": 154,
-  "views": 1188,
+  "applications": 156,
+  "views": 1194,
   "vacancies": 1,
   "skills": [
    "Communication",
@@ -2608,7 +2608,7 @@
   "cons": [
    "Pay is about 11% below the median for Research Associate / Officer posts",
    "Contract – check renewal and grant funding",
-   "High competition: 154 applications already"
+   "High competition: 156 applications already"
   ]
  },
  {
@@ -2709,8 +2709,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -2874,8 +2874,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -2910,7 +2910,7 @@
   "position_level": "Junior Executive",
   "min_years": 2,
   "applications": 84,
-  "views": 805,
+  "views": 815,
   "vacancies": 3,
   "skills": [
    "Standard Operating Procedures",
@@ -2955,8 +2955,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -2991,7 +2991,7 @@
   "position_level": "Senior Executive",
   "min_years": 1,
   "applications": 71,
-  "views": 457,
+  "views": 459,
   "vacancies": 1,
   "skills": [
    "Cell",
@@ -3073,7 +3073,7 @@
   "position_level": "Junior Executive",
   "min_years": 2,
   "applications": 88,
-  "views": 961,
+  "views": 969,
   "vacancies": 2,
   "skills": [
    "Assay Development",
@@ -3152,7 +3152,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 38,
-  "views": 571,
+  "views": 579,
   "vacancies": 2,
   "skills": [
    "media techniques",
@@ -3256,8 +3256,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -3309,8 +3309,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -3368,8 +3368,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -3425,8 +3425,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -3703,8 +3703,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -4015,7 +4015,7 @@
   "position_level": "Senior Executive",
   "min_years": 7,
   "applications": 2,
-  "views": 104,
+  "views": 107,
   "vacancies": 1,
   "skills": [
    "Liaising with cross functional teams",
@@ -4065,11 +4065,11 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 58,
+   "n": 59,
    "p25": 4000,
    "median": 5000,
-   "p75": 6875,
-   "min": 2600,
+   "p75": 6750,
+   "min": 2425,
    "max": 18250,
    "diff_pct": 40,
    "label": "Above market"
@@ -4158,7 +4158,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 21,
-  "views": 358,
+  "views": 362,
   "vacancies": 2,
   "skills": [
    "Translational Research",
@@ -4238,7 +4238,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 10,
-  "views": 291,
+  "views": 295,
   "vacancies": 2,
   "skills": [
    "Biochemistry",
@@ -4319,7 +4319,7 @@
   "position_level": "Junior Executive",
   "min_years": 1,
   "applications": 36,
-  "views": 410,
+  "views": 421,
   "vacancies": 1,
   "skills": [
    "Analytical Chemistry",
@@ -4405,7 +4405,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 1,
   "applications": 46,
-  "views": 493,
+  "views": 495,
   "vacancies": 1,
   "skills": [
    "Genomics",
@@ -4451,8 +4451,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -4467,59 +4467,6 @@
   ],
   "cons": [
    "Pay is about 21% below the median for Research Assistant / Technician posts"
-  ]
- },
- {
-  "id": "nus-57531044",
-  "source": "NUS Careers",
-  "title": "Research Associate (Biochemistry)",
-  "url": "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Research-Associate-%28Biochemistry%29-Kent/57531044/",
-  "description": "Job Description \n\n The National University of Singapore invites applications for a Research Associate in the lab of Assistant Prof. Vincenzo Sorrentino, part of the Department of Biochemistry and of the Healthy Longevity Translational Research Programme, Yong Loo Lin School of Medicine. The Dept. of Biochemistry and the Healthy Longevity TRP, with their vanguard integrative research programs, and state-of-the-art facilities to promote basic, clinical and transformative research, aim at leading the field of prevention, early detection and precise management of diseases at every stage of life. By bridging preclinical and clinical research, a major focus of our research is to develop interventions to delay ageing and chronic disease onset, to improve life quality. Appointments will be on a 1-year contract in the first instance, with the possibility of extension. \n\n Purpose of the post \nThe Research Associate (RA) will be responsible to, and work closely with, Assistant Prof. Vincenzo Sorrentino to provide support in research projects, lab management and procurement, operations and safety in Dr. Sorrentino’s laboratories. The RA is expected to facilitate team members’ onboarding and provide experimental support to the team.\n\n Main duties and responsibilities \nThe RA is expected to:\n1. Manage laboratory operation and management in relation to creation, review and revision of risk assessment and SOPs, materials’ inventory, procurement, post-procurement processing, equipment maintenance, asset management, safety trainings, housekeeping of safety tools in Prof Sorrentino’s laboratory;\n2. Provide administrative and experimental support to the projects, such as collaborating with other members of the research team, arranging materials transfers with collaborators, and keep track of ordering materials needed and arranging lab duties for the different members; in particular, activities would include experimental validation using molecular biology, cell culture, enzymatic and metabolic assays for potential drug candidates emerging from a bioinformatics PhD project in the team. Therefore the RA is expected to closely support the PhD student in carrying the needed experimental activities.\n3. Execute on other tasks including facilitating lab visits, audit/inspections as delegated by the PI;\n4. Maintain the highest standard of professional conduct and record keeping in accordance with policies and procedures\n\n Qualifications \n\n The applicant should:\n\n• Have a master's degree with good results in life sciences, biochemistry or related disciplines;\n\n• Be passionate about lab safety, operations and management, self-motivated, naturally take ownership of assignments, and proactively propose solutions to arising obstacles;\n\n• Be able to work independently and in a team, have an investigative nature, attention to detail;\n\n• Have knowledge of computer applications, e.g. MS office, PowerPoint, GraphPad;\n\n• Experiences in preclinical areas of research, e.g. cell/tissue culture, model organisms experimental design and execution (rodents, nematodes), and in particular in molecular biology, mitochondrial and enzymatic assays, would be of great advantage\n\n Remuneration will be commensurate with the candidate’s qualifications and experience. Informal enquiries are welcome and should be made to Prof. Vincenzo Sorrentino , at vsorrent@nus.edu.sg \n\n Formal application : Please submit your application of (1) letter of motivation describing the applicant’s relevant experience and interest in joining the lab; (2) full CV (up to two pages) including personal particulars, academic and employment history, complete list of publications/oral presentations, and contacts of 3 referees; (3) indication of current/expected salary , to this job portal.\n\n We regret that only shortlisted candidates will be notified.",
-  "posted": "2026-12-24",
-  "expiry": null,
-  "salary": null,
-  "employment_type": null,
-  "location": "YONG LOO LIN SCH OF MEDICINE, Kent Ridge Campus, SG",
-  "employer": "NUS",
-  "sector": "University",
-  "score": 17.0,
-  "focus": [
-   "Molecular biology",
-   "Cell biology"
-  ],
-  "hands_on": "Medium",
-  "immuno_terms": [],
-  "role_family": "Research Associate / Officer",
-  "techniques": [
-   "Cell culture",
-   "Animal work (in vivo)"
-  ],
-  "degree": "Masters",
-  "contract": "Contract (1-year)",
-  "min_years": null,
-  "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24",
-  "active": true,
-  "last_checked": "2026-12-24",
-  "salary_compare": {
-   "family": "Research Associate / Officer",
-   "n": 17,
-   "p25": 4575,
-   "median": 4750,
-   "p75": 5250,
-   "min": 3250,
-   "max": 7000,
-   "label": "Not stated – typical range shown"
-  },
-  "pros": [
-   "Academic / institute setting: publications and training"
-  ],
-  "cons": [
-   "Salary is not stated in the post",
-   "Contract (1-year) – check renewal and grant funding",
-   "Asks for at least a Master's degree",
-   "Mentions PhD (preferred or alternative) – check the exact wording",
-   "Includes animal work (in vivo) – note if this matters to you"
   ]
  },
  {
@@ -4562,7 +4509,7 @@
    }
   ],
   "applications": 6,
-  "views": 228,
+  "views": 235,
   "skills": [
    "Biochemistry",
    "Communication",
@@ -4582,8 +4529,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -4651,6 +4598,59 @@
   "cons": [
    "Salary is not stated in the post",
    "Asks for at least a Master's degree"
+  ]
+ },
+ {
+  "id": "nus-57531044",
+  "source": "NUS Careers",
+  "title": "Research Associate (Biochemistry)",
+  "url": "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Research-Associate-%28Biochemistry%29-Kent/57531044/",
+  "description": "Job Description \n\n The National University of Singapore invites applications for a Research Associate in the lab of Assistant Prof. Vincenzo Sorrentino, part of the Department of Biochemistry and of the Healthy Longevity Translational Research Programme, Yong Loo Lin School of Medicine. The Dept. of Biochemistry and the Healthy Longevity TRP, with their vanguard integrative research programs, and state-of-the-art facilities to promote basic, clinical and transformative research, aim at leading the field of prevention, early detection and precise management of diseases at every stage of life. By bridging preclinical and clinical research, a major focus of our research is to develop interventions to delay ageing and chronic disease onset, to improve life quality. Appointments will be on a 1-year contract in the first instance, with the possibility of extension. \n\n Purpose of the post \nThe Research Associate (RA) will be responsible to, and work closely with, Assistant Prof. Vincenzo Sorrentino to provide support in research projects, lab management and procurement, operations and safety in Dr. Sorrentino’s laboratories. The RA is expected to facilitate team members’ onboarding and provide experimental support to the team.\n\n Main duties and responsibilities \nThe RA is expected to:\n1. Manage laboratory operation and management in relation to creation, review and revision of risk assessment and SOPs, materials’ inventory, procurement, post-procurement processing, equipment maintenance, asset management, safety trainings, housekeeping of safety tools in Prof Sorrentino’s laboratory;\n2. Provide administrative and experimental support to the projects, such as collaborating with other members of the research team, arranging materials transfers with collaborators, and keep track of ordering materials needed and arranging lab duties for the different members; in particular, activities would include experimental validation using molecular biology, cell culture, enzymatic and metabolic assays for potential drug candidates emerging from a bioinformatics PhD project in the team. Therefore the RA is expected to closely support the PhD student in carrying the needed experimental activities.\n3. Execute on other tasks including facilitating lab visits, audit/inspections as delegated by the PI;\n4. Maintain the highest standard of professional conduct and record keeping in accordance with policies and procedures\n\n Qualifications \n\n The applicant should:\n\n• Have a master's degree with good results in life sciences, biochemistry or related disciplines;\n\n• Be passionate about lab safety, operations and management, self-motivated, naturally take ownership of assignments, and proactively propose solutions to arising obstacles;\n\n• Be able to work independently and in a team, have an investigative nature, attention to detail;\n\n• Have knowledge of computer applications, e.g. MS office, PowerPoint, GraphPad;\n\n• Experiences in preclinical areas of research, e.g. cell/tissue culture, model organisms experimental design and execution (rodents, nematodes), and in particular in molecular biology, mitochondrial and enzymatic assays, would be of great advantage\n\n Remuneration will be commensurate with the candidate’s qualifications and experience. Informal enquiries are welcome and should be made to Prof. Vincenzo Sorrentino , at vsorrent@nus.edu.sg \n\n Formal application : Please submit your application of (1) letter of motivation describing the applicant’s relevant experience and interest in joining the lab; (2) full CV (up to two pages) including personal particulars, academic and employment history, complete list of publications/oral presentations, and contacts of 3 referees; (3) indication of current/expected salary , to this job portal.\n\n We regret that only shortlisted candidates will be notified.",
+  "posted": "2026-12-24",
+  "expiry": null,
+  "salary": null,
+  "employment_type": null,
+  "location": "YONG LOO LIN SCH OF MEDICINE, Kent Ridge Campus, SG",
+  "employer": "NUS",
+  "sector": "University",
+  "score": 17.0,
+  "focus": [
+   "Molecular biology",
+   "Cell biology"
+  ],
+  "hands_on": "Medium",
+  "immuno_terms": [],
+  "role_family": "Research Associate / Officer",
+  "techniques": [
+   "Cell culture",
+   "Animal work (in vivo)"
+  ],
+  "degree": "Masters",
+  "contract": "Contract (1-year)",
+  "min_years": null,
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "active": true,
+  "last_checked": "2026-12-24",
+  "salary_compare": {
+   "family": "Research Associate / Officer",
+   "n": 17,
+   "p25": 4575,
+   "median": 4750,
+   "p75": 5250,
+   "min": 3250,
+   "max": 7000,
+   "label": "Not stated – typical range shown"
+  },
+  "pros": [
+   "Academic / institute setting: publications and training"
+  ],
+  "cons": [
+   "Salary is not stated in the post",
+   "Contract (1-year) – check renewal and grant funding",
+   "Asks for at least a Master's degree",
+   "Mentions PhD (preferred or alternative) – check the exact wording",
+   "Includes animal work (in vivo) – note if this matters to you"
   ]
  },
  {
@@ -4745,11 +4745,11 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 58,
+   "n": 59,
    "p25": 4000,
    "median": 5000,
-   "p75": 6875,
-   "min": 2600,
+   "p75": 6750,
+   "min": 2425,
    "max": 18250,
    "label": "Not stated – typical range shown"
   },
@@ -4847,8 +4847,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -4883,7 +4883,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 3,
-  "views": 109,
+  "views": 111,
   "vacancies": 2,
   "skills": [
    "Communication",
@@ -4922,8 +4922,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -4960,8 +4960,8 @@
   "employment_type": "Contract",
   "position_level": "Professional",
   "min_years": 1,
-  "applications": 28,
-  "views": 373,
+  "applications": 30,
+  "views": 376,
   "vacancies": 3,
   "skills": [
    "Literacy",
@@ -5003,8 +5003,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -5041,7 +5041,7 @@
   "position_level": "Executive",
   "min_years": 0,
   "applications": 2,
-  "views": 34,
+  "views": 35,
   "vacancies": 1,
   "skills": [
    "Clinical Research Associate",
@@ -5122,8 +5122,8 @@
   "employment_type": "Full Time",
   "position_level": "Junior Executive",
   "min_years": 1,
-  "applications": 34,
-  "views": 265,
+  "applications": 37,
+  "views": 270,
   "vacancies": 2,
   "skills": [
    "Standard Operating Procedures",
@@ -5204,7 +5204,7 @@
   "position_level": "Executive",
   "min_years": 1,
   "applications": 27,
-  "views": 340,
+  "views": 341,
   "vacancies": 1,
   "skills": [
    "Fish biology",
@@ -5291,7 +5291,7 @@
   "position_level": "Executive",
   "min_years": 1,
   "applications": 33,
-  "views": 386,
+  "views": 389,
   "vacancies": 1,
   "skills": [
    "Fish biology",
@@ -5375,7 +5375,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 82,
-  "views": 542,
+  "views": 549,
   "vacancies": 1,
   "skills": [
    "Molecular Diagnostics",
@@ -5457,7 +5457,7 @@
   "position_level": "Executive",
   "min_years": 1,
   "applications": 3,
-  "views": 141,
+  "views": 142,
   "vacancies": 1,
   "skills": [
    "Biochemistry",
@@ -5503,8 +5503,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -5538,8 +5538,8 @@
   "employment_type": "Full Time",
   "position_level": "Professional",
   "min_years": 3,
-  "applications": 8,
-  "views": 155,
+  "applications": 9,
+  "views": 163,
   "vacancies": 1,
   "skills": [
    "Leadership",
@@ -5597,7 +5597,7 @@
   "pros": [
    "Immunology focus",
    "Permanent / full-time role",
-   "Low competition so far: 8 applications",
+   "Low competition so far: 9 applications",
    "Industry setting: often better pay progression"
   ],
   "cons": [
@@ -5623,8 +5623,8 @@
   "employment_type": "Full Time",
   "position_level": "Executive",
   "min_years": 2,
-  "applications": 17,
-  "views": 268,
+  "applications": 19,
+  "views": 274,
   "vacancies": 1,
   "skills": [
    "Sampling",
@@ -5675,11 +5675,11 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 58,
+   "n": 59,
    "p25": 4000,
    "median": 5000,
-   "p75": 6875,
-   "min": 2600,
+   "p75": 6750,
+   "min": 2425,
    "max": 18250,
    "diff_pct": -5,
    "label": "Around market"
@@ -5711,7 +5711,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 42,
-  "views": 356,
+  "views": 358,
   "vacancies": 3,
   "skills": [
    "Operational Requirements",
@@ -5762,11 +5762,11 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 58,
+   "n": 59,
    "p25": 4000,
    "median": 5000,
-   "p75": 6875,
-   "min": 2600,
+   "p75": 6750,
+   "min": 2425,
    "max": 18250,
    "diff_pct": -5,
    "label": "Around market"
@@ -5811,8 +5811,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -5860,8 +5860,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -6126,8 +6126,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -6211,8 +6211,8 @@
   "employment_type": "Full Time",
   "position_level": "Professional",
   "min_years": 3,
-  "applications": 149,
-  "views": 916,
+  "applications": 151,
+  "views": 919,
   "vacancies": 2,
   "skills": [
    "Release Testing",
@@ -6259,8 +6259,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -6274,7 +6274,7 @@
    "Academic / institute setting: publications and training"
   ],
   "cons": [
-   "High competition: 149 applications already"
+   "High competition: 151 applications already"
   ]
  },
  {
@@ -6296,7 +6296,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 153,
-  "views": 1000,
+  "views": 1005,
   "vacancies": 2,
   "skills": [
    "Release Testing",
@@ -6343,8 +6343,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -6525,7 +6525,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 1,
-  "views": 83,
+  "views": 84,
   "vacancies": 1,
   "skills": [
    "Scientific Writing and Communication",
@@ -6571,11 +6571,11 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 58,
+   "n": 59,
    "p25": 4000,
    "median": 5000,
-   "p75": 6875,
-   "min": 2600,
+   "p75": 6750,
+   "min": 2425,
    "max": 18250,
    "diff_pct": -25,
    "label": "Below market"
@@ -6611,7 +6611,7 @@
   "position_level": "Non-executive",
   "min_years": 5,
   "applications": 5,
-  "views": 90,
+  "views": 92,
   "vacancies": 1,
   "skills": [
    "Constructability",
@@ -6655,11 +6655,11 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 58,
+   "n": 59,
    "p25": 4000,
    "median": 5000,
-   "p75": 6875,
-   "min": 2600,
+   "p75": 6750,
+   "min": 2425,
    "max": 18250,
    "diff_pct": 0,
    "label": "Around market"
@@ -6738,8 +6738,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -6818,8 +6818,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -6905,7 +6905,7 @@
   "position_level": "Senior Executive",
   "min_years": 5,
   "applications": 4,
-  "views": 145,
+  "views": 149,
   "vacancies": 2,
   "skills": [
    "Enquiries From Patients",
@@ -6986,8 +6986,8 @@
   "employment_type": "Permanent, Full Time",
   "position_level": "Executive",
   "min_years": 1,
-  "applications": 118,
-  "views": 936,
+  "applications": 120,
+  "views": 946,
   "vacancies": 2,
   "skills": [
    "Enquiries From Patients",
@@ -7046,7 +7046,7 @@
   ],
   "cons": [
    "Little hands-on lab work is mentioned",
-   "High competition: 118 applications already"
+   "High competition: 120 applications already"
   ]
  },
  {
@@ -7114,8 +7114,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -7152,7 +7152,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 3,
-  "views": 122,
+  "views": 126,
   "vacancies": 2,
   "skills": [
    "Deep Learning",
@@ -7192,8 +7192,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -7230,8 +7230,8 @@
   "employment_type": "Permanent, Full Time",
   "position_level": "Junior Executive",
   "min_years": 1,
-  "applications": 121,
-  "views": 912,
+  "applications": 123,
+  "views": 918,
   "vacancies": 1,
   "skills": [
    "Environmental Monitoring",
@@ -7291,7 +7291,7 @@
    "Industry setting: often better pay progression"
   ],
   "cons": [
-   "High competition: 121 applications already"
+   "High competition: 123 applications already"
   ]
  },
  {
@@ -7312,8 +7312,8 @@
   "employment_type": "Full Time",
   "position_level": "Fresh/entry level",
   "min_years": 0,
-  "applications": 37,
-  "views": 405,
+  "applications": 40,
+  "views": 424,
   "vacancies": 1,
   "skills": [
    "Manufacturing Operations Management",
@@ -7361,11 +7361,11 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 58,
+   "n": 59,
    "p25": 4000,
    "median": 5000,
-   "p75": 6875,
-   "min": 2600,
+   "p75": 6750,
+   "min": 2425,
    "max": 18250,
    "diff_pct": 0,
    "label": "Around market"
@@ -7398,8 +7398,8 @@
   "employment_type": "Full Time",
   "position_level": "Executive",
   "min_years": 2,
-  "applications": 20,
-  "views": 258,
+  "applications": 23,
+  "views": 261,
   "vacancies": 2,
   "skills": [
    "Manufacturing Operations Management",
@@ -7447,11 +7447,11 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 58,
+   "n": 59,
    "p25": 4000,
    "median": 5000,
-   "p75": 6875,
-   "min": 2600,
+   "p75": 6750,
+   "min": 2425,
    "max": 18250,
    "diff_pct": 5,
    "label": "Around market"
@@ -7485,7 +7485,7 @@
   "position_level": "Senior Executive",
   "min_years": 3,
   "applications": 18,
-  "views": 164,
+  "views": 166,
   "vacancies": 1,
   "skills": [
    "Clinical Management",
@@ -7531,11 +7531,11 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 58,
+   "n": 59,
    "p25": 4000,
    "median": 5000,
-   "p75": 6875,
-   "min": 2600,
+   "p75": 6750,
+   "min": 2425,
    "max": 18250,
    "diff_pct": -28,
    "label": "Below market"
@@ -7672,7 +7672,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 0,
-  "views": 0,
+  "views": 6,
   "vacancies": 1,
   "skills": [
    "Biochemistry",
@@ -7719,11 +7719,11 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 58,
+   "n": 59,
    "p25": 4000,
    "median": 5000,
-   "p75": 6875,
-   "min": 2600,
+   "p75": 6750,
+   "min": 2425,
    "max": 18250,
    "diff_pct": -45,
    "label": "Below market"
@@ -7756,7 +7756,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 4,
-  "views": 171,
+  "views": 173,
   "vacancies": 1,
   "skills": [
    "Biochemistry",
@@ -7802,11 +7802,11 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 58,
+   "n": 59,
    "p25": 4000,
    "median": 5000,
-   "p75": 6875,
-   "min": 2600,
+   "p75": 6750,
+   "min": 2425,
    "max": 18250,
    "diff_pct": -28,
    "label": "Below market"
@@ -7839,8 +7839,8 @@
   "employment_type": "Full Time",
   "position_level": "Senior Executive",
   "min_years": 5,
-  "applications": 12,
-  "views": 222,
+  "applications": 13,
+  "views": 224,
   "vacancies": 1,
   "skills": [
    "Applications",
@@ -7893,7 +7893,7 @@
   "pros": [
    "Pay is about 35% above the median for Scientist posts",
    "Permanent / full-time role",
-   "Low competition so far: 12 applications",
+   "Low competition so far: 13 applications",
    "Open to Bachelor holders",
    "Industry setting: often better pay progression"
   ],
@@ -7920,7 +7920,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 0,
   "applications": 125,
-  "views": 991,
+  "views": 995,
   "vacancies": 1,
   "skills": [
    "GMP Environment",
@@ -8005,7 +8005,7 @@
   "position_level": "Non-executive",
   "min_years": 1,
   "applications": 11,
-  "views": 399,
+  "views": 401,
   "vacancies": 2,
   "skills": [
    "Communication",
@@ -8047,11 +8047,11 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 58,
+   "n": 59,
    "p25": 4000,
    "median": 5000,
-   "p75": 6875,
-   "min": 2600,
+   "p75": 6750,
+   "min": 2425,
    "max": 18250,
    "diff_pct": -20,
    "label": "Below market"
@@ -8085,7 +8085,7 @@
   "position_level": "Non-executive",
   "min_years": 1,
   "applications": 7,
-  "views": 177,
+  "views": 180,
   "vacancies": 2,
   "skills": [
    "Microsoft Office",
@@ -8128,11 +8128,11 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 58,
+   "n": 59,
    "p25": 4000,
    "median": 5000,
-   "p75": 6875,
-   "min": 2600,
+   "p75": 6750,
+   "min": 2425,
    "max": 18250,
    "diff_pct": -40,
    "label": "Below market"
@@ -8166,7 +8166,7 @@
   "position_level": "Professional",
   "min_years": 5,
   "applications": 5,
-  "views": 230,
+  "views": 231,
   "vacancies": 1,
   "skills": [
    "Requirement Specification",
@@ -8212,11 +8212,11 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 58,
+   "n": 59,
    "p25": 4000,
    "median": 5000,
-   "p75": 6875,
-   "min": 2600,
+   "p75": 6750,
+   "min": 2425,
    "max": 18250,
    "diff_pct": 30,
    "label": "Above market"
@@ -8250,8 +8250,8 @@
   "employment_type": "Temporary, Contract, Part Time, Permanent, Full Time",
   "position_level": "Executive",
   "min_years": 2,
-  "applications": 0,
-  "views": 8,
+  "applications": 1,
+  "views": 20,
   "vacancies": 1,
   "skills": [
    "Process Analyser Maintenance Management",
@@ -8310,7 +8310,7 @@
   "pros": [
    "Pay is about 60% above the median for Lab Technologist / Executive posts",
    "Permanent / full-time role",
-   "Low competition so far: 0 applications",
+   "Low competition so far: 1 applications",
    "Open to Diploma holders"
   ],
   "cons": [
@@ -8335,8 +8335,8 @@
   "employment_type": "Full Time",
   "position_level": "Junior Executive",
   "min_years": 2,
-  "applications": 7,
-  "views": 76,
+  "applications": 11,
+  "views": 87,
   "vacancies": 5,
   "skills": [
    "Critical Appraisal",
@@ -8392,7 +8392,7 @@
   },
   "pros": [
    "Permanent / full-time role",
-   "Low competition so far: 7 applications",
+   "Low competition so far: 11 applications",
    "Open to Diploma holders"
   ],
   "cons": []
@@ -8415,8 +8415,8 @@
   "employment_type": "Contract, Permanent, Full Time",
   "position_level": "Executive",
   "min_years": 2,
-  "applications": 31,
-  "views": 268,
+  "applications": 34,
+  "views": 277,
   "vacancies": 1,
   "skills": [
    "Troubleshooting",
@@ -8639,11 +8639,11 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 58,
+   "n": 59,
    "p25": 4000,
    "median": 5000,
-   "p75": 6875,
-   "min": 2600,
+   "p75": 6750,
+   "min": 2425,
    "max": 18250,
    "diff_pct": -45,
    "label": "Below market"
@@ -8717,8 +8717,8 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -8753,8 +8753,8 @@
   "employment_type": "Permanent",
   "position_level": "Non-executive",
   "min_years": 5,
-  "applications": 1,
-  "views": 12,
+  "applications": 3,
+  "views": 16,
   "vacancies": 1,
   "skills": [
    "Contacting candidates",
@@ -8798,11 +8798,11 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 58,
+   "n": 59,
    "p25": 4000,
    "median": 5000,
-   "p75": 6875,
-   "min": 2600,
+   "p75": 6750,
+   "min": 2425,
    "max": 18250,
    "diff_pct": -10,
    "label": "Below market"
@@ -8810,12 +8810,96 @@
   "pros": [
    "Immunology focus",
    "Permanent / full-time role",
-   "Low competition so far: 1 applications",
+   "Low competition so far: 3 applications",
    "Open to Diploma holders"
   ],
   "cons": [
    "Pay is about 10% below the median for Other lab role posts",
    "Needs about 5+ years of experience"
+  ]
+ },
+ {
+  "id": "mcf-7b798e284627d0989a27cb7311e7400d",
+  "source": "MyCareersFuture",
+  "title": "Associate Microbiologist I",
+  "url": "https://www.mycareersfuture.gov.sg/job/sciences/associate-microbiologist-eurofins-food-testing-singapore-7b798e284627d0989a27cb7311e7400d",
+  "api_url": "https://api.mycareersfuture.gov.sg/v2/jobs/7b798e284627d0989a27cb7311e7400d",
+  "description": "Essential Duties and Responsibilities: \n\n• To demonstrate and promote the company vision\n\n• To have regular attendance and observe punctuality\n\n• To apply GMP/GLP in all areas of responsibility, as appropriate\n\n• To conduct routine microbiological analyses in compliance with applicable methods, protocols, SOPs, and regulatory agency guidelines in a timely manner\n\n• To ensure all quality control procedures are in place along with identifying and reporting any quality issues\n\n• To observe good documentation practices in all laboratory records\n\n• To use all laboratory equipment and software appropriately and safely for assigned tasks\n\n• To be effective in planning assigned workload on a daily basis\n\n• To work cohesively in a team environment. Plans individual workload in coordination with team members\n\n• To maintain a clean and safe laboratory work environment\n\n• To conduct all laboratory activities in a safe and efficient manner\n\n• To complete all required training courses\n\n• To perform other duties as assigned.\n Requirements and Qualifications: \n\n• Diploma in Microbiology, Biotechnology, Food Science, Biomedical Science and relevant field.\n\n• ITE certificate in relevant field.\n\n• This is an entry level position.\n\n• Looking for good attitude and willingness to learn.\n\n• Fresh graduates with internship experience can be considered.\n\n• Weekend work is required once trained.\n\n• Interacts with operational personnel, scientific personnel, and department management.\n\n• May work with potentially hazardous materials.\n\n• Will be exposed to potential food allergens (ex. Milk, tree nuts, peanuts, fish, shellfish, etc.).\n\n• Overtime and weekend work as required.\n\n• Work requires some standing and sitting for long periods of time, including working within a laboratory hood and standing at a bench top.\n\n• Work requires use of PPE (personal protective equipment).\n\n• Will be exposed to potential food allergens.",
+  "posted": "2026-12-24",
+  "original_posted": "2026-12-24",
+  "expiry": "2027-01-23",
+  "salary": {
+   "min": 2350,
+   "max": 2500,
+   "source": "stated on MyCareersFuture"
+  },
+  "employment_type": "Contract, Permanent",
+  "position_level": "Non-executive",
+  "min_years": 1,
+  "applications": 0,
+  "views": 3,
+  "vacancies": 1,
+  "skills": [
+   "Communication",
+   "Teamwork",
+   "Food Microbiology",
+   "Quality Control",
+   "Food Science & Technology",
+   "Quick Learning",
+   "Microbiology",
+   "Biotechnology",
+   "Attention to Detail",
+   "Laboratory"
+  ],
+  "categories": [
+   "Sciences / Laboratory / R&D"
+  ],
+  "location": "THE GALEN, SCIENCE PARK ROAD",
+  "district": "D05 Pasir Panjang, Hong Leong Garden, Clementi New Town",
+  "employer": "Eurofins Food Testing Singapore Pte. Ltd.",
+  "sector": "Industry",
+  "score": 12.5,
+  "focus": [
+   "Immunology",
+   "Infection / microbiology",
+   "Bioprocess / GMP"
+  ],
+  "hands_on": "Medium",
+  "immuno_terms": [
+   "allerg"
+  ],
+  "role_family": "Other lab role",
+  "techniques": [
+   "Microbiology",
+   "Bioprocess / GMP"
+  ],
+  "degree": "Diploma",
+  "contract": "Contract, Permanent",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "active": true,
+  "last_checked": "2026-12-24",
+  "salary_compare": {
+   "family": "Other lab role",
+   "n": 59,
+   "p25": 4000,
+   "median": 5000,
+   "p75": 6750,
+   "min": 2425,
+   "max": 18250,
+   "diff_pct": -52,
+   "label": "Below market"
+  },
+  "pros": [
+   "Immunology focus",
+   "Permanent / full-time role",
+   "Low competition so far: 0 applications",
+   "Open to Diploma holders",
+   "Industry setting: often better pay progression"
+  ],
+  "cons": [
+   "Pay is about 52% below the median for Other lab role posts",
+   "Contract, Permanent – check renewal and grant funding"
   ]
  },
  {
@@ -8850,11 +8934,11 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 58,
+   "n": 59,
    "p25": 4000,
    "median": 5000,
-   "p75": 6875,
-   "min": 2600,
+   "p75": 6750,
+   "min": 2425,
    "max": 18250,
    "label": "Not stated – typical range shown"
   },
@@ -8900,11 +8984,11 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 58,
+   "n": 59,
    "p25": 4000,
    "median": 5000,
-   "p75": 6875,
-   "min": 2600,
+   "p75": 6750,
+   "min": 2425,
    "max": 18250,
    "label": "Not stated – typical range shown"
   },
@@ -9209,8 +9293,8 @@
   "last_checked": "2026-12-13",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -9485,8 +9569,8 @@
   "last_checked": "2026-12-17",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -9545,8 +9629,8 @@
   "last_checked": "2026-12-17",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -9664,8 +9748,8 @@
   "last_checked": "2026-12-20",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -9725,8 +9809,8 @@
   "last_checked": "2026-12-20",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -9893,8 +9977,8 @@
   "last_checked": "2026-12-21",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -9949,8 +10033,8 @@
   "last_checked": "2026-12-21",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -10209,8 +10293,8 @@
   "last_checked": "2026-12-18",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -10377,11 +10461,11 @@
   "last_checked": "2026-12-23",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 58,
+   "n": 59,
    "p25": 4000,
    "median": 5000,
-   "p75": 6875,
-   "min": 2600,
+   "p75": 6750,
+   "min": 2425,
    "max": 18250,
    "diff_pct": 60,
    "label": "Above market"
@@ -10455,8 +10539,8 @@
   "last_checked": "2026-12-20",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -10541,11 +10625,11 @@
   "last_checked": "2026-12-13",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 58,
+   "n": 59,
    "p25": 4000,
    "median": 5000,
-   "p75": 6875,
-   "min": 2600,
+   "p75": 6750,
+   "min": 2425,
    "max": 18250,
    "diff_pct": 30,
    "label": "Above market"
@@ -10626,11 +10710,11 @@
   "last_checked": "2026-12-12",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 58,
+   "n": 59,
    "p25": 4000,
    "median": 5000,
-   "p75": 6875,
-   "min": 2600,
+   "p75": 6750,
+   "min": 2425,
    "max": 18250,
    "diff_pct": -23,
    "label": "Below market"
@@ -10681,8 +10765,8 @@
   "last_checked": "2026-12-21",
   "salary_compare": {
    "family": "Research Assistant / Technician",
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -10848,11 +10932,11 @@
   "last_checked": "2026-12-21",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 58,
+   "n": 59,
    "p25": 4000,
    "median": 5000,
-   "p75": 6875,
-   "min": 2600,
+   "p75": 6750,
+   "min": 2425,
    "max": 18250,
    "diff_pct": -20,
    "label": "Below market"
@@ -11101,11 +11185,11 @@
   "last_checked": "2026-12-14",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 58,
+   "n": 59,
    "p25": 4000,
    "median": 5000,
-   "p75": 6875,
-   "min": 2600,
+   "p75": 6750,
+   "min": 2425,
    "max": 18250,
    "diff_pct": -7,
    "label": "Around market"

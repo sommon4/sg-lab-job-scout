@@ -1,70 +1,31 @@
 {
- "updated": "2026-12-24T11:13+08:00",
+ "updated": "2026-12-24T19:53+08:00",
  "today": "2026-12-24",
  "counts": {
-  "active": 132,
-  "new_today": 7,
-  "closed_today": 2,
-  "tracked": 159,
+  "active": 133,
+  "new_today": 1,
+  "closed_today": 0,
+  "tracked": 160,
   "ai_enriched_this_run": 0
  },
  "new_ids": [
-  "mcf-ce7c051a6163fd1d1e9a625ad0ab8693",
-  "mcf-42ef1709a8abbfe9af60f5d25356c362",
-  "mcf-f08d1e17c55331142be4d9e96456c5f2",
-  "nus-57531044",
-  "nus-59389444",
-  "nus-16582044",
-  "astar-61304444"
+  "mcf-7b798e284627d0989a27cb7311e7400d"
  ],
- "closed_ids": [
-  "mcf-b53228254ed898939f6dc798db87b68b",
-  "mcf-a6dbb8557e96afece324aecf0221c313"
- ],
+ "closed_ids": [],
  "news": [
   {
    "type": "summary",
-   "text": "7 new job(s) today, 2 closed, 132 open in total."
+   "text": "1 new job(s) today, 0 closed, 133 open in total."
   },
   {
    "type": "new",
-   "id": "astar-61304444",
-   "text": "NEW: Research Officer – A*STAR"
-  },
-  {
-   "type": "new",
-   "id": "mcf-ce7c051a6163fd1d1e9a625ad0ab8693",
-   "text": "NEW: Research Associate (SGCC) – NUS"
-  },
-  {
-   "type": "new",
-   "id": "mcf-42ef1709a8abbfe9af60f5d25356c362",
-   "text": "NEW: Research Associate (Biochemistry) – NUS"
-  },
-  {
-   "type": "new",
-   "id": "nus-57531044",
-   "text": "NEW: Research Associate (Biochemistry) – NUS"
-  },
-  {
-   "type": "new",
-   "id": "nus-59389444",
-   "text": "NEW: Research Assistant / Associate(Medicine) Diabetes and Cardiovascular Diseases – NUS"
-  },
-  {
-   "type": "new",
-   "id": "nus-16582044",
-   "text": "NEW: Research Associate (SGCC) – NUS"
-  },
-  {
-   "type": "new",
-   "id": "mcf-f08d1e17c55331142be4d9e96456c5f2",
-   "text": "NEW: Research Technologist – Mp Biomedicals Asia Pacific Pte. Ltd."
+   "id": "mcf-7b798e284627d0989a27cb7311e7400d",
+   "text": "NEW: Associate Microbiologist I – Eurofins Food Testing Singapore Pte. Ltd."
   },
   {
    "type": "immuno",
-   "id": "astar-61304444",
-   "text": "Immunology: Research Officer – A*STAR"
+   "id": "mcf-7b798e284627d0989a27cb7311e7400d",
+   "text": "Immunology: Associate Microbiologist I – Eurofins Food Testing Singapore Pte. Ltd."
   },
   {
    "type": "closing",
@@ -94,19 +55,19 @@
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 684,
+   "fetched": 696,
    "status": "ok",
-   "kept": 60
+   "kept": 61
   },
   "NUS Careers": {
-   "fetched": 126,
+   "fetched": 128,
    "status": "ok",
    "kept": 22
   },
   "A*STAR Careers": {
-   "fetched": 142,
+   "fetched": 147,
    "status": "ok",
-   "kept": 20
+   "kept": 21
   },
   "SingHealth Careers": {
    "fetched": 143,
@@ -114,7 +75,7 @@
    "kept": 9
   },
   "NHG Health Careers": {
-   "fetched": 122,
+   "fetched": 121,
    "status": "ok",
    "kept": 11
   },
@@ -124,13 +85,13 @@
   }
  },
  "removed_for_degree": {
-  "postdoc / research fellow title": 57,
-  "PhD required": 40
+  "postdoc / research fellow title": 56,
+  "PhD required": 41
  },
  "benchmarks": {
   "Research Assistant / Technician": {
-   "n": 30,
-   "p25": 3724,
+   "n": 31,
+   "p25": 3708,
    "median": 4750,
    "p75": 5000,
    "min": 3000,
@@ -153,11 +114,11 @@
    "max": 11850
   },
   "Other lab role": {
-   "n": 58,
+   "n": 59,
    "p25": 4000,
    "median": 5000,
-   "p75": 6875,
-   "min": 2600,
+   "p75": 6750,
+   "min": 2425,
    "max": 18250
   },
   "Lab / Research Manager": {
@@ -185,7 +146,7 @@
    "max": 7000
   }
  },
- "salary_pool_size": 156,
+ "salary_pool_size": 158,
  "quick_links": [
   {
    "name": "LinkedIn: immunology Singapore",
@@ -232,14 +193,14 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 331,
+ "run_seconds": 274,
  "log": [
-  "Run started 2026-12-24T11:13+08:00 SGT",
-  "MyCareersFuture: 684 unique postings from 30 searches",
-  "NUS Careers: 126 unique postings",
-  "A*STAR Careers: 142 unique postings",
+  "Run started 2026-12-24T19:53+08:00 SGT",
+  "MyCareersFuture: 696 unique postings from 30 searches",
+  "NUS Careers: 128 unique postings",
+  "A*STAR Careers: 147 unique postings",
   "SingHealth Careers: 143 unique postings",
-  "NHG Health Careers: 122 unique postings",
+  "NHG Health Careers: 121 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
  "ai_enabled": false
