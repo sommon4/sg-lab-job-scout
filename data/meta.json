@@ -1,81 +1,89 @@
 {
- "updated": "2026-12-24T19:53+08:00",
- "today": "2026-12-24",
+ "updated": "2026-12-25T11:02+08:00",
+ "today": "2026-12-25",
  "counts": {
-  "active": 133,
+  "active": 127,
   "new_today": 1,
-  "closed_today": 0,
-  "tracked": 160,
+  "closed_today": 7,
+  "tracked": 161,
   "ai_enriched_this_run": 0
  },
  "new_ids": [
-  "mcf-7b798e284627d0989a27cb7311e7400d"
+  "nus-54776744"
  ],
- "closed_ids": [],
+ "closed_ids": [
+  "mcf-97cfe090e60a360c3dacf5eaa778e344",
+  "mcf-350d2b854e708a1257eb264377bcdb13",
+  "mcf-ce2c16b82c041109af6d1624c348e904",
+  "mcf-6472602579585ac97ceddfe017722e75",
+  "mcf-9dd60455329ad8c88795db7c12776095",
+  "mcf-8ffab62fbdbd3342a533d1f9c7d56243",
+  "mcf-10d691baa6e70473c9945ef4ca08b521"
+ ],
  "news": [
   {
    "type": "summary",
-   "text": "1 new job(s) today, 0 closed, 133 open in total."
+   "text": "1 new job(s) today, 7 closed, 127 open in total."
   },
   {
    "type": "new",
-   "id": "mcf-7b798e284627d0989a27cb7311e7400d",
-   "text": "NEW: Associate Microbiologist I – Eurofins Food Testing Singapore Pte. Ltd."
+   "id": "nus-54776744",
+   "text": "NEW: Research Assistant (Bioinformatics Specialist) – NUS"
   },
   {
    "type": "immuno",
-   "id": "mcf-7b798e284627d0989a27cb7311e7400d",
-   "text": "Immunology: Associate Microbiologist I – Eurofins Food Testing Singapore Pte. Ltd."
+   "id": "nus-54776744",
+   "text": "Immunology: Research Assistant (Bioinformatics Specialist) – NUS"
   },
   {
    "type": "closing",
-   "id": "mcf-9dd60455329ad8c88795db7c12776095",
-   "text": "Closing 2026-12-24: Research Officer – Cytomed Therapeutics Limited"
+   "id": "mcf-463223922b621c64f77f510cdabec1a6",
+   "text": "Closing 2026-12-25: Research Assistant (Microbiology & Immunology) – NUS"
   },
   {
    "type": "closing",
-   "id": "mcf-97cfe090e60a360c3dacf5eaa778e344",
-   "text": "Closing 2026-12-24: Cell Culture Engineer – Wuxi Xdc Singapore Private Limited"
+   "id": "mcf-9fd71a272d496346b1affda9aed05df2",
+   "text": "Closing 2026-12-25: Contract Research Associate (HPLC/ GC exp!) - 3months or longer #HHL – Recruit Express Pte Ltd"
   },
   {
    "type": "closing",
-   "id": "mcf-8ffab62fbdbd3342a533d1f9c7d56243",
-   "text": "Closing 2026-12-24: QC Technician – Esco Aster Pte. Ltd."
+   "id": "mcf-bfb09fc1edc8559fa1abdcd592b3be18",
+   "text": "Closing 2026-12-25: Scientist, Molecular & NGS – Mirxes Pte. Ltd."
   },
   {
    "type": "closing",
-   "id": "mcf-10d691baa6e70473c9945ef4ca08b521",
-   "text": "Closing 2026-12-24: Manufacturing Leadership Associate – Upstream Manufacturing – Wuxi Xdc Singapore Private Limited"
+   "id": "mcf-fd6dbd6d2026e07af9ca51f58957de6d",
+   "text": "Closing 2026-12-25: Research Assistant (Long read and Spatial) – Next Level Genomics Pte. Ltd."
   },
   {
    "type": "closing",
-   "id": "mcf-350d2b854e708a1257eb264377bcdb13",
-   "text": "Closing 2026-12-24: Drug Substance Technician (Purification/Bioconjugation) – Wuxi Xdc Singapore Private Limited"
+   "id": "mcf-27c337e1777dc3446046d0f907c49725",
+   "text": "Closing 2026-12-25: 3 Months Contract Research Assistant NORTH Up to $3800  #HJN – Recruit Express Pte Ltd"
   }
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 696,
+   "fetched": 659,
    "status": "ok",
-   "kept": 61
+   "kept": 54
   },
   "NUS Careers": {
-   "fetched": 128,
+   "fetched": 130,
    "status": "ok",
-   "kept": 22
+   "kept": 21
   },
   "A*STAR Careers": {
-   "fetched": 147,
+   "fetched": 150,
    "status": "ok",
    "kept": 21
   },
   "SingHealth Careers": {
-   "fetched": 143,
+   "fetched": 145,
    "status": "ok",
    "kept": 9
   },
   "NHG Health Careers": {
-   "fetched": 121,
+   "fetched": 128,
    "status": "ok",
    "kept": 11
   },
@@ -193,14 +201,14 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 274,
+ "run_seconds": 269,
  "log": [
-  "Run started 2026-12-24T19:53+08:00 SGT",
-  "MyCareersFuture: 696 unique postings from 30 searches",
-  "NUS Careers: 128 unique postings",
-  "A*STAR Careers: 147 unique postings",
-  "SingHealth Careers: 143 unique postings",
-  "NHG Health Careers: 121 unique postings",
+  "Run started 2026-12-25T11:02+08:00 SGT",
+  "MyCareersFuture: 659 unique postings from 30 searches",
+  "NUS Careers: 130 unique postings",
+  "A*STAR Careers: 150 unique postings",
+  "SingHealth Careers: 145 unique postings",
+  "NHG Health Careers: 128 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
  "ai_enabled": false

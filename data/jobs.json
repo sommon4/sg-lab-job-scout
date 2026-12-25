@@ -18,7 +18,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 2,
-  "views": 30,
+  "views": 34,
   "vacancies": 2,
   "skills": [
    "GraphPad Prism",
@@ -64,9 +64,9 @@
   "degree": "Bachelor",
   "contract": "Contract (1-year)",
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -111,7 +111,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 68,
-  "views": 605,
+  "views": 607,
   "vacancies": 2,
   "skills": [
    "Microbiology",
@@ -158,9 +158,9 @@
   "degree": "Bachelor",
   "contract": "Contract (1-year)",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -223,9 +223,9 @@
   "contract": "Contract (1-year)",
   "min_years": null,
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -290,9 +290,9 @@
   "contract": "Contract (1-year)",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -359,9 +359,9 @@
   "contract": "Not stated",
   "min_years": 3,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Scientist",
    "n": 14,
@@ -423,9 +423,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Scientist",
    "n": 14,
@@ -485,9 +485,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -549,9 +549,9 @@
   "contract": "Not stated",
   "min_years": 1,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -606,9 +606,9 @@
   "contract": "Contract (2-year)",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -669,9 +669,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -728,9 +728,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Scientist",
    "n": 14,
@@ -786,9 +786,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -846,9 +846,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -910,9 +910,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -974,9 +974,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -1028,9 +1028,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -1087,9 +1087,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -1143,9 +1143,9 @@
   "contract": "Contract",
   "min_years": null,
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -1201,9 +1201,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -1263,9 +1263,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -1306,7 +1306,7 @@
   "position_level": "Professional",
   "min_years": 0,
   "applications": 2,
-  "views": 59,
+  "views": 61,
   "vacancies": 1,
   "skills": [
    "documentation of test results",
@@ -1351,9 +1351,9 @@
   "degree": "Bachelor",
   "contract": "Contract, Full Time",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -1441,9 +1441,9 @@
   "degree": "Bachelor",
   "contract": "Permanent",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -1482,8 +1482,8 @@
   "employment_type": "Full Time",
   "position_level": "Executive",
   "min_years": 3,
-  "applications": 16,
-  "views": 229,
+  "applications": 17,
+  "views": 230,
   "vacancies": 1,
   "skills": [
    "Clinical Research Organization",
@@ -1534,9 +1534,9 @@
   "degree": "Diploma",
   "contract": "Full Time (3-year)",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -1577,7 +1577,7 @@
   "position_level": "Professional",
   "min_years": 2,
   "applications": 5,
-  "views": 89,
+  "views": 91,
   "vacancies": 1,
   "skills": [
    "Standard Operating Procedures",
@@ -1621,9 +1621,9 @@
   "degree": "Not stated",
   "contract": "Contract, Full Time",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Scientist",
    "n": 14,
@@ -1664,7 +1664,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 12,
-  "views": 181,
+  "views": 188,
   "vacancies": 1,
   "skills": [
    "Data Analysis",
@@ -1713,9 +1713,9 @@
   "degree": "Bachelor",
   "contract": "Contract, Permanent",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -1775,9 +1775,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -1831,9 +1831,9 @@
   "contract": "Contract",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -1873,7 +1873,7 @@
   "position_level": "Executive",
   "min_years": 5,
   "applications": 9,
-  "views": 150,
+  "views": 154,
   "vacancies": 3,
   "skills": [
    "Results analysis",
@@ -1917,9 +1917,9 @@
   "degree": "Bachelor",
   "contract": "Contract",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Scientist",
    "n": 14,
@@ -1978,9 +1978,9 @@
   "contract": "Contract",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Other lab role",
    "n": 59,
@@ -2020,7 +2020,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 6,
-  "views": 152,
+  "views": 154,
   "vacancies": 2,
   "skills": [
    "Ethics",
@@ -2058,9 +2058,9 @@
   "degree": "Bachelor",
   "contract": "Contract (1-year)",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -2117,9 +2117,9 @@
   "contract": "Not stated",
   "min_years": 2,
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -2171,9 +2171,9 @@
   "contract": "Contract (1-year)",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -2228,9 +2228,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -2282,9 +2282,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -2340,9 +2340,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -2403,9 +2403,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -2445,8 +2445,8 @@
   "employment_type": "Full Time",
   "position_level": "Senior Executive",
   "min_years": 5,
-  "applications": 46,
-  "views": 525,
+  "applications": 47,
+  "views": 528,
   "vacancies": 1,
   "skills": [
    "qPCR",
@@ -2492,9 +2492,9 @@
   "degree": "Masters",
   "contract": "Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Scientist",
    "n": 14,
@@ -2519,6 +2519,63 @@
   ]
  },
  {
+  "id": "nus-54776744",
+  "source": "NUS Careers",
+  "title": "Research Assistant (Bioinformatics Specialist)",
+  "url": "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Research-Assistant-%28Bioinformatics-Specialist%29-Kent/54776744/",
+  "description": "Job Description \n\n The National University of Singapore invites applications for a Research Assistant (Bioinformatics Specialist) for the project “Uncovering and developing Insertion Sequences for large gene editing of 50 bp–1 kb in mammalian cells” in the Department of Biochemistry, Yong Loo Lin School of Medicine. The Department undertakes excellence in research and scholarship through intimate support of our faculty and staff in the NUS Medicine Translational Research Programmes (TRPs). Our scientific strengths and leadership are evidenced by Biochemistry being the academic home of 4 TRP Directors, and by stellar research scholarship in cancer, cardiovascular disease, digital medicine, healthy longevity, human potential, infectious disease, immunology, precision medicine and synthetic biology. Appointments will be made on a 1-year contract basis in the first instance, with the possibility of extension.\n\n Purpose of the post \n\n We are seeking a motivated Bioinformatics Specialist to support computational genomics and genome engineering research. The successful candidate will develop bioinformatics pipelines to analyse large-scale genomic and metagenomic datasets, identify and characterise novel insertion sequences, and support the discovery of genetic elements suitable for large DNA cargo insertion in mammalian cells.\n\n The role will also involve applying machine learning and AI approaches to analyse genomic data, predict and optimise genetic elements, and extract biological insights from genomic datasets and foundation models. The successful candidate will work closely with computational and experimental researchers to translate bioinformatics findings into candidates for experimental validation.\n\n Main duties and responsibilities \n\n The Research Assistant will:\n\n• Develop and automate bioinformatics pipelines for the analysis and mining of genomic and metagenomic datasets.\n\n• Identify, characterise and analyse novel insertion sequences and transposable elements from microbial and other genomic datasets.\n\n• Perform sequence analysis, comparative genomics, genome annotation and functional analysis to identify candidate genetic elements for genome engineering applications.\n\n• Develop computational and machine learning approaches to predict and optimise genetic elements for large DNA insertion in mammalian cells.\n\n• Apply AI and explainable machine learning approaches to extract biologically meaningful insights from genomic datasets and genomic foundation models.\n\n• Develop reproducible and scalable computational workflows and maintain well-documented code, pipelines and analysis results.\n\n• Analyse and integrate large-scale genomic datasets to generate hypotheses and identify promising candidates for experimental validation.\n\n• Collaborate with experimental biologists and computational researchers to support the design, interpretation and validation of research findings.\n\n• Assist in the preparation of research reports, presentations, manuscripts and other scientific outputs.\n\n• Perform other duties as assigned by the PI.\n\n Qualifications \n\n The applicant should have:\n\n• A Bachelor’s or Master’s degree in Bioinformatics, Computational Biology, Computer Science, Data Science, Biology, Genomics or a related field;\n\n• Strong programming skills in Python, R or similar programming languages;\n\n• Experience or strong interest in bioinformatics, genomics, metagenomics or computational biology;\n\n• Familiarity with genomic sequence analysis, genome annotation, sequence alignment and comparative genomics;\n\n• Experience in developing bioinformatics pipelines and/or working in Linux/Unix environments would be advantageous;\n\n• Knowledge or experience in machine learning, artificial intelligence or data science would be advantageous;\n\n• Strong analytical and problem-solving skills, with the ability to work independently and develop computational solutions to biological research questions;\n\n• Good verbal and written communication skills, with the ability to clearly document computational analyses and research findings; and\n\n• Ability to work effectively in a multidisciplinary research environment.\n\n Remuneration will be commensurate with the candidate’s qualifications and experience. Informal enquiries are welcome and should be made to Ms. Anna Gan (anna.gan@nus.edu.sg).\n\n Formal application : Please submit your application, indicating current/expected salary, supported by a detailed CV (including personal particulars, academic and employment history, complete list of publications/oral presentations (if any) and full contacts of three (3) referees) to this job portal.\n\n We regret that only shortlisted candidates will be notified.",
+  "posted": "2026-12-25",
+  "expiry": null,
+  "salary": null,
+  "employment_type": null,
+  "location": "YONG LOO LIN SCH OF MEDICINE, Kent Ridge Campus, SG",
+  "employer": "NUS",
+  "sector": "University",
+  "score": 20.0,
+  "focus": [
+   "Immunology",
+   "Molecular biology",
+   "Infection / microbiology",
+   "Cancer biology"
+  ],
+  "hands_on": "Low",
+  "immuno_terms": [
+   "immunolog",
+   "infectious disease"
+  ],
+  "role_family": "Research Assistant / Technician",
+  "techniques": [
+   "CRISPR / gene editing"
+  ],
+  "degree": "Bachelor",
+  "contract": "Contract (1-year)",
+  "min_years": null,
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25",
+  "active": true,
+  "last_checked": "2026-12-25",
+  "salary_compare": {
+   "family": "Research Assistant / Technician",
+   "n": 31,
+   "p25": 3708,
+   "median": 4750,
+   "p75": 5000,
+   "min": 3000,
+   "max": 5500,
+   "label": "Not stated – typical range shown"
+  },
+  "pros": [
+   "Immunology focus",
+   "Open to Bachelor holders",
+   "Academic / institute setting: publications and training"
+  ],
+  "cons": [
+   "Salary is not stated in the post",
+   "Little hands-on lab work is mentioned",
+   "Contract (1-year) – check renewal and grant funding"
+  ]
+ },
+ {
   "id": "mcf-d5b28c9ec635663a5b18c5761fb2536b",
   "source": "MyCareersFuture",
   "title": "Research Officer",
@@ -2537,7 +2594,7 @@
   "position_level": "Executive",
   "min_years": 4,
   "applications": 156,
-  "views": 1194,
+  "views": 1199,
   "vacancies": 1,
   "skills": [
    "Communication",
@@ -2585,9 +2642,9 @@
   "degree": "Not stated",
   "contract": "Contract",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -2644,9 +2701,9 @@
   "contract": "Contract",
   "min_years": null,
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -2704,9 +2761,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -2758,9 +2815,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Scientist",
    "n": 14,
@@ -2814,9 +2871,9 @@
   "contract": "Not stated",
   "min_years": 2,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -2869,9 +2926,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -2909,8 +2966,8 @@
   "employment_type": "Permanent, Full Time",
   "position_level": "Junior Executive",
   "min_years": 2,
-  "applications": 84,
-  "views": 815,
+  "applications": 85,
+  "views": 818,
   "vacancies": 3,
   "skills": [
    "Standard Operating Procedures",
@@ -2950,9 +3007,9 @@
   "degree": "Not stated",
   "contract": "Permanent, Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -2990,8 +3047,8 @@
   "employment_type": "Contract, Full Time",
   "position_level": "Senior Executive",
   "min_years": 1,
-  "applications": 71,
-  "views": 459,
+  "applications": 72,
+  "views": 468,
   "vacancies": 1,
   "skills": [
    "Cell",
@@ -3031,9 +3088,9 @@
   "degree": "Bachelor",
   "contract": "Contract, Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -3072,8 +3129,8 @@
   "employment_type": "Full Time",
   "position_level": "Junior Executive",
   "min_years": 2,
-  "applications": 88,
-  "views": 969,
+  "applications": 89,
+  "views": 985,
   "vacancies": 2,
   "skills": [
    "Assay Development",
@@ -3109,9 +3166,9 @@
   "degree": "Bachelor",
   "contract": "Full Time",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -3151,8 +3208,8 @@
   "employment_type": "Full Time",
   "position_level": "Professional",
   "min_years": 3,
-  "applications": 38,
-  "views": 579,
+  "applications": 40,
+  "views": 589,
   "vacancies": 2,
   "skills": [
    "media techniques",
@@ -3200,9 +3257,9 @@
   "degree": "Bachelor",
   "contract": "Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Scientist",
    "n": 14,
@@ -3251,9 +3308,9 @@
   "contract": "Contract",
   "min_years": null,
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -3271,60 +3328,6 @@
   "cons": [
    "Salary is not stated in the post",
    "Contract – check renewal and grant funding"
-  ]
- },
- {
-  "id": "nus-57330844",
-  "source": "NUS Careers",
-  "title": "Research Assistant (CVMD/DS)",
-  "url": "https://careers.nus.edu.sg/DukeNUS/job/DUKE-NUS-MEDICAL-SCHOOL-Research-Assistant-%28CVMDDS%29-Outr/57330844/",
-  "description": "Job Description \n\n The Programme in Cardiovascular and Metabolic Disorders (CVMD) is one of the Signature Research Programmes at Duke-NUS Medical School. Our overarching aim is to define the molecular mechanisms underlying human health and disease, and to discover new approaches to prevent, diagnose and treat cardiometabolic illnesses.\n\nThe selected candidate will join a dynamic, multidisciplinary team working on clinically relevant projects in cardiovascular and metabolic diseases in the laboratory of Prof David Silver. Prior experience in cardiovascular research is not required — candidates who have gained research experience in other disciplines are encouraged to apply. The successful candidate will have the opportunity to co-author publications on team projects. For more information, please visit: https://www.duke-nus.edu.sg/directory/detail/david-lawrence-silver \n\n Key Responsibilities \n\n The Research Assistant will perform a variety of research activities under the supervision of the Principal Investigator, including:\n\n• Perform and support all aspects of assigned research projects.\n\n• Animal handling (mouse) and related in vivo experiments.\n\n• Genotyping of mouse lines, tissue collection, and mammalian cell culture.\n\n• Execute molecular biology techniques including immunoblotting, DNA and RNA isolation, DNA cloning, and generation of CRISPR-mediated knockout cells.\n\n• Contribute to project management, data analysis, and preparation of research publications.\n\n• Perform other related duties incidental to the scope of work described herein.\n\n Job Requirements \n\n• Bachelor’s or Master’s Degree in Sciences, Life Sciences, or a related discipline.\n\n• Prior hands-on laboratory experience, including basic molecular biology methods and mammalian cell culture.\n\n• Experience in mouse handling and in vivo experimentation is essential.\n\n• A motivated self-starter who is open-minded, energetic, and highly collaborative.\n\n• Ability to work effectively within an interdisciplinary team and diverse research environment.\n\n We regret that only shortlisted candidates will be notified. \n\n More Information \n\n Location: Outram Campus\n\n Organization: Duke-NUS Medical School\n\n Department : Office of Research\n\n Employee Referral Eligible: No\n\n Job requisition ID : 33538",
-  "posted": "2026-12-17",
-  "expiry": null,
-  "salary": null,
-  "employment_type": null,
-  "location": "DUKE-NUS MEDICAL SCHOOL, Outram Campus, SG",
-  "employer": "NUS",
-  "sector": "University",
-  "score": 18.5,
-  "focus": [
-   "Molecular biology",
-   "Cell biology"
-  ],
-  "hands_on": "Medium",
-  "immuno_terms": [],
-  "role_family": "Research Assistant / Technician",
-  "techniques": [
-   "Cell culture",
-   "Molecular cloning",
-   "CRISPR / gene editing",
-   "Animal work (in vivo)"
-  ],
-  "degree": "Bachelor",
-  "contract": "Not stated",
-  "min_years": null,
-  "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24",
-  "active": true,
-  "last_checked": "2026-12-24",
-  "salary_compare": {
-   "family": "Research Assistant / Technician",
-   "n": 31,
-   "p25": 3708,
-   "median": 4750,
-   "p75": 5000,
-   "min": 3000,
-   "max": 5500,
-   "label": "Not stated – typical range shown"
-  },
-  "pros": [
-   "Broad technique exposure: Cell culture, Molecular cloning, CRISPR / gene editing, Animal work (in vivo)",
-   "Open to Bachelor holders",
-   "Academic / institute setting: publications and training"
-  ],
-  "cons": [
-   "Salary is not stated in the post",
-   "Includes animal work (in vivo) – note if this matters to you"
   ]
  },
  {
@@ -3363,9 +3366,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -3384,64 +3387,6 @@
   ],
   "cons": [
    "Salary is not stated in the post"
-  ]
- },
- {
-  "id": "nus-60618744",
-  "source": "NUS Careers",
-  "title": "Research Assistant (OR/NBD/JN1)",
-  "url": "https://careers.nus.edu.sg/DukeNUS/job/DUKE-NUS-MEDICAL-SCHOOL-Research-Assistant-%28ORNBDJN1%29-Outr/60618744/",
-  "description": "Job Description \n\n The Signature Research Programme in Neuroscience and Behavioural Disorders (“NBD”) is focused on understanding the structure and function of the nervous system, and the neural mechanisms underlying human neurological, psychiatric and ophthalmological disorders.\n\nA Research Assistant position is available in the laboratory of Dr. Jun Nishiyama ( https://www.duke-nus.edu.sg/directory/detail/nishiyama-jun) . The lab investigates synaptic function and dysfunction in neuropsychiatric disorders including autism, schizophrenia, and Alzheimer’s disease, using cutting-edge molecular biology, genome-editing, optical, transcriptomic and behavioural approaches in mouse models. We are looking for a highly motivated candidate with specialised experience in either (a) bioinformatics analysis or (b) mouse behavioural experiments, and is passionate about the molecular basis of neuropsychiatric disorders.\n\nThe selected candidate will perform a variety of research activities within the overall scope of a research project under the supervision of the Principal Investigator or his designate, including but not limited to the following: \n\n(a) Bioinformatics analysis \n\n• Process bulk RNA-seq analysis of mouse brain tissue, from raw reads to differential expression and alternative splicing (e.g. STAR/Salmon, DESeq2, rMATS).\n\n• Process single-cell / single-nucleus RNA-seq analysis: clustering, cell-type annotation and cell-type-specific differential expression (Seurat/Scanpy).\n\n• Integrate with human genetic, imaging and behavioural data using reproducible workflows (e.g. Git, HPC).\n\n (b) Mouse behavioural experiments \n\n• Conduct behavioural test batteries for neuropsychiatric phenotypes (e.g. social interaction, prepulse inhibition, open field, novel object recognition, fear conditioning).\n\n• Perform stereotaxic AAV injection and, where relevant, fiber photometry recording.\n\n• Conduct automated tracking and analysis of behaviour (e.g. EthoVision, DeepLabCut) with blinded, randomised design.\n\nLab operations and administration \n\n• Assist with general upkeep of laboratory needs such as purchasing of items, tracking of inventory/consumables, maintaining databases, protocols and documentation.\n\n• Prepare reagents and supplies for the team.\n\n• Maintain housekeeping of the laboratory and waste disposal in accordance with guidelines.\n\nAnimal work (training will be provided) \n\n• Assist in the mouse colony maintenance such as breeding, plug checks, genotyping and etc.\n\n• Conduct animal-related experiments in compliance with institutional approvals and ethical requirements.\n\nWet-lab experiments and documentation \n\n• Assist with molecular/cell biology experiments such as PCR, cloning, western blotting, cell/neuronal culture, virus production, immunostaining and etc.\n\n• Conduct accurate monitoring, documenting and reporting of experimental results and/or research findings.\n\n• Perform other related duties incidental to the work described therein.\n\n Job Requirements \n\n• Bachelor’s or Master’s Degree in Biological Science, Neuroscience, Bioinformatics or a related field with minimum 1 year of research experience.\n\n• Have hands-on experience in either (a) RNA-seq and/or single-cell RNA-seq data analysis in R and/or Python (Linux/HPC environment), or (b) independently designing and conducting rodent behavioural experiments. \n\n• Prior experience in stereotaxic surgery, fiber photometry or pose estimation (e.g. DeepLabCut) would be an advantage.\n\n• Willingness to support molecular and cell biology experiments, animal-related research activities, and laboratory administration. Relevant training will be provided.\n\n• Possess strong interpersonal communications skills with excellent written, oral communication and computer skills.\n\n• Have strong attention to detail and a high level of accuracy.\n\n• A strong team player who is able to learn new techniques and work collaboratively in a team environment.\n\n To apply, please submit your CV and an optional brief cover letter describing your relevant experience and interest in the role. We regret that only shortlisted candidates will be notified.",
-  "posted": "2026-12-10",
-  "expiry": null,
-  "salary": null,
-  "employment_type": null,
-  "location": "DUKE-NUS MEDICAL SCHOOL, Outram Campus, SG",
-  "employer": "NUS",
-  "sector": "University",
-  "score": 18.5,
-  "focus": [
-   "Molecular biology",
-   "Cell biology"
-  ],
-  "hands_on": "High",
-  "immuno_terms": [],
-  "role_family": "Research Assistant / Technician",
-  "techniques": [
-   "PCR / qPCR",
-   "Molecular cloning",
-   "Western blot / protein",
-   "Sequencing / NGS",
-   "Microscopy / imaging",
-   "Animal work (in vivo)",
-   "Virology / BSL-2+"
-  ],
-  "degree": "Bachelor",
-  "contract": "Not stated",
-  "min_years": 1,
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
-  "active": true,
-  "last_checked": "2026-12-24",
-  "salary_compare": {
-   "family": "Research Assistant / Technician",
-   "n": 31,
-   "p25": 3708,
-   "median": 4750,
-   "p75": 5000,
-   "min": 3000,
-   "max": 5500,
-   "label": "Not stated – typical range shown"
-  },
-  "pros": [
-   "Strong hands-on wet-lab content",
-   "Broad technique exposure: PCR / qPCR, Molecular cloning, Western blot / protein, Sequencing / NGS",
-   "Open to Bachelor holders",
-   "Academic / institute setting: publications and training"
-  ],
-  "cons": [
-   "Salary is not stated in the post",
-   "Includes animal work (in vivo) – note if this matters to you"
   ]
  },
  {
@@ -3480,9 +3425,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -3539,9 +3484,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -3592,9 +3537,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Scientist",
    "n": 14,
@@ -3642,9 +3587,9 @@
   "contract": "Not stated",
   "min_years": 2,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -3659,6 +3604,118 @@
    "Strong hands-on wet-lab content",
    "Open to Bachelor holders",
    "Industry setting: often better pay progression"
+  ],
+  "cons": [
+   "Salary is not stated in the post",
+   "Includes animal work (in vivo) – note if this matters to you"
+  ]
+ },
+ {
+  "id": "nus-57330844",
+  "source": "NUS Careers",
+  "title": "Research Assistant (CVMD/DS)",
+  "url": "https://careers.nus.edu.sg/DukeNUS/job/DUKE-NUS-MEDICAL-SCHOOL-Research-Assistant-%28CVMDDS%29-Outr/57330844/",
+  "description": "Job Description \n\n The Programme in Cardiovascular and Metabolic Disorders (CVMD) is one of the Signature Research Programmes at Duke-NUS Medical School. Our overarching aim is to define the molecular mechanisms underlying human health and disease, and to discover new approaches to prevent, diagnose and treat cardiometabolic illnesses.\n\nThe selected candidate will join a dynamic, multidisciplinary team working on clinically relevant projects in cardiovascular and metabolic diseases in the laboratory of Prof David Silver. Prior experience in cardiovascular research is not required — candidates who have gained research experience in other disciplines are encouraged to apply. The successful candidate will have the opportunity to co-author publications on team projects. For more information, please visit: https://www.duke-nus.edu.sg/directory/detail/david-lawrence-silver \n\n Key Responsibilities \n\n The Research Assistant will perform a variety of research activities under the supervision of the Principal Investigator, including:\n\n• Perform and support all aspects of assigned research projects.\n\n• Animal handling (mouse) and related in vivo experiments.\n\n• Genotyping of mouse lines, tissue collection, and mammalian cell culture.\n\n• Execute molecular biology techniques including immunoblotting, DNA and RNA isolation, DNA cloning, and generation of CRISPR-mediated knockout cells.\n\n• Contribute to project management, data analysis, and preparation of research publications.\n\n• Perform other related duties incidental to the scope of work described herein.\n\n Job Requirements \n\n• Bachelor’s or Master’s Degree in Sciences, Life Sciences, or a related discipline.\n\n• Prior hands-on laboratory experience, including basic molecular biology methods and mammalian cell culture.\n\n• Experience in mouse handling and in vivo experimentation is essential.\n\n• A motivated self-starter who is open-minded, energetic, and highly collaborative.\n\n• Ability to work effectively within an interdisciplinary team and diverse research environment.\n\n We regret that only shortlisted candidates will be notified. \n\n More Information \n\n Location: Outram Campus\n\n Organization: Duke-NUS Medical School\n\n Department : Office of Research\n\n Employee Referral Eligible: No\n\n Job requisition ID : 33538",
+  "posted": "2026-12-17",
+  "expiry": null,
+  "salary": null,
+  "employment_type": null,
+  "location": "DUKE-NUS MEDICAL SCHOOL, Outram Campus, SG",
+  "employer": "NUS",
+  "sector": "University",
+  "score": 18.5,
+  "focus": [
+   "Molecular biology",
+   "Cell biology"
+  ],
+  "hands_on": "Medium",
+  "immuno_terms": [],
+  "role_family": "Research Assistant / Technician",
+  "techniques": [
+   "Cell culture",
+   "Molecular cloning",
+   "CRISPR / gene editing",
+   "Animal work (in vivo)"
+  ],
+  "degree": "Bachelor",
+  "contract": "Not stated",
+  "min_years": null,
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-25",
+  "active": true,
+  "last_checked": "2026-12-25",
+  "salary_compare": {
+   "family": "Research Assistant / Technician",
+   "n": 31,
+   "p25": 3708,
+   "median": 4750,
+   "p75": 5000,
+   "min": 3000,
+   "max": 5500,
+   "label": "Not stated – typical range shown"
+  },
+  "pros": [
+   "Broad technique exposure: Cell culture, Molecular cloning, CRISPR / gene editing, Animal work (in vivo)",
+   "Open to Bachelor holders",
+   "Academic / institute setting: publications and training"
+  ],
+  "cons": [
+   "Salary is not stated in the post",
+   "Includes animal work (in vivo) – note if this matters to you"
+  ]
+ },
+ {
+  "id": "nus-60618744",
+  "source": "NUS Careers",
+  "title": "Research Assistant (OR/NBD/JN1)",
+  "url": "https://careers.nus.edu.sg/DukeNUS/job/DUKE-NUS-MEDICAL-SCHOOL-Research-Assistant-%28ORNBDJN1%29-Outr/60618744/",
+  "description": "Job Description \n\n The Signature Research Programme in Neuroscience and Behavioural Disorders (“NBD”) is focused on understanding the structure and function of the nervous system, and the neural mechanisms underlying human neurological, psychiatric and ophthalmological disorders.\n\nA Research Assistant position is available in the laboratory of Dr. Jun Nishiyama ( https://www.duke-nus.edu.sg/directory/detail/nishiyama-jun) . The lab investigates synaptic function and dysfunction in neuropsychiatric disorders including autism, schizophrenia, and Alzheimer’s disease, using cutting-edge molecular biology, genome-editing, optical, transcriptomic and behavioural approaches in mouse models. We are looking for a highly motivated candidate with specialised experience in either (a) bioinformatics analysis or (b) mouse behavioural experiments, and is passionate about the molecular basis of neuropsychiatric disorders.\n\nThe selected candidate will perform a variety of research activities within the overall scope of a research project under the supervision of the Principal Investigator or his designate, including but not limited to the following: \n\n(a) Bioinformatics analysis \n\n• Process bulk RNA-seq analysis of mouse brain tissue, from raw reads to differential expression and alternative splicing (e.g. STAR/Salmon, DESeq2, rMATS).\n\n• Process single-cell / single-nucleus RNA-seq analysis: clustering, cell-type annotation and cell-type-specific differential expression (Seurat/Scanpy).\n\n• Integrate with human genetic, imaging and behavioural data using reproducible workflows (e.g. Git, HPC).\n\n (b) Mouse behavioural experiments \n\n• Conduct behavioural test batteries for neuropsychiatric phenotypes (e.g. social interaction, prepulse inhibition, open field, novel object recognition, fear conditioning).\n\n• Perform stereotaxic AAV injection and, where relevant, fiber photometry recording.\n\n• Conduct automated tracking and analysis of behaviour (e.g. EthoVision, DeepLabCut) with blinded, randomised design.\n\nLab operations and administration \n\n• Assist with general upkeep of laboratory needs such as purchasing of items, tracking of inventory/consumables, maintaining databases, protocols and documentation.\n\n• Prepare reagents and supplies for the team.\n\n• Maintain housekeeping of the laboratory and waste disposal in accordance with guidelines.\n\nAnimal work (training will be provided) \n\n• Assist in the mouse colony maintenance such as breeding, plug checks, genotyping and etc.\n\n• Conduct animal-related experiments in compliance with institutional approvals and ethical requirements.\n\nWet-lab experiments and documentation \n\n• Assist with molecular/cell biology experiments such as PCR, cloning, western blotting, cell/neuronal culture, virus production, immunostaining and etc.\n\n• Conduct accurate monitoring, documenting and reporting of experimental results and/or research findings.\n\n• Perform other related duties incidental to the work described therein.\n\n Job Requirements \n\n• Bachelor’s or Master’s Degree in Biological Science, Neuroscience, Bioinformatics or a related field with minimum 1 year of research experience.\n\n• Have hands-on experience in either (a) RNA-seq and/or single-cell RNA-seq data analysis in R and/or Python (Linux/HPC environment), or (b) independently designing and conducting rodent behavioural experiments. \n\n• Prior experience in stereotaxic surgery, fiber photometry or pose estimation (e.g. DeepLabCut) would be an advantage.\n\n• Willingness to support molecular and cell biology experiments, animal-related research activities, and laboratory administration. Relevant training will be provided.\n\n• Possess strong interpersonal communications skills with excellent written, oral communication and computer skills.\n\n• Have strong attention to detail and a high level of accuracy.\n\n• A strong team player who is able to learn new techniques and work collaboratively in a team environment.\n\n To apply, please submit your CV and an optional brief cover letter describing your relevant experience and interest in the role. We regret that only shortlisted candidates will be notified.",
+  "posted": "2026-12-10",
+  "expiry": null,
+  "salary": null,
+  "employment_type": null,
+  "location": "DUKE-NUS MEDICAL SCHOOL, Outram Campus, SG",
+  "employer": "NUS",
+  "sector": "University",
+  "score": 18.5,
+  "focus": [
+   "Molecular biology",
+   "Cell biology"
+  ],
+  "hands_on": "High",
+  "immuno_terms": [],
+  "role_family": "Research Assistant / Technician",
+  "techniques": [
+   "PCR / qPCR",
+   "Molecular cloning",
+   "Western blot / protein",
+   "Sequencing / NGS",
+   "Microscopy / imaging",
+   "Animal work (in vivo)",
+   "Virology / BSL-2+"
+  ],
+  "degree": "Bachelor",
+  "contract": "Not stated",
+  "min_years": 1,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-25",
+  "active": true,
+  "last_checked": "2026-12-25",
+  "salary_compare": {
+   "family": "Research Assistant / Technician",
+   "n": 31,
+   "p25": 3708,
+   "median": 4750,
+   "p75": 5000,
+   "min": 3000,
+   "max": 5500,
+   "label": "Not stated – typical range shown"
+  },
+  "pros": [
+   "Strong hands-on wet-lab content",
+   "Broad technique exposure: PCR / qPCR, Molecular cloning, Western blot / protein, Sequencing / NGS",
+   "Open to Bachelor holders",
+   "Academic / institute setting: publications and training"
   ],
   "cons": [
    "Salary is not stated in the post",
@@ -3698,9 +3755,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -3752,9 +3809,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -3805,9 +3862,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -3857,9 +3914,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Scientist",
    "n": 14,
@@ -3914,9 +3971,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -3972,9 +4029,9 @@
   "contract": "Contract",
   "min_years": 8,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Senior / Principal Scientist",
    "n": 8,
@@ -4015,7 +4072,7 @@
   "position_level": "Senior Executive",
   "min_years": 7,
   "applications": 2,
-  "views": 107,
+  "views": 110,
   "vacancies": 1,
   "skills": [
    "Liaising with cross functional teams",
@@ -4060,9 +4117,9 @@
   "degree": "Bachelor",
   "contract": "Full Time",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Other lab role",
    "n": 59,
@@ -4118,9 +4175,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -4157,8 +4214,8 @@
   "employment_type": "Contract",
   "position_level": "Professional",
   "min_years": 1,
-  "applications": 21,
-  "views": 362,
+  "applications": 22,
+  "views": 368,
   "vacancies": 2,
   "skills": [
    "Translational Research",
@@ -4196,9 +4253,9 @@
   "degree": "Masters",
   "contract": "Contract",
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -4238,7 +4295,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 10,
-  "views": 295,
+  "views": 304,
   "vacancies": 2,
   "skills": [
    "Biochemistry",
@@ -4274,9 +4331,9 @@
   "degree": "Masters",
   "contract": "Contract (1-year)",
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -4318,8 +4375,8 @@
   "employment_type": "Contract, Full Time",
   "position_level": "Junior Executive",
   "min_years": 1,
-  "applications": 36,
-  "views": 421,
+  "applications": 38,
+  "views": 445,
   "vacancies": 1,
   "skills": [
    "Analytical Chemistry",
@@ -4362,9 +4419,9 @@
   "degree": "Bachelor",
   "contract": "Contract, Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -4405,7 +4462,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 1,
   "applications": 46,
-  "views": 495,
+  "views": 502,
   "vacancies": 1,
   "skills": [
    "Genomics",
@@ -4446,9 +4503,9 @@
   "degree": "Bachelor",
   "contract": "Permanent",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -4467,6 +4524,111 @@
   ],
   "cons": [
    "Pay is about 21% below the median for Research Assistant / Technician posts"
+  ]
+ },
+ {
+  "id": "nus-57531044",
+  "source": "NUS Careers",
+  "title": "Research Associate (Biochemistry)",
+  "url": "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Research-Associate-%28Biochemistry%29-Kent/57531044/",
+  "description": "Job Description \n\n The National University of Singapore invites applications for a Research Associate in the lab of Assistant Prof. Vincenzo Sorrentino, part of the Department of Biochemistry and of the Healthy Longevity Translational Research Programme, Yong Loo Lin School of Medicine. The Dept. of Biochemistry and the Healthy Longevity TRP, with their vanguard integrative research programs, and state-of-the-art facilities to promote basic, clinical and transformative research, aim at leading the field of prevention, early detection and precise management of diseases at every stage of life. By bridging preclinical and clinical research, a major focus of our research is to develop interventions to delay ageing and chronic disease onset, to improve life quality. Appointments will be on a 1-year contract in the first instance, with the possibility of extension. \n\n Purpose of the post \nThe Research Associate (RA) will be responsible to, and work closely with, Assistant Prof. Vincenzo Sorrentino to provide support in research projects, lab management and procurement, operations and safety in Dr. Sorrentino’s laboratories. The RA is expected to facilitate team members’ onboarding and provide experimental support to the team.\n\n Main duties and responsibilities \nThe RA is expected to:\n1. Manage laboratory operation and management in relation to creation, review and revision of risk assessment and SOPs, materials’ inventory, procurement, post-procurement processing, equipment maintenance, asset management, safety trainings, housekeeping of safety tools in Prof Sorrentino’s laboratory;\n2. Provide administrative and experimental support to the projects, such as collaborating with other members of the research team, arranging materials transfers with collaborators, and keep track of ordering materials needed and arranging lab duties for the different members; in particular, activities would include experimental validation using molecular biology, cell culture, enzymatic and metabolic assays for potential drug candidates emerging from a bioinformatics PhD project in the team. Therefore the RA is expected to closely support the PhD student in carrying the needed experimental activities.\n3. Execute on other tasks including facilitating lab visits, audit/inspections as delegated by the PI;\n4. Maintain the highest standard of professional conduct and record keeping in accordance with policies and procedures\n\n Qualifications \n\n The applicant should:\n\n• Have a master's degree with good results in life sciences, biochemistry or related disciplines;\n\n• Be passionate about lab safety, operations and management, self-motivated, naturally take ownership of assignments, and proactively propose solutions to arising obstacles;\n\n• Be able to work independently and in a team, have an investigative nature, attention to detail;\n\n• Have knowledge of computer applications, e.g. MS office, PowerPoint, GraphPad;\n\n• Experiences in preclinical areas of research, e.g. cell/tissue culture, model organisms experimental design and execution (rodents, nematodes), and in particular in molecular biology, mitochondrial and enzymatic assays, would be of great advantage\n\n Remuneration will be commensurate with the candidate’s qualifications and experience. Informal enquiries are welcome and should be made to Prof. Vincenzo Sorrentino , at vsorrent@nus.edu.sg \n\n Formal application : Please submit your application of (1) letter of motivation describing the applicant’s relevant experience and interest in joining the lab; (2) full CV (up to two pages) including personal particulars, academic and employment history, complete list of publications/oral presentations, and contacts of 3 referees; (3) indication of current/expected salary , to this job portal.\n\n We regret that only shortlisted candidates will be notified.",
+  "posted": "2026-12-24",
+  "expiry": null,
+  "salary": null,
+  "employment_type": null,
+  "location": "YONG LOO LIN SCH OF MEDICINE, Kent Ridge Campus, SG",
+  "employer": "NUS",
+  "sector": "University",
+  "score": 17.0,
+  "focus": [
+   "Molecular biology",
+   "Cell biology"
+  ],
+  "hands_on": "Medium",
+  "immuno_terms": [],
+  "role_family": "Research Associate / Officer",
+  "techniques": [
+   "Cell culture",
+   "Animal work (in vivo)"
+  ],
+  "degree": "Masters",
+  "contract": "Contract (1-year)",
+  "min_years": null,
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
+  "active": true,
+  "last_checked": "2026-12-25",
+  "salary_compare": {
+   "family": "Research Associate / Officer",
+   "n": 17,
+   "p25": 4575,
+   "median": 4750,
+   "p75": 5250,
+   "min": 3250,
+   "max": 7000,
+   "label": "Not stated – typical range shown"
+  },
+  "pros": [
+   "Academic / institute setting: publications and training"
+  ],
+  "cons": [
+   "Salary is not stated in the post",
+   "Contract (1-year) – check renewal and grant funding",
+   "Asks for at least a Master's degree",
+   "Mentions PhD (preferred or alternative) – check the exact wording",
+   "Includes animal work (in vivo) – note if this matters to you"
+  ]
+ },
+ {
+  "id": "nus-16582044",
+  "source": "NUS Careers",
+  "title": "Research Associate (SGCC)",
+  "url": "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Research-Associate-%28SGCC%29-Kent/16582044/",
+  "description": "Job Description \n\n The Singapore Gastric Cancer Consortium (SGCC) is a translational research group comprising clinicians and scientists working in gastric cancer research. The group aims to solve important clinical questions to improve the care of gastric cancer patients, facilitated by close interaction between clinicians and scientists, and with synergism that enables biologic discoveries in the laboratory to be validated in the clinical setting.\n\n Our research theme, “Bringing Discoveries to Patients” was awarded the Open Fund - Large Collaborative Grant by the National Medical Research Council in 2019. This will spearhead key research projects which include molecular testing for gastric cancer prevention, personalized cancer therapy and treatment, characterization of gastric stem cells, and single cell analysis of gastric cancers.\n\n Duties\n\n• Work with Research Fellow/s in the conducting of clinical research projects\n\n• Processing and molecular analysis of patient blood and tissue samples\n\n• Perform lab-based molecular work according to strict methodologies\n\n• Optimizing and troubleshooting new experimental protocols\n\n• Keep meticulous records of experimental work\n\n• Coordinate laboratory operational activities through managing laboratory and sample inventories, establishing laboratory procedures and organization of laboratory consumables\n\n• Work with Laboratory Safety Lead to ensure laboratory safety and maintain safety documentation and procedures\n\n• Assist Research Manager in grant reports and organizing scientific meetings\n\n Skills\n\n• Meticulous and attention to detail\n\n• Proactive and able to work independently in a corporate as well as laboratory setting\n\n• Work collaboratively with other research groups\n\n• Critical thinking and systematic problem-solving skills\n\n• Strong written and oral communication skills\n\n• Keen interest in scientific literature, keeps up to date with relevant research publications\n\n• Experience in laboratory research and molecular biology techniques will be advantageous.\n\n• Well-organized and able to clearly summarize and present information and data obtained.\n\n Qualifications \n\n Master's in Life Sciences/ Biological Science/ Biomedical Science or related fields. Laboratory experience in molecular work (DNA/ RNA prep and protein assays, Next-Gen Sequencing, Pyrosequencing) and tissue culture preferred. Grant or report writing experience and experience of coordinating research projects also are valuable.\n\n We regret that only shortlisted candidates will be contacted.\n\n More Information \n\n Location: Kent Ridge Campus\n\n Organization: Yong Loo Lin School of Medicine\n\n Department : Medicine\n\n Employee Referral Eligible: No\n\n Job requisition ID : 21087",
+  "posted": "2026-12-24",
+  "expiry": null,
+  "salary": null,
+  "employment_type": null,
+  "location": "YONG LOO LIN SCH OF MEDICINE, Kent Ridge Campus, SG",
+  "employer": "NUS",
+  "sector": "University",
+  "score": 17.0,
+  "focus": [
+   "Molecular biology",
+   "Cell biology",
+   "Cancer biology"
+  ],
+  "hands_on": "Medium",
+  "immuno_terms": [],
+  "role_family": "Research Associate / Officer",
+  "techniques": [
+   "Cell culture",
+   "Sequencing / NGS",
+   "Organoids / stem cells"
+  ],
+  "degree": "Masters",
+  "contract": "Not stated",
+  "min_years": null,
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
+  "active": true,
+  "last_checked": "2026-12-25",
+  "salary_compare": {
+   "family": "Research Associate / Officer",
+   "n": 17,
+   "p25": 4575,
+   "median": 4750,
+   "p75": 5250,
+   "min": 3250,
+   "max": 7000,
+   "label": "Not stated – typical range shown"
+  },
+  "pros": [
+   "Academic / institute setting: publications and training"
+  ],
+  "cons": [
+   "Salary is not stated in the post",
+   "Asks for at least a Master's degree"
   ]
  },
  {
@@ -4509,7 +4671,7 @@
    }
   ],
   "applications": 6,
-  "views": 235,
+  "views": 240,
   "skills": [
    "Biochemistry",
    "Communication",
@@ -4524,9 +4686,9 @@
   ],
   "vacancies": 3,
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -4545,111 +4707,6 @@
   ],
   "cons": [
    "Contract – check renewal and grant funding",
-   "Includes animal work (in vivo) – note if this matters to you"
-  ]
- },
- {
-  "id": "nus-16582044",
-  "source": "NUS Careers",
-  "title": "Research Associate (SGCC)",
-  "url": "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Research-Associate-%28SGCC%29-Kent/16582044/",
-  "description": "Job Description \n\n The Singapore Gastric Cancer Consortium (SGCC) is a translational research group comprising clinicians and scientists working in gastric cancer research. The group aims to solve important clinical questions to improve the care of gastric cancer patients, facilitated by close interaction between clinicians and scientists, and with synergism that enables biologic discoveries in the laboratory to be validated in the clinical setting.\n\n Our research theme, “Bringing Discoveries to Patients” was awarded the Open Fund - Large Collaborative Grant by the National Medical Research Council in 2019. This will spearhead key research projects which include molecular testing for gastric cancer prevention, personalized cancer therapy and treatment, characterization of gastric stem cells, and single cell analysis of gastric cancers.\n\n Duties\n\n• Work with Research Fellow/s in the conducting of clinical research projects\n\n• Processing and molecular analysis of patient blood and tissue samples\n\n• Perform lab-based molecular work according to strict methodologies\n\n• Optimizing and troubleshooting new experimental protocols\n\n• Keep meticulous records of experimental work\n\n• Coordinate laboratory operational activities through managing laboratory and sample inventories, establishing laboratory procedures and organization of laboratory consumables\n\n• Work with Laboratory Safety Lead to ensure laboratory safety and maintain safety documentation and procedures\n\n• Assist Research Manager in grant reports and organizing scientific meetings\n\n Skills\n\n• Meticulous and attention to detail\n\n• Proactive and able to work independently in a corporate as well as laboratory setting\n\n• Work collaboratively with other research groups\n\n• Critical thinking and systematic problem-solving skills\n\n• Strong written and oral communication skills\n\n• Keen interest in scientific literature, keeps up to date with relevant research publications\n\n• Experience in laboratory research and molecular biology techniques will be advantageous.\n\n• Well-organized and able to clearly summarize and present information and data obtained.\n\n Qualifications \n\n Master's in Life Sciences/ Biological Science/ Biomedical Science or related fields. Laboratory experience in molecular work (DNA/ RNA prep and protein assays, Next-Gen Sequencing, Pyrosequencing) and tissue culture preferred. Grant or report writing experience and experience of coordinating research projects also are valuable.\n\n We regret that only shortlisted candidates will be contacted.\n\n More Information \n\n Location: Kent Ridge Campus\n\n Organization: Yong Loo Lin School of Medicine\n\n Department : Medicine\n\n Employee Referral Eligible: No\n\n Job requisition ID : 21087",
-  "posted": "2026-12-24",
-  "expiry": null,
-  "salary": null,
-  "employment_type": null,
-  "location": "YONG LOO LIN SCH OF MEDICINE, Kent Ridge Campus, SG",
-  "employer": "NUS",
-  "sector": "University",
-  "score": 17.0,
-  "focus": [
-   "Molecular biology",
-   "Cell biology",
-   "Cancer biology"
-  ],
-  "hands_on": "Medium",
-  "immuno_terms": [],
-  "role_family": "Research Associate / Officer",
-  "techniques": [
-   "Cell culture",
-   "Sequencing / NGS",
-   "Organoids / stem cells"
-  ],
-  "degree": "Masters",
-  "contract": "Not stated",
-  "min_years": null,
-  "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24",
-  "active": true,
-  "last_checked": "2026-12-24",
-  "salary_compare": {
-   "family": "Research Associate / Officer",
-   "n": 17,
-   "p25": 4575,
-   "median": 4750,
-   "p75": 5250,
-   "min": 3250,
-   "max": 7000,
-   "label": "Not stated – typical range shown"
-  },
-  "pros": [
-   "Academic / institute setting: publications and training"
-  ],
-  "cons": [
-   "Salary is not stated in the post",
-   "Asks for at least a Master's degree"
-  ]
- },
- {
-  "id": "nus-57531044",
-  "source": "NUS Careers",
-  "title": "Research Associate (Biochemistry)",
-  "url": "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Research-Associate-%28Biochemistry%29-Kent/57531044/",
-  "description": "Job Description \n\n The National University of Singapore invites applications for a Research Associate in the lab of Assistant Prof. Vincenzo Sorrentino, part of the Department of Biochemistry and of the Healthy Longevity Translational Research Programme, Yong Loo Lin School of Medicine. The Dept. of Biochemistry and the Healthy Longevity TRP, with their vanguard integrative research programs, and state-of-the-art facilities to promote basic, clinical and transformative research, aim at leading the field of prevention, early detection and precise management of diseases at every stage of life. By bridging preclinical and clinical research, a major focus of our research is to develop interventions to delay ageing and chronic disease onset, to improve life quality. Appointments will be on a 1-year contract in the first instance, with the possibility of extension. \n\n Purpose of the post \nThe Research Associate (RA) will be responsible to, and work closely with, Assistant Prof. Vincenzo Sorrentino to provide support in research projects, lab management and procurement, operations and safety in Dr. Sorrentino’s laboratories. The RA is expected to facilitate team members’ onboarding and provide experimental support to the team.\n\n Main duties and responsibilities \nThe RA is expected to:\n1. Manage laboratory operation and management in relation to creation, review and revision of risk assessment and SOPs, materials’ inventory, procurement, post-procurement processing, equipment maintenance, asset management, safety trainings, housekeeping of safety tools in Prof Sorrentino’s laboratory;\n2. Provide administrative and experimental support to the projects, such as collaborating with other members of the research team, arranging materials transfers with collaborators, and keep track of ordering materials needed and arranging lab duties for the different members; in particular, activities would include experimental validation using molecular biology, cell culture, enzymatic and metabolic assays for potential drug candidates emerging from a bioinformatics PhD project in the team. Therefore the RA is expected to closely support the PhD student in carrying the needed experimental activities.\n3. Execute on other tasks including facilitating lab visits, audit/inspections as delegated by the PI;\n4. Maintain the highest standard of professional conduct and record keeping in accordance with policies and procedures\n\n Qualifications \n\n The applicant should:\n\n• Have a master's degree with good results in life sciences, biochemistry or related disciplines;\n\n• Be passionate about lab safety, operations and management, self-motivated, naturally take ownership of assignments, and proactively propose solutions to arising obstacles;\n\n• Be able to work independently and in a team, have an investigative nature, attention to detail;\n\n• Have knowledge of computer applications, e.g. MS office, PowerPoint, GraphPad;\n\n• Experiences in preclinical areas of research, e.g. cell/tissue culture, model organisms experimental design and execution (rodents, nematodes), and in particular in molecular biology, mitochondrial and enzymatic assays, would be of great advantage\n\n Remuneration will be commensurate with the candidate’s qualifications and experience. Informal enquiries are welcome and should be made to Prof. Vincenzo Sorrentino , at vsorrent@nus.edu.sg \n\n Formal application : Please submit your application of (1) letter of motivation describing the applicant’s relevant experience and interest in joining the lab; (2) full CV (up to two pages) including personal particulars, academic and employment history, complete list of publications/oral presentations, and contacts of 3 referees; (3) indication of current/expected salary , to this job portal.\n\n We regret that only shortlisted candidates will be notified.",
-  "posted": "2026-12-24",
-  "expiry": null,
-  "salary": null,
-  "employment_type": null,
-  "location": "YONG LOO LIN SCH OF MEDICINE, Kent Ridge Campus, SG",
-  "employer": "NUS",
-  "sector": "University",
-  "score": 17.0,
-  "focus": [
-   "Molecular biology",
-   "Cell biology"
-  ],
-  "hands_on": "Medium",
-  "immuno_terms": [],
-  "role_family": "Research Associate / Officer",
-  "techniques": [
-   "Cell culture",
-   "Animal work (in vivo)"
-  ],
-  "degree": "Masters",
-  "contract": "Contract (1-year)",
-  "min_years": null,
-  "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24",
-  "active": true,
-  "last_checked": "2026-12-24",
-  "salary_compare": {
-   "family": "Research Associate / Officer",
-   "n": 17,
-   "p25": 4575,
-   "median": 4750,
-   "p75": 5250,
-   "min": 3250,
-   "max": 7000,
-   "label": "Not stated – typical range shown"
-  },
-  "pros": [
-   "Academic / institute setting: publications and training"
-  ],
-  "cons": [
-   "Salary is not stated in the post",
-   "Contract (1-year) – check renewal and grant funding",
-   "Asks for at least a Master's degree",
-   "Mentions PhD (preferred or alternative) – check the exact wording",
    "Includes animal work (in vivo) – note if this matters to you"
   ]
  },
@@ -4684,9 +4741,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -4740,9 +4797,9 @@
   "contract": "Not stated",
   "min_years": 3,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Other lab role",
    "n": 59,
@@ -4791,9 +4848,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -4842,9 +4899,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -4883,7 +4940,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 3,
-  "views": 111,
+  "views": 114,
   "vacancies": 2,
   "skills": [
    "Communication",
@@ -4917,9 +4974,9 @@
   "degree": "Bachelor",
   "contract": "Contract (1-year)",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -4961,7 +5018,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 30,
-  "views": 376,
+  "views": 381,
   "vacancies": 3,
   "skills": [
    "Literacy",
@@ -4998,9 +5055,9 @@
   "degree": "Bachelor",
   "contract": "Contract (1-year)",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -5041,7 +5098,7 @@
   "position_level": "Executive",
   "min_years": 0,
   "applications": 2,
-  "views": 35,
+  "views": 36,
   "vacancies": 1,
   "skills": [
    "Clinical Research Associate",
@@ -5082,9 +5139,9 @@
   "degree": "Not stated",
   "contract": "Contract",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -5123,7 +5180,7 @@
   "position_level": "Junior Executive",
   "min_years": 1,
   "applications": 37,
-  "views": 270,
+  "views": 279,
   "vacancies": 2,
   "skills": [
    "Standard Operating Procedures",
@@ -5164,9 +5221,9 @@
   "degree": "Bachelor",
   "contract": "Full Time",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -5204,7 +5261,7 @@
   "position_level": "Executive",
   "min_years": 1,
   "applications": 27,
-  "views": 341,
+  "views": 348,
   "vacancies": 1,
   "skills": [
    "Fish biology",
@@ -5248,9 +5305,9 @@
   "degree": "Bachelor",
   "contract": "Contract, Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -5291,7 +5348,7 @@
   "position_level": "Executive",
   "min_years": 1,
   "applications": 33,
-  "views": 389,
+  "views": 398,
   "vacancies": 1,
   "skills": [
    "Fish biology",
@@ -5333,9 +5390,9 @@
   "degree": "Bachelor",
   "contract": "Contract, Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -5374,8 +5431,8 @@
   "employment_type": "Contract, Full Time",
   "position_level": "Executive",
   "min_years": 2,
-  "applications": 82,
-  "views": 549,
+  "applications": 84,
+  "views": 559,
   "vacancies": 1,
   "skills": [
    "Molecular Diagnostics",
@@ -5415,9 +5472,9 @@
   "degree": "Bachelor",
   "contract": "Contract, Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -5457,7 +5514,7 @@
   "position_level": "Executive",
   "min_years": 1,
   "applications": 3,
-  "views": 142,
+  "views": 146,
   "vacancies": 1,
   "skills": [
    "Biochemistry",
@@ -5498,9 +5555,9 @@
   "degree": "Not stated",
   "contract": "Permanent",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -5539,7 +5596,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 9,
-  "views": 163,
+  "views": 174,
   "vacancies": 1,
   "skills": [
    "Leadership",
@@ -5580,9 +5637,9 @@
   "degree": "Masters",
   "contract": "Full Time",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Scientist",
    "n": 14,
@@ -5606,178 +5663,52 @@
   ]
  },
  {
-  "id": "mcf-97cfe090e60a360c3dacf5eaa778e344",
-  "source": "MyCareersFuture",
-  "title": "Cell Culture Engineer",
-  "url": "https://www.mycareersfuture.gov.sg/job/manufacturing/cell-culture-engineer-wuxi-xdc-singapore-97cfe090e60a360c3dacf5eaa778e344",
-  "api_url": "https://api.mycareersfuture.gov.sg/v2/jobs/97cfe090e60a360c3dacf5eaa778e344",
-  "description": "Purpose \n Support the production of quality products conforming to cGMP standards and compliance with regulatory and client requirements, by executing cell culture operations safely, aseptically, accurately and on schedule.\n Education \n Diploma or equivalent in Biomedical Science, Biotechnology, Chemical/Biomolecular Engineering, Pharmaceutical Science, Applied Chemistry, or related fields.\n Experience \n Fresh graduates are welcome to apply; no prior industry experience is required.\n Internship, final-year project, or lab experience in biopharmaceutical, pharmaceutical or life-science settings is an advantage.\n Experienced with mammalian cell culture, aseptic technique or biosafety cabinet work from coursework or course is a plus.\n Special knowledge \n 1）Basic awareness of cGMP, GDP and data integrity principles.\n 2）Foundational understanding of cell culture and upstream bioprocessing, such as cell expansion, bioreactor operation, media and buffer preparation and harvest.\n 3）Strong interest in antibody upstream manufacturing and single use technologies (SUT).\n Skills \n 1）Good attention to detail and a good quality mindset, with awareness of compliance and documentation requirements.\n 2）Good hands-on and operational skills to support routine manufacturing activities.\n 3）Demonstrates good communication and coordination skills, with willingness to ask questions and learn from senior colleagues.\n 4）Proficient in basic use of Microsoft Word, PowerPoint, and Excel.\n 5）Eager to learn, takes ownership of tasks, and follow procedures and operational plans\n Other requirements (e.g.: working time) \n 1）Ability to work shift schedules as required by operational needs.\n 2）Willingness and ability to support overtime (OT) when necessary.\n 3）Physically capable of safely handling and carrying loads of up to 10 kg.\n 4）No known allergies or medical restrictions that would prevent safe handling of chemical reagents in a manufacturing environment.\n JOB RESPONSIBILITY \n 1. Manufacturing Operations & Process Execution\n • Execute cell culture operations in compliance with SOP and MBR requirements, ensuring activities are completed as scheduled, and all records are completed accurately and timely.\n • Perform cell culture operations such as cell thawing, cell expansion, process equipment parameters setup, inoculation, feeding, in-process sampling and harvest activities.\n • Prepare media, feeds and buffers, and manage sample collection and sample handover.\n • Operate and monitor cell culture equipment, including incubation shaker, wave reactor, bioreactor and other single-use systems for cell culture, and escalate abnormal trends promptly.\n • Always maintain aseptic technique and record all activities accurately and in a timely manner, following good documentation practices (GDP).\n 2. Equipment Qualification & Facility Support\n • Participate in FAT (Factory Acceptance Testing), SAT (Site Acceptance Testing), and IOPQ (Installation, Operational, and Performance Qualification) activities.\n • Support workshop and facility maintenance to ensure production equipment and facilities operate as intended and meet operational requirements.\n 3. Quality Compliance & Documentation\n • Draft, review, and maintain SOPs and relevant process documentation according to leadership direction.\n • Support quality activities related to deviations, change control, audits, and other quality system processes as assigned.\n • Support internal and external audits and inspections, providing documentation and operational support as required.\n • Utilize and maintain records within electronic systems, including MasterControl, LIMS, MDH, OneBPM, and other applicable systems.\n 4. Team Support & Continuous Learning\n • Support smooth daily operations, including shift execution, handover, and task alignment with the team.\n • Represent the team in communication with internal and external stakeholders, ensuring alignment on operational and quality-related matters.\n • Support project production readiness, including participation in project scheduling activities.\n • Assist in drafting and reviewing solution lists and Bill of Materials (BOM) to ensure timely material and resource availability.\n 5. Other Responsibilities\n • Complete other ad-hoc or interim tasks assigned by leadership to support operational and business needs.",
-  "posted": "2026-11-24",
-  "original_posted": "2026-11-24",
-  "expiry": "2026-12-24",
-  "salary": {
-   "min": 3500,
-   "max": 6000,
-   "source": "stated on MyCareersFuture"
-  },
-  "employment_type": "Full Time",
-  "position_level": "Executive",
-  "min_years": 2,
-  "applications": 19,
-  "views": 274,
-  "vacancies": 1,
-  "skills": [
-   "Sampling",
-   "Factory Acceptance Testing",
-   "Coordination",
-   "hands-on skills",
-   "out-of-hours support",
-   "Cell Culture Techniques",
-   "Implementation of Compliance Requirements",
-   "shifts schedules",
-   "Equipment Qualification",
-   "Task Delegation",
-   "activity schedules",
-   "Microsoft Word",
-   "Sample Management",
-   "Scheduling",
-   "Aseptic Technique"
-  ],
-  "categories": [
-   "Manufacturing"
-  ],
-  "location": null,
-  "district": "Islandwide",
-  "employer": "Wuxi Xdc Singapore Private Limited",
-  "sector": "Industry",
+  "id": "nus-59307744",
+  "source": "NUS Careers",
+  "title": "Research Assistant (Dept of Biochemistry)",
+  "url": "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Research-Assistant-%28Dept-of-Biochemistry%29-Kent/59307744/",
+  "description": "Job Description \n\n The National University of Singapore invites applications for a Research Assistant/Associate position in the Department of Biochemistry, Yong Loo Lin School of Medicine. Our laboratory conducts interdisciplinary research at the interface of human genetics, functional genomics, molecular biology and cardiometabolic disease, with a particular interest in understanding the molecular mechanisms underlying obesity, dyslipidaemia, atherosclerosis and related metabolic disorders. We combine genetic and multi-omics approaches with cellular and animal models and high-throughput functional studies to identify and validate disease-relevant pathways and therapeutic targets.\n\n The successful candidate will join a dynamic research team and play a key role in supporting the day-to-day operation of the laboratory while also contributing to ongoing research projects. The appointment will be made on a contract basis in the first instance, with the possibility of extension subject to satisfactory performance and funding availability.\n\n Purpose of the post \n\n The Research Assistant/Associate will work closely with the Principal Investigator and other members of the research team to ensure the smooth and efficient operation of the laboratory. The successful candidate will be responsible for general laboratory management, including procurement, inventory management, equipment maintenance, laboratory safety and administrative coordination. Depending on experience and research needs, the candidate will also have opportunities to support and participate in ongoing research projects.\n\n Main duties and responsibilities \n\n The Research Assistant/Associate will be accountable to the Principal Investigator and will be expected to:\n\n• Oversee the day-to-day management and general operation of the laboratory;\n\n• Manage procurement of laboratory consumables, reagents and equipment, including quotations, ordering, deliveries and relevant documentation;\n\n• Maintain laboratory inventories and ensure adequate stocks of commonly used reagents, consumables and supplies;\n\n• Coordinate the maintenance, servicing, calibration and repair of laboratory equipment, including liaison with vendors and relevant university units;\n\n• Maintain laboratory documentation and support compliance with institutional laboratory safety, biosafety and administrative requirements, including laboratory access and onboarding of new staff and students.\n\n Qualifications \n\n The applicant should:\n\n (a) Have a Bachelor's degree or Master's degree in Biochemistry, Biomedical Sciences, Life Sciences, Molecular Biology or a related discipline;\n\n (b) Have prior laboratory research experience; experience in laboratory management, procurement, equipment maintenance or research administration would be advantageous;\n\n (c) Be highly organised, responsible and detail-oriented, with the ability to manage multiple tasks and priorities;\n\n (d) Be able to work independently while also functioning effectively as part of a research team;\n\n (e) Have good interpersonal and communication skills and be comfortable coordinating with researchers, administrative staff, vendors and service providers;\n\n (f) Be proficient in common computer applications, including Microsoft Office applications such as Word, Excel and PowerPoint;\n\n Candidates who are proactive, dependable and interested in contributing to both the scientific and operational aspects of an academic research laboratory are particularly encouraged to apply.\n\n Remuneration will be commensurate with the candidate’s qualifications and experience. Informal enquiries are welcome and should be made to Dr. Haojie Yu at bchhaoy@nus.edu.sg .\n\n Formal application: Please submit your application through the job portal, indicating your current and expected salary, together with a detailed CV including personal particulars, academic and employment history, and the full contact details of three (3) referees.\n\n We regret that only shortlisted candidates will be notified.",
+  "posted": "2026-12-22",
+  "expiry": null,
+  "salary": null,
+  "employment_type": null,
+  "location": "YONG LOO LIN SCH OF MEDICINE, Kent Ridge Campus, SG",
+  "employer": "NUS",
+  "sector": "University",
   "score": 15.5,
   "focus": [
-   "Immunology",
-   "Molecular biology",
-   "Cell biology",
-   "Bioprocess / GMP"
+   "Molecular biology"
   ],
-  "hands_on": "Medium",
-  "immuno_terms": [
-   "antibod",
-   "allerg"
-  ],
-  "role_family": "Other lab role",
-  "techniques": [
-   "Cell culture",
-   "Bioprocess / GMP"
-  ],
-  "degree": "Diploma",
-  "contract": "Full Time",
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "hands_on": "Low",
+  "immuno_terms": [],
+  "role_family": "Research Assistant / Technician",
+  "techniques": [],
+  "degree": "Bachelor",
+  "contract": "Contract",
+  "min_years": null,
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
-   "family": "Other lab role",
-   "n": 59,
-   "p25": 4000,
-   "median": 5000,
-   "p75": 6750,
-   "min": 2425,
-   "max": 18250,
-   "diff_pct": -5,
-   "label": "Around market"
+   "family": "Research Assistant / Technician",
+   "n": 31,
+   "p25": 3708,
+   "median": 4750,
+   "p75": 5000,
+   "min": 3000,
+   "max": 5500,
+   "label": "Not stated – typical range shown"
   },
   "pros": [
-   "Immunology focus",
-   "Permanent / full-time role",
-   "Open to Diploma holders",
-   "Industry setting: often better pay progression"
+   "Open to Bachelor holders",
+   "Academic / institute setting: publications and training"
   ],
-  "cons": []
- },
- {
-  "id": "mcf-350d2b854e708a1257eb264377bcdb13",
-  "source": "MyCareersFuture",
-  "title": "Drug Substance Technician (Purification/Bioconjugation)",
-  "url": "https://www.mycareersfuture.gov.sg/job/manufacturing/drug-substance-technician-wuxi-xdc-singapore-350d2b854e708a1257eb264377bcdb13",
-  "api_url": "https://api.mycareersfuture.gov.sg/v2/jobs/350d2b854e708a1257eb264377bcdb13",
-  "description": "Purpose \n Support the production of quality products conforming to cGMP standards and compliance with regulatory and client requirements\n\n Education background/ Experience \n Education\n\n• Diploma or equivalent in Biomedical Science, Biotechnology, Chemical/Biomolecular Engineering, Pharmaceutical Science, Applied Chemistry, or related fields.\n Experience\n\n• Fresh graduates are welcome to apply; no prior industry experience is required. Internship, final-year project, or lab experience in biopharmaceutical, pharmaceutical or life-science settings is an advantage.\n\n• Experienced with chromatography, filtration, aseptic technique or cell culture from coursework or course is a plus.\n Special knowledge \n 1）Basic awareness of cGMP, GDP and data integrity principles.\n 2）Foundational understanding of bioprocessing unit operations, such as chromatography, ultrafiltration / diafiltration (UF/DF) and buffer and solution preparation\n 3）Strong interest in antibody downstream and/or ADC (Antibody–Drug Conjugate) processes and/or CMO manufacturing environments.\n Skills \n 1）Good attention to detail and a good quality mindset, with awareness of compliance and documentation requirements.\n 2）Good hands-on and operational skills to support routine manufacturing activities.\n 3）Demonstrates good communication and coordination skills, with willingness to ask questions and learn from senior colleagues.\n 4）Proficient in basic use of Microsoft Word, PowerPoint, and Excel for documentation and reporting.\n 5）Eager to learn, take ownership of tasks, and follow procedures and operational plans.\n Other requirements (e.g.: working time) \n 1）Ability to work 12-hour shift schedules as required by operational needs.\n 2）Willingness and ability to support overtime (OT) when necessary.\n 3）Physically capable of safely handling and carrying loads of up to 10 kg.\n 4）No known allergies or medical restrictions that would prevent safe handling of chemical reagents in a manufacturing environment.\n\n JOB RESPONSIBILITY \n 1. Manufacturing Operations & Process Execution\n • Execute manufacturing operations in compliance with SOP and MBR requirements, ensuring activities are completed as scheduled, and all records are completed accurately and timely.\n • Perform buffer and solution preparation, drug conjugation reactions, purification (chromatography and UF/DF), weighing, sampling, and sample management activities.\n • Operate and support equipment related to conjugation and purification processes to ensure safe and efficient manufacturing operations.\n 2. Equipment Qualification & Facility Support\n • Participate in FAT (Factory Acceptance Testing), SAT (Site Acceptance Testing), and IOPQ (Installation, Operational, and Performance Qualification) activities.\n • Support workshop and facility maintenance to ensure production equipment and facilities operate as intended and meet operational requirements.\n 3. Quality Compliance & Documentation\n • Draft, review, and maintain SOPs and relevant process documentation according to leadership direction.\n • Support activities related to deviations, change control, audits, and other quality system processes as assigned.\n • Support internal and external audits and inspections, providing documentation and operational support as required.\n • Utilize and maintain records within electronic systems, including MasterControl, LIMS, MDH, OneBPM, and other applicable systems.\n 4. Team Support & Continuous Learning\n • Support smooth daily operations, including shift execution, handover, and task alignment with the team.\n • Represent the team in communication with internal and external stakeholders, ensuring alignment on operational and quality-related matters.\n • Support project production readiness, including participation in project scheduling activities.\n • Assist in drafting and reviewing solution lists and Bill of Materials (BOM) to ensure timely material and resource availability.\n 5. Other Responsibilities\n • Complete other ad-hoc or interim tasks assigned by leadership to support operational and business needs.",
-  "posted": "2026-11-24",
-  "original_posted": "2026-11-24",
-  "expiry": "2026-12-24",
-  "salary": {
-   "min": 3500,
-   "max": 6000,
-   "source": "stated on MyCareersFuture"
-  },
-  "employment_type": "Full Time",
-  "position_level": "Executive",
-  "min_years": 2,
-  "applications": 42,
-  "views": 358,
-  "vacancies": 3,
-  "skills": [
-   "Operational Requirements",
-   "Installations",
-   "Strong Attention To Detail",
-   "hands-on skills",
-   "Record Keeping",
-   "special skill",
-   "Cell Culture",
-   "Bioprocess",
-   "Purification",
-   "Preparation",
-   "Data Integrity",
-   "Equipment Qualification",
-   "Life Sciences",
-   "compliance documentation",
-   "Manufacturing Execution Systems"
-  ],
-  "categories": [
-   "Manufacturing"
-  ],
-  "location": null,
-  "district": "Islandwide",
-  "employer": "Wuxi Xdc Singapore Private Limited",
-  "sector": "Industry",
-  "score": 15.5,
-  "focus": [
-   "Immunology",
-   "Molecular biology",
-   "Cell biology",
-   "Bioprocess / GMP"
-  ],
-  "hands_on": "Medium",
-  "immuno_terms": [
-   "antibod",
-   "allerg"
-  ],
-  "role_family": "Other lab role",
-  "techniques": [
-   "Cell culture",
-   "Bioprocess / GMP"
-  ],
-  "degree": "Diploma",
-  "contract": "Full Time",
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
-  "active": true,
-  "last_checked": "2026-12-24",
-  "salary_compare": {
-   "family": "Other lab role",
-   "n": 59,
-   "p25": 4000,
-   "median": 5000,
-   "p75": 6750,
-   "min": 2425,
-   "max": 18250,
-   "diff_pct": -5,
-   "label": "Around market"
-  },
-  "pros": [
-   "Immunology focus",
-   "Permanent / full-time role",
-   "Open to Diploma holders",
-   "Industry setting: often better pay progression"
-  ],
-  "cons": []
+  "cons": [
+   "Salary is not stated in the post",
+   "Little hands-on lab work is mentioned",
+   "Contract – check renewal and grant funding"
+  ]
  },
  {
   "id": "nus-62260644",
@@ -5806,9 +5737,9 @@
   "contract": "Contract (1-year)",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -5828,54 +5759,6 @@
    "Salary is not stated in the post",
    "Little hands-on lab work is mentioned",
    "Contract (1-year) – check renewal and grant funding"
-  ]
- },
- {
-  "id": "nus-59307744",
-  "source": "NUS Careers",
-  "title": "Research Assistant (Dept of Biochemistry)",
-  "url": "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Research-Assistant-%28Dept-of-Biochemistry%29-Kent/59307744/",
-  "description": "Job Description \n\n The National University of Singapore invites applications for a Research Assistant/Associate position in the Department of Biochemistry, Yong Loo Lin School of Medicine. Our laboratory conducts interdisciplinary research at the interface of human genetics, functional genomics, molecular biology and cardiometabolic disease, with a particular interest in understanding the molecular mechanisms underlying obesity, dyslipidaemia, atherosclerosis and related metabolic disorders. We combine genetic and multi-omics approaches with cellular and animal models and high-throughput functional studies to identify and validate disease-relevant pathways and therapeutic targets.\n\n The successful candidate will join a dynamic research team and play a key role in supporting the day-to-day operation of the laboratory while also contributing to ongoing research projects. The appointment will be made on a contract basis in the first instance, with the possibility of extension subject to satisfactory performance and funding availability.\n\n Purpose of the post \n\n The Research Assistant/Associate will work closely with the Principal Investigator and other members of the research team to ensure the smooth and efficient operation of the laboratory. The successful candidate will be responsible for general laboratory management, including procurement, inventory management, equipment maintenance, laboratory safety and administrative coordination. Depending on experience and research needs, the candidate will also have opportunities to support and participate in ongoing research projects.\n\n Main duties and responsibilities \n\n The Research Assistant/Associate will be accountable to the Principal Investigator and will be expected to:\n\n• Oversee the day-to-day management and general operation of the laboratory;\n\n• Manage procurement of laboratory consumables, reagents and equipment, including quotations, ordering, deliveries and relevant documentation;\n\n• Maintain laboratory inventories and ensure adequate stocks of commonly used reagents, consumables and supplies;\n\n• Coordinate the maintenance, servicing, calibration and repair of laboratory equipment, including liaison with vendors and relevant university units;\n\n• Maintain laboratory documentation and support compliance with institutional laboratory safety, biosafety and administrative requirements, including laboratory access and onboarding of new staff and students.\n\n Qualifications \n\n The applicant should:\n\n (a) Have a Bachelor's degree or Master's degree in Biochemistry, Biomedical Sciences, Life Sciences, Molecular Biology or a related discipline;\n\n (b) Have prior laboratory research experience; experience in laboratory management, procurement, equipment maintenance or research administration would be advantageous;\n\n (c) Be highly organised, responsible and detail-oriented, with the ability to manage multiple tasks and priorities;\n\n (d) Be able to work independently while also functioning effectively as part of a research team;\n\n (e) Have good interpersonal and communication skills and be comfortable coordinating with researchers, administrative staff, vendors and service providers;\n\n (f) Be proficient in common computer applications, including Microsoft Office applications such as Word, Excel and PowerPoint;\n\n Candidates who are proactive, dependable and interested in contributing to both the scientific and operational aspects of an academic research laboratory are particularly encouraged to apply.\n\n Remuneration will be commensurate with the candidate’s qualifications and experience. Informal enquiries are welcome and should be made to Dr. Haojie Yu at bchhaoy@nus.edu.sg .\n\n Formal application: Please submit your application through the job portal, indicating your current and expected salary, together with a detailed CV including personal particulars, academic and employment history, and the full contact details of three (3) referees.\n\n We regret that only shortlisted candidates will be notified.",
-  "posted": "2026-12-22",
-  "expiry": null,
-  "salary": null,
-  "employment_type": null,
-  "location": "YONG LOO LIN SCH OF MEDICINE, Kent Ridge Campus, SG",
-  "employer": "NUS",
-  "sector": "University",
-  "score": 15.5,
-  "focus": [
-   "Molecular biology"
-  ],
-  "hands_on": "Low",
-  "immuno_terms": [],
-  "role_family": "Research Assistant / Technician",
-  "techniques": [],
-  "degree": "Bachelor",
-  "contract": "Contract",
-  "min_years": null,
-  "first_seen": "2026-12-22",
-  "last_seen": "2026-12-24",
-  "active": true,
-  "last_checked": "2026-12-24",
-  "salary_compare": {
-   "family": "Research Assistant / Technician",
-   "n": 31,
-   "p25": 3708,
-   "median": 4750,
-   "p75": 5000,
-   "min": 3000,
-   "max": 5500,
-   "label": "Not stated – typical range shown"
-  },
-  "pros": [
-   "Open to Bachelor holders",
-   "Academic / institute setting: publications and training"
-  ],
-  "cons": [
-   "Salary is not stated in the post",
-   "Little hands-on lab work is mentioned",
-   "Contract – check renewal and grant funding"
   ]
  },
  {
@@ -5908,9 +5791,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -5963,9 +5846,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -6015,9 +5898,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -6069,9 +5952,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -6121,9 +6004,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -6172,9 +6055,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -6212,7 +6095,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 151,
-  "views": 919,
+  "views": 922,
   "vacancies": 2,
   "skills": [
    "Release Testing",
@@ -6254,9 +6137,9 @@
   "degree": "Diploma",
   "contract": "Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -6296,7 +6179,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 153,
-  "views": 1005,
+  "views": 1008,
   "vacancies": 2,
   "skills": [
    "Release Testing",
@@ -6338,9 +6221,9 @@
   "degree": "Diploma",
   "contract": "Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -6388,9 +6271,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -6436,9 +6319,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -6485,9 +6368,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -6525,7 +6408,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 1,
-  "views": 84,
+  "views": 87,
   "vacancies": 1,
   "skills": [
    "Scientific Writing and Communication",
@@ -6566,9 +6449,9 @@
   "degree": "Masters",
   "contract": "Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Other lab role",
    "n": 59,
@@ -6650,9 +6533,9 @@
   "degree": "Diploma",
   "contract": "Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Other lab role",
    "n": 59,
@@ -6713,7 +6596,7 @@
    }
   ],
   "applications": 39,
-  "views": 477,
+  "views": 481,
   "skills": [
    "Cancer Research",
    "Informed Consent",
@@ -6733,9 +6616,9 @@
   ],
   "vacancies": 2,
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -6813,9 +6696,9 @@
   "degree": "Bachelor",
   "contract": "Contract, Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -6864,9 +6747,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -6905,7 +6788,7 @@
   "position_level": "Senior Executive",
   "min_years": 5,
   "applications": 4,
-  "views": 149,
+  "views": 151,
   "vacancies": 2,
   "skills": [
    "Enquiries From Patients",
@@ -6942,9 +6825,9 @@
   "degree": "Not stated",
   "contract": "Permanent, Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -6987,7 +6870,7 @@
   "position_level": "Executive",
   "min_years": 1,
   "applications": 120,
-  "views": 946,
+  "views": 948,
   "vacancies": 2,
   "skills": [
    "Enquiries From Patients",
@@ -7024,9 +6907,9 @@
   "degree": "Diploma",
   "contract": "Permanent, Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -7068,7 +6951,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 0,
   "applications": 7,
-  "views": 164,
+  "views": 167,
   "vacancies": 10,
   "skills": [
    "Biochemistry",
@@ -7109,9 +6992,9 @@
   "degree": "Bachelor",
   "contract": "Contract, Permanent",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -7152,7 +7035,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 3,
-  "views": 126,
+  "views": 128,
   "vacancies": 2,
   "skills": [
    "Deep Learning",
@@ -7187,9 +7070,9 @@
   "degree": "Bachelor",
   "contract": "Contract",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -7231,7 +7114,7 @@
   "position_level": "Junior Executive",
   "min_years": 1,
   "applications": 123,
-  "views": 918,
+  "views": 924,
   "vacancies": 1,
   "skills": [
    "Environmental Monitoring",
@@ -7272,9 +7155,9 @@
   "degree": "Not stated",
   "contract": "Permanent, Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -7313,7 +7196,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 0,
   "applications": 40,
-  "views": 424,
+  "views": 434,
   "vacancies": 1,
   "skills": [
    "Manufacturing Operations Management",
@@ -7356,9 +7239,9 @@
   "degree": "Diploma",
   "contract": "Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Other lab role",
    "n": 59,
@@ -7377,176 +7260,6 @@
    "Industry setting: often better pay progression"
   ],
   "cons": [
-   "Little hands-on lab work is mentioned"
-  ]
- },
- {
-  "id": "mcf-ce2c16b82c041109af6d1624c348e904",
-  "source": "MyCareersFuture",
-  "title": "Manufacturing Engineer (Drug Substance, Purification/Bioconjugation)",
-  "url": "https://www.mycareersfuture.gov.sg/job/manufacturing/manufacturing-engineer-wuxi-xdc-singapore-ce2c16b82c041109af6d1624c348e904",
-  "api_url": "https://api.mycareersfuture.gov.sg/v2/jobs/ce2c16b82c041109af6d1624c348e904",
-  "description": "Company Overview \n\n• WuXi XDC Cayman Inc. (“WuXi XDC”, stock code: 2268.HK) is a global CRDMO specializing in antibody drug conjugates (ADC) and bioconjugates. It offers end-to-end research, development, and manufacturing services, accelerating ADC projects to IND filing in 15 months or less.\n Job Summary \n Perform bioconjugation and downstream protein purification manufacturing operations to support biopharmaceutical production in compliance with GMP and regulatory standards.\n Responsibilities \n\n• Perform bioconjugation reactions and purify antibody intermediates and conjugated drug substances to meet quality standards\n\n• Operate chromatography systems and other downstream processing equipment including ultrafiltration/diafiltration, viral inactivation, nanofiltration, and filtration to support manufacturing processes\n\n• Prepare and maintain accurate manufacturing documentation such as batch records, SOPs, protocols, reports, and validation documents to ensure compliance\n\n• Monitor manufacturing process parameters and performance trends in real time to identify and resolve deviations or anomalies\n\n• Investigate and communicate operational issues during manufacturing activities and support timely resolution\n\n• Execute manufacturing operations in accordance with SOPs, GMP, safety, and regulatory requirements\n\n• Participate in shift operations and adapt to operational demands including overtime, weekend work, or temporary assignments\n\n• Support continuous improvement initiatives to enhance operational efficiency, compliance, and productivity\n\n• Comply with cleanroom protocols and wear required personal protective equipment (PPE) during manufacturing activities\n\n• Perform other duties and projects as assigned by management\n Preferred competencies and qualifications \n\n• Diploma or Bachelor's degree in Biotechnology, Biology, Biochemistry, Chemical Engineering, Pharmaceutical Engineering, Life Sciences, or related discipline\n\n• Experience of at least 2 years in protein purification, bioconjugation, biologics manufacturing, or related biopharmaceutical operations\n\n• Hands-on experience with downstream processing technologies such as chromatography, ultrafiltration/diafiltration (UF/DF), viral inactivation, and filtration\n\n• Familiarity with GMP requirements and manufacturing documentation practices in regulated pharmaceutical or biopharmaceutical environments\n\n• Demonstrated skills in execution, planning, problem-solving, and organization applied to manufacturing operations\n\n• Effective communication, teamwork, and interpersonal skills to collaborate within cross-functional teams\n\n• Strong attention to detail and commitment to quality, compliance, and safety standards\n\n• Positive work attitude, willingness to learn, and adaptability to changing business needs\n\n• Ability to work effectively in a GMP cleanroom environment while adhering to PPE requirements\n\n• Willingness to work shifts and support operational demands including overtime and weekend work",
-  "posted": "2026-11-24",
-  "original_posted": "2026-11-24",
-  "expiry": "2026-12-24",
-  "salary": {
-   "min": 4000,
-   "max": 6500,
-   "source": "stated on MyCareersFuture"
-  },
-  "employment_type": "Full Time",
-  "position_level": "Executive",
-  "min_years": 2,
-  "applications": 23,
-  "views": 261,
-  "vacancies": 2,
-  "skills": [
-   "Manufacturing Operations Management",
-   "Standard Operating Procedures",
-   "Compliance Procedures",
-   "Manufacturing Engineering",
-   "Deviations",
-   "Bioconjugation",
-   "Continuous Improvement Management",
-   "Ultrafiltration",
-   "GMP",
-   "Safety",
-   "Chromatography Equipment Operation and Control",
-   "Resolve Technical and Operational Issues",
-   "shifts schedules",
-   "Protocol",
-   "Compliance Issues"
-  ],
-  "categories": [
-   "Manufacturing"
-  ],
-  "location": null,
-  "district": "Islandwide",
-  "employer": "Wuxi Xdc Singapore Private Limited",
-  "sector": "Industry",
-  "score": 13.5,
-  "focus": [
-   "Immunology",
-   "Bioprocess / GMP"
-  ],
-  "hands_on": "Low",
-  "immuno_terms": [
-   "antibod"
-  ],
-  "role_family": "Other lab role",
-  "techniques": [
-   "Western blot / protein",
-   "Bioprocess / GMP"
-  ],
-  "degree": "Diploma",
-  "contract": "Full Time",
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
-  "active": true,
-  "last_checked": "2026-12-24",
-  "salary_compare": {
-   "family": "Other lab role",
-   "n": 59,
-   "p25": 4000,
-   "median": 5000,
-   "p75": 6750,
-   "min": 2425,
-   "max": 18250,
-   "diff_pct": 5,
-   "label": "Around market"
-  },
-  "pros": [
-   "Immunology focus",
-   "Permanent / full-time role",
-   "Open to Diploma holders",
-   "Industry setting: often better pay progression"
-  ],
-  "cons": [
-   "Little hands-on lab work is mentioned"
-  ]
- },
- {
-  "id": "mcf-6472602579585ac97ceddfe017722e75",
-  "source": "MyCareersFuture",
-  "title": "Senior Clinic Executive",
-  "url": "https://www.mycareersfuture.gov.sg/job/healthcare/senior-clinic-executive-mydoctorhq-6472602579585ac97ceddfe017722e75",
-  "api_url": "https://api.mycareersfuture.gov.sg/v2/jobs/6472602579585ac97ceddfe017722e75",
-  "description": "Senior Clinic Executive \n Company: MyDoctor@HQ Pte. Ltd.\n Job Summary \n We are seeking a responsible, experienced and service-oriented Senior Clinic Executive to support the daily operations of our GP clinics.\n The successful candidate will be responsible for clinical and administrative support, patient service delivery, inventory management, healthcare claims administration and operational coordination. The role also involves undertaking relief Clinic Coordinator responsibilities to ensure operational continuity in the absence of the designated Clinic Coordinator.\n Key Duties and Responsibilities \n 1. Clinical Support and Patient Care \n Assist doctors during consultations, clinical examinations and medical procedures where required.\n Prepare and dispense medications accurately in accordance with doctors' instructions, including verification of patients' medication allergies.\n Handle laboratory specimens and patient medical reports accurately and responsibly.\n Track and follow up on patients' laboratory results and medical reports.\n Coordinate patient appointments, including Healthier SG (HSG), Screen for Life (SFL) and general medical consultations.\n Maintain a clean, organised and safe clinical environment.\n Ensure compliance with established clinical protocols and standard operating procedures (SOPs).\n 2. Patient Services and Administrative Management \n Deliver excellent customer service to patients and visitors.\n Attend to telephone calls, email enquiries and patient requests promptly and professionally.\n Manage and resolve frontline patient complaints, escalating matters where necessary.\n Ensure accurate and timely patient registration, billing and payment collection.\n Reconcile daily payment collections against records in the clinic management system.\n Maintain accurate patient records, administrative data and proper documentation.\n Ensure patient confidentiality and appropriate handling of medical information.\n 3. Healthcare Claims and Administration \n Ensure timely and accurate daily submission of Third-Party Administrator (TPA) and MHCP claims.\n Monitor changes in claimable charges and reimbursement rates, and communicate relevant updates to the doctor in charge.\n Liaise with government agencies, corporate clients and insurance providers on claims and payment-related matters.\n Monitor and follow up on outstanding patient invoices and payments.\n Maintain proper documentation and records of supplier invoices.\n 4. Inventory Management and Stock Accountability \n Oversee the management of clinic inventory, including medications, vaccines, medical consumables and general supplies.\n Monitor inventory levels and coordinate timely stock replenishment to ensure uninterrupted clinic operations.\n Maintain sufficient inventory and consumables in accordance with the company's minimum stockholding requirements.\n Monitor medication and vaccine expiry dates and facilitate appropriate stock rotation to minimise wastage.\n Conduct quarterly stocktakes to ensure inventory accuracy and accountability.\n Maintain accurate inventory records and identify stock discrepancies, shortages and potential wastage.\n Ensure compliance with the company's inventory management policies and procedures.\n 5. Clinic Operations and Manpower Coordination \n Undertake relief Clinic Coordinator responsibilities when the designated Clinic Coordinator is unavailable.\n Coordinate daily clinic operations to ensure efficient workflow and continuity of patient services.\n Assist management in preparing and coordinating work rosters for clinical staff and doctors.\n Arrange appropriate manpower coverage in the event of staff shortages or unexpected absences.\n Provide operational guidance and support to clinic personnel.\n Liaise with HQ management on operational matters and escalate issues requiring management intervention.\n Support the implementation of company policies, operational procedures and service standards.\n 6. Regulatory Compliance and Professional Standards \n Maintain compliance with applicable healthcare legislation, regulatory requirements and government directives.\n Adhere to the company's clinical and operational SOPs.\n Maintain high standards of professionalism, integrity and accountability.\n Work collaboratively with doctors, clinic personnel and HQ management to achieve operational objectives.\n Perform other duties and responsibilities as assigned by management.\n Job Requirements \n Relevant 3 years of working experience in a GP clinic or healthcare environment.\n Familiarity with clinic management systems, medication dispensing and healthcare claims administration.\n Experience in inventory management and stock control.\n Good organisational, interpersonal and communication skills.\n Strong attention to detail and a high level of accountability.\n Ability to multitask and work independently in a fast-paced clinical environment.\n Ability to coordinate manpower arrangements and provide operational guidance to clinic personnel.\n Prior experience in clinic coordination or supervisory responsibilities would be advantageous.",
-  "posted": "2026-12-10",
-  "original_posted": "2026-12-10",
-  "expiry": "2026-12-24",
-  "salary": {
-   "min": 3500,
-   "max": 3700,
-   "source": "stated on MyCareersFuture"
-  },
-  "employment_type": "Full Time",
-  "position_level": "Senior Executive",
-  "min_years": 3,
-  "applications": 18,
-  "views": 166,
-  "vacancies": 1,
-  "skills": [
-   "Clinical Management",
-   "Allocate Responsibilities",
-   "Claims Management",
-   "vaccine administration",
-   "Clinics",
-   "Inventory Handling",
-   "Job Descriptions",
-   "Clinical Support",
-   "Maintenance of Inventory",
-   "prescription medicines",
-   "Continuity of Patient Care",
-   "Inventory Management",
-   "company website",
-   "Vaccines",
-   "Inventory Analysis"
-  ],
-  "categories": [
-   "Healthcare / Pharmaceutical"
-  ],
-  "location": null,
-  "district": "Islandwide",
-  "employer": "Mydoctor@Hq Pte. Ltd.",
-  "sector": "Industry",
-  "score": 13.5,
-  "focus": [
-   "Immunology"
-  ],
-  "hands_on": "Low",
-  "immuno_terms": [
-   "vaccine",
-   "mhc",
-   "allerg"
-  ],
-  "role_family": "Other lab role",
-  "techniques": [],
-  "degree": "Not stated",
-  "contract": "Full Time",
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
-  "active": true,
-  "last_checked": "2026-12-24",
-  "salary_compare": {
-   "family": "Other lab role",
-   "n": 59,
-   "p25": 4000,
-   "median": 5000,
-   "p75": 6750,
-   "min": 2425,
-   "max": 18250,
-   "diff_pct": -28,
-   "label": "Below market"
-  },
-  "pros": [
-   "Immunology focus",
-   "Permanent / full-time role",
-   "Industry setting: often better pay progression"
-  ],
-  "cons": [
-   "Pay is about 28% below the median for Other lab role posts",
    "Little hands-on lab work is mentioned"
   ]
  },
@@ -7578,9 +7291,9 @@
   "contract": "Not stated",
   "min_years": 2,
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -7632,9 +7345,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Lab / Research Manager",
    "n": 6,
@@ -7672,7 +7385,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 0,
-  "views": 6,
+  "views": 11,
   "vacancies": 1,
   "skills": [
    "Biochemistry",
@@ -7714,9 +7427,9 @@
   "degree": "Bachelor",
   "contract": "Full Time",
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Other lab role",
    "n": 59,
@@ -7797,9 +7510,9 @@
   "degree": "Diploma",
   "contract": "Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Other lab role",
    "n": 59,
@@ -7840,7 +7553,7 @@
   "position_level": "Senior Executive",
   "min_years": 5,
   "applications": 13,
-  "views": 224,
+  "views": 227,
   "vacancies": 1,
   "skills": [
    "Applications",
@@ -7876,9 +7589,9 @@
   "degree": "Bachelor",
   "contract": "Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Scientist",
    "n": 14,
@@ -7902,91 +7615,6 @@
   ]
  },
  {
-  "id": "mcf-9dd60455329ad8c88795db7c12776095",
-  "source": "MyCareersFuture",
-  "title": "Research Officer",
-  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-officer-cytomed-therapeutics-9dd60455329ad8c88795db7c12776095",
-  "api_url": "https://api.mycareersfuture.gov.sg/v2/jobs/9dd60455329ad8c88795db7c12776095",
-  "description": "Role Description \n This is afull-time on-site role for a Research Officer atCytoMed Therapeutics Limited in Singapore. The Research Officer will beinvolved mainly in the research of iPSCs as well as other ongoing projects. He/ She will assist the lead investigators in the execution of the project.\n Job Duties & Responsibilities: \n · Conduct wet-lab experiments,including mammalian cell culture, flow cytometry, etc.\n · Assist in process developmentfor manufacturing\n · Keep accurate and completerecords as per GMP requirements\n · Laboratory maintenance: assistin organization and upkeep of laboratory supplies, care and maintenance oflaboratory equipment\n · Take on administrative roleswhere necessary, such as procurement of lab supplies, lab safety oversight\n · Liaising with vendors forconsumable purchase\n · Assist in all other tasksassigned from time to time",
-  "posted": "2026-11-24",
-  "original_posted": "2026-10-22",
-  "expiry": "2026-12-24",
-  "salary": {
-   "min": 3000,
-   "max": 4000,
-   "source": "stated on MyCareersFuture"
-  },
-  "employment_type": "Full Time",
-  "position_level": "Fresh/entry level",
-  "min_years": 0,
-  "applications": 125,
-  "views": 995,
-  "vacancies": 1,
-  "skills": [
-   "GMP Environment",
-   "Allocate Tasks",
-   "Process Manufacturing",
-   "Biology",
-   "Equipment Maintenance",
-   "Flow Cytometry",
-   "Molecular Biology",
-   "Mammalian Cell Culture",
-   "Life Sciences",
-   "Lab Equipment"
-  ],
-  "categories": [
-   "Sciences / Laboratory / R&D"
-  ],
-  "location": "ONE COMMONWEALTH, COMMONWEALTH LANE",
-  "district": "D03 Queenstown, Bukit Merah, Tiong Bahru",
-  "employer": "Cytomed Therapeutics Limited",
-  "sector": "Industry",
-  "score": 13.0,
-  "focus": [
-   "Immunology",
-   "Cell biology",
-   "Bioprocess / GMP"
-  ],
-  "hands_on": "Medium",
-  "immuno_terms": [
-   "flow cytometr"
-  ],
-  "role_family": "Research Associate / Officer",
-  "techniques": [
-   "Flow cytometry",
-   "Cell culture",
-   "Organoids / stem cells",
-   "Bioprocess / GMP"
-  ],
-  "degree": "Not stated",
-  "contract": "Full Time",
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
-  "active": true,
-  "last_checked": "2026-12-24",
-  "salary_compare": {
-   "family": "Research Associate / Officer",
-   "n": 17,
-   "p25": 4575,
-   "median": 4750,
-   "p75": 5250,
-   "min": 3250,
-   "max": 7000,
-   "diff_pct": -26,
-   "label": "Below market"
-  },
-  "pros": [
-   "Immunology focus",
-   "Broad technique exposure: Flow cytometry, Cell culture, Organoids / stem cells, Bioprocess / GMP",
-   "Permanent / full-time role",
-   "Industry setting: often better pay progression"
-  ],
-  "cons": [
-   "Pay is about 26% below the median for Research Associate / Officer posts",
-   "High competition: 125 applications already"
-  ]
- },
- {
   "id": "mcf-20735fd6ac7738bd44a5f8276fe48197",
   "source": "MyCareersFuture",
   "title": "Process Development Associate",
@@ -8005,7 +7633,7 @@
   "position_level": "Non-executive",
   "min_years": 1,
   "applications": 11,
-  "views": 401,
+  "views": 402,
   "vacancies": 2,
   "skills": [
    "Communication",
@@ -8042,9 +7670,9 @@
   "degree": "Bachelor",
   "contract": "Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Other lab role",
    "n": 59,
@@ -8067,172 +7695,6 @@
   ]
  },
  {
-  "id": "mcf-8ffab62fbdbd3342a533d1f9c7d56243",
-  "source": "MyCareersFuture",
-  "title": "QC Technician",
-  "url": "https://www.mycareersfuture.gov.sg/job/others/qc-technician-esco-aster-8ffab62fbdbd3342a533d1f9c7d56243",
-  "api_url": "https://api.mycareersfuture.gov.sg/v2/jobs/8ffab62fbdbd3342a533d1f9c7d56243",
-  "description": "The Opportunity \n\n Esco Lifesciences Group is Singapore’s most globalized life sciences company, with annual revenues close to SGD 200M and global operations in over 42 locations and 26 direct countries across North America, Europe, Asia, Oceania.\n\n Esco Aster Pte Ltd is an affiliate of Esco Lifesciences Group and was first incorporated in 2017.\n\n Esco Aster is a contract research development and manufacturing organization founded and deeply rooted by scientists enabling fellow scientists to translate their bench work into commercially available products at affordable prices.\n\n Our scientific work is in emerging and frontier biology utilizing cells as a final product or deriving products from cells which often we use cells as the factory to derive our target product.\n\n Our first commercial breakthrough success is Esco Aster is commercially first in class being first in the world to be certified for cultivated/cell-based meat to FSSC 22000 and by a competent food regulatory body.\n\n We are first in the region to operate an end-to-end integrated full cell line creation/immortalization or engineered cell line, cell culture process development, analytical development for stem cells and exosomes with full cGMP Capabilities from Drug Substance and small-scale fill & finish for final Cell Therapy Product.\n\n The work we do creates a remarkable and lasting impact on our world. We offer you an opportunity to be part of this exciting journey to own your career and firsthand exposure to new emerging modalities supporting translational sciences.\n\n Join us as we redefine BioSolutions for One World and One Health for the current and future generations to come.\n\n Esco Aster.\n\n One World Biosolutions for One Health.\n\n Who we’re looking for \n\n Physical/Mental Requirements/Work Environment \n\n• Ability to focus\n\n• Repetitive motions due to certain laboratory techniques\n\n Report To: \n\n Selected candidate will report to Quality Manager, or others as assigned.\n\n The Scope \n\n You will be part of Esco Aster's Quality Control team and contribute to the overall site mission and objectives. Specifically, you will contribute to microbial-related analytical testing and operational activities.\n\n Primary work location: Ayer Rajah Crescent, Singapore\n\n Job Responsibilities \n\n• Perform routine/non-routine Environmental Monitoring and utility sampling for all required cleanroom and lab areas.\n\n• Perform day-to-day general plate reading.\n\n• Assists in day-to-day laboratory operation e.g. sample receiving, inventory control of laboratory supplies etc.\n\n• Ensure proper record keeping and data management.\n\n• Perform all tasks in accordance with cGMP regulations.\n\n• Adhere to all site safety requirement.\n\n• Perform routine laboratory housekeeping and proper waste disposal.\n\n• Perform any other administrative/ ad-hoc duties as assigned.\n\n Requirements \n\n• Minimally an ITE or Diploma holder in Microbiology, Biotechnology or related field.\n\n• Minimum of 1 year of experience in Microbiological Testing or Environmental Monitoring is preferred.\n\n• Comfortable working in a cleanroom environment with full PPE.\n\n• Fresh graduates are strongly encouraged to apply.\n\n• Proficient in MS Office Suite (Microsoft Word, PowerPoint, Excel).\n\n• Strong interpersonal and communication skills, with the ability to work effectively both independently and as part of a team.\n\n• Fluent in both spoken and written English.\n\n• Demonstrates a committed and results-oriented mindset.\n\n• Able to work efficiently under pressure in a fast-paced environment.\n\n Apply now by submitting a Cover Letter and CV to jobs@escoaster.com .",
-  "posted": "2026-11-24",
-  "original_posted": "2026-11-24",
-  "expiry": "2026-12-24",
-  "salary": {
-   "min": 2500,
-   "max": 3500,
-   "source": "stated on MyCareersFuture"
-  },
-  "employment_type": "Full Time",
-  "position_level": "Non-executive",
-  "min_years": 1,
-  "applications": 7,
-  "views": 180,
-  "vacancies": 2,
-  "skills": [
-   "Microsoft Office",
-   "CGMP manufacturing",
-   "cGMP",
-   "Quality Control",
-   "CGMP practices",
-   "Microbiology",
-   "Biotechnology",
-   "Team Player",
-   "Life Sciences",
-   "Able To Work Independently"
-  ],
-  "categories": [
-   "Others"
-  ],
-  "location": null,
-  "district": "Islandwide",
-  "employer": "Esco Aster Pte. Ltd.",
-  "sector": "Industry",
-  "score": 13.0,
-  "focus": [
-   "Cell biology",
-   "Infection / microbiology",
-   "Bioprocess / GMP"
-  ],
-  "hands_on": "Medium",
-  "immuno_terms": [],
-  "role_family": "Other lab role",
-  "techniques": [
-   "Cell culture",
-   "Microbiology",
-   "Organoids / stem cells"
-  ],
-  "degree": "Diploma",
-  "contract": "Full Time",
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
-  "active": true,
-  "last_checked": "2026-12-24",
-  "salary_compare": {
-   "family": "Other lab role",
-   "n": 59,
-   "p25": 4000,
-   "median": 5000,
-   "p75": 6750,
-   "min": 2425,
-   "max": 18250,
-   "diff_pct": -40,
-   "label": "Below market"
-  },
-  "pros": [
-   "Permanent / full-time role",
-   "Low competition so far: 7 applications",
-   "Open to Diploma holders",
-   "Industry setting: often better pay progression"
-  ],
-  "cons": [
-   "Pay is about 40% below the median for Other lab role posts"
-  ]
- },
- {
-  "id": "mcf-10d691baa6e70473c9945ef4ca08b521",
-  "source": "MyCareersFuture",
-  "title": "Manufacturing Leadership Associate – Upstream Manufacturing",
-  "url": "https://www.mycareersfuture.gov.sg/job/manufacturing/manufacturing-leadership-associate-%E2%80%93-upstream-manufacturing-wuxi-xdc-singapore-10d691baa6e70473c9945ef4ca08b521",
-  "api_url": "https://api.mycareersfuture.gov.sg/v2/jobs/10d691baa6e70473c9945ef4ca08b521",
-  "description": "Manufacturing Leadership Associate – Upstream Manufacturing \n Department \n ________________________________________\n Position Level\n Senior Engineer, Principal Engineer, Manager, Senior Manager, or Associate Director, with the final level determined based on the candidate’s experience and qualifications.\n ________________________________________\n Program Overview\n The Manufacturing Leadership Associate Program is designed to develop future manufacturing professionals with strong technical expertise, operational understanding, regulatory inspection experience, and leadership potential. This is a manufacturing operations-focused role intended to develop production and people leadership capabilities, rather than an MSAT or process development position.\n Successful candidates will join XBCM3 Singapore and undertake a 6–12 month rotational development assignment at the company’s manufacturing site in China. Upon completion of the rotation, they will return to Singapore and assume a suitable manufacturing role based on business needs, individual strengths, and development progress.\n ________________________________________\n Key Responsibilities\n China Rotational Development Assignment (6–12 Months)\n • Support health authority inspections, customer audits, and inspection readiness activities.\n • Participate in inspection preparation, on-site support, observation response, and post-inspection follow-up activities.\n • Gain hands-on experience in GMP biologics manufacturing operations.\n • Develop practical experience in shop-floor leadership, production planning, shift and personnel coordination, manufacturing execution, and daily operational management.\n • Develop understanding of manufacturing execution, technology transfer, process validation, quality systems, and manufacturing management practices.\n • Collaborate with Manufacturing, QA, QC, MSAT, Engineering, Supply Chain, Validation, and other site functions.\n • Serve as a cultural bridge between the China and Singapore teams by facilitating cross-cultural communication, mutual understanding, knowledge sharing, and effective collaboration.\n • Support continuous improvement and operational excellence initiatives.\n Post-Rotation Assignment in Singapore\n • Support manufacturing operations within XBCM3, which may include shift work in shopfloors.\n • Undertake responsibilities based on organizational needs and individual development progression.\n • Continue rotational learning and provide support across relevant manufacturing teams within XBCM3, where required by business needs and individual development plans.\n • Lead or support technical, operational, compliance, and business improvement initiatives.\n • Build broader manufacturing and leadership capabilities through cross-functional exposure and project involvement.\n ________________________________________\n Education\n Bachelor's Degree or above in Biotechnology, Biochemistry, Bioprocess Engineering, Chemical Engineering, Pharmaceutical Sciences, Life Sciences, or related disciplines.\n ________________________________________\n Experience\n Required\n • Minimum 5 years of GMP large-scale mammalian cell culture manufacturing experience.\n • Direct experience in manufacturing operations, including shop-floor production execution and coordination; candidates whose experience is primarily limited to MSAT, process development, or laboratory-based roles may not meet the requirements of this position.\n • Experience in commercial-scale biologics manufacturing environments.\n Preferred\n • 10 or more years of relevant biologics manufacturing experience.\n • Experience leading teams, projects, or manufacturing operations.\n • Experience serving as Host, SME, or primary representative during regulatory inspections or customer audits.\n • Experience in technology transfer, process validation, manufacturing start-up, or manufacturing readiness activities.\n ________________________________________\n Additional Requirements\n • Willing to undertake a full-time 6–12 month development assignment in China.\n • Willing to return to Singapore and take up an appropriate role within XBCM3 upon completion of the rotational assignment.\n • Professional proficiency in English.\n • Mandarin proficiency is an advantage due to frequent cross-site collaboration.",
-  "posted": "2026-11-24",
-  "original_posted": "2026-11-24",
-  "expiry": "2026-12-24",
-  "salary": {
-   "min": 4500,
-   "max": 8500,
-   "source": "stated on MyCareersFuture"
-  },
-  "employment_type": "Full Time",
-  "position_level": "Professional",
-  "min_years": 5,
-  "applications": 5,
-  "views": 231,
-  "vacancies": 1,
-  "skills": [
-   "Requirement Specification",
-   "Technology Transfer",
-   "Production Planning",
-   "Onsite Support",
-   "FDA GMP",
-   "Manufacturing Management",
-   "Process Validation",
-   "Auditing",
-   "Quality Systems",
-   "Knowledge Sharing",
-   "Managing Daily Operations",
-   "Inspection",
-   "Managing the Shop",
-   "Cross-cultural Teams",
-   "Health Authorities"
-  ],
-  "categories": [
-   "Manufacturing"
-  ],
-  "location": null,
-  "district": "Islandwide",
-  "employer": "Wuxi Xdc Singapore Private Limited",
-  "sector": "Industry",
-  "score": 13.0,
-  "focus": [
-   "Cell biology",
-   "Bioprocess / GMP"
-  ],
-  "hands_on": "Medium",
-  "immuno_terms": [],
-  "role_family": "Other lab role",
-  "techniques": [
-   "Cell culture",
-   "Bioprocess / GMP"
-  ],
-  "degree": "Bachelor",
-  "contract": "Full Time",
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
-  "active": true,
-  "last_checked": "2026-12-24",
-  "salary_compare": {
-   "family": "Other lab role",
-   "n": 59,
-   "p25": 4000,
-   "median": 5000,
-   "p75": 6750,
-   "min": 2425,
-   "max": 18250,
-   "diff_pct": 30,
-   "label": "Above market"
-  },
-  "pros": [
-   "Pay is about 30% above the median for Other lab role posts",
-   "Permanent / full-time role",
-   "Low competition so far: 5 applications",
-   "Open to Bachelor holders",
-   "Industry setting: often better pay progression"
-  ],
-  "cons": [
-   "Needs about 5+ years of experience"
-  ]
- },
- {
   "id": "mcf-903fe30d2cbd3700a6d63f02ce592b45",
   "source": "MyCareersFuture",
   "title": "Locum Medical Laboratory Technologist (Microbiology, Culture Plating & Reading) #HCG",
@@ -8251,7 +7713,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 1,
-  "views": 20,
+  "views": 27,
   "vacancies": 1,
   "skills": [
    "Process Analyser Maintenance Management",
@@ -8293,9 +7755,9 @@
   "degree": "Diploma",
   "contract": "Temporary, Contract, Part Time, Permanent, Full Time",
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -8336,7 +7798,7 @@
   "position_level": "Junior Executive",
   "min_years": 2,
   "applications": 11,
-  "views": 87,
+  "views": 101,
   "vacancies": 5,
   "skills": [
    "Critical Appraisal",
@@ -8376,9 +7838,9 @@
   "degree": "Diploma",
   "contract": "Full Time",
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -8416,7 +7878,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 34,
-  "views": 277,
+  "views": 280,
   "vacancies": 1,
   "skills": [
    "Troubleshooting",
@@ -8455,9 +7917,9 @@
   "degree": "Diploma",
   "contract": "Contract, Permanent, Full Time",
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -8505,9 +7967,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -8553,9 +8015,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -8634,9 +8096,9 @@
   "degree": "Bachelor",
   "contract": "Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Other lab role",
    "n": 59,
@@ -8712,9 +8174,9 @@
   "degree": "Not stated",
   "contract": "Permanent, Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -8754,7 +8216,7 @@
   "position_level": "Non-executive",
   "min_years": 5,
   "applications": 3,
-  "views": 16,
+  "views": 21,
   "vacancies": 1,
   "skills": [
    "Contacting candidates",
@@ -8793,9 +8255,9 @@
   "degree": "Diploma",
   "contract": "Permanent",
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Other lab role",
    "n": 59,
@@ -8837,7 +8299,7 @@
   "position_level": "Non-executive",
   "min_years": 1,
   "applications": 0,
-  "views": 3,
+  "views": 9,
   "vacancies": 1,
   "skills": [
    "Communication",
@@ -8876,9 +8338,9 @@
   "degree": "Diploma",
   "contract": "Contract, Permanent",
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Other lab role",
    "n": 59,
@@ -8929,9 +8391,9 @@
   "contract": "Permanent",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Other lab role",
    "n": 59,
@@ -8979,9 +8441,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Other lab role",
    "n": 59,
@@ -9018,7 +8480,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 0,
   "applications": 1,
-  "views": 94,
+  "views": 95,
   "vacancies": 1,
   "skills": [
    "Spirometry",
@@ -9057,9 +8519,9 @@
   "degree": "Not stated",
   "contract": "Contract",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -9108,9 +8570,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "active": true,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -10393,6 +9855,182 @@
   "closed_on": "2026-12-17"
  },
  {
+  "id": "mcf-97cfe090e60a360c3dacf5eaa778e344",
+  "source": "MyCareersFuture",
+  "title": "Cell Culture Engineer",
+  "url": "https://www.mycareersfuture.gov.sg/job/manufacturing/cell-culture-engineer-wuxi-xdc-singapore-97cfe090e60a360c3dacf5eaa778e344",
+  "api_url": "https://api.mycareersfuture.gov.sg/v2/jobs/97cfe090e60a360c3dacf5eaa778e344",
+  "description": "Purpose \n Support the production of quality products conforming to cGMP standards and compliance with regulatory and client requirements, by executing cell culture operations safely, aseptically, accurately and on schedule.\n Education \n Diploma or equivalent in Biomedical Science, Biotechnology, Chemical/Biomolecular Engineering, Pharmaceutical Science, Applied Chemistry, or related fields.\n Experience \n Fresh graduates are welcome to apply; no prior industry experience is required.\n Internship, final-year project, or lab experience in biopharmaceutical, pharmaceutical or life-science settings is an advantage.\n Experienced with mammalian cell culture, aseptic technique or biosafety cabinet work from coursework or course is a plus.\n Special knowledge \n 1）Basic awareness of cGMP, GDP and data integrity principles.\n 2）Foundational understanding of cell culture and upstream bioprocessing, such as cell expansion, bioreactor operation, media and buffer preparation and harvest.\n 3）Strong interest in antibody upstream manufacturing and single use technologies (SUT).\n Skills \n 1）Good attention to detail and a good quality mindset, with awareness of compliance and documentation requirements.\n 2）Good hands-on and operational skills to support routine manufacturing activities.\n 3）Demonstrates good communication and coordination skills, with willingness to ask questions and learn from senior colleagues.\n 4）Proficient in basic use of Microsoft Word, PowerPoint, and Excel.\n 5）Eager to learn, takes ownership of tasks, and follow procedures and operational plans\n Other requirements (e.g.: working time) \n 1）Ability to work shift schedules as required by operational needs.\n 2）Willingness and ability to support overtime (OT) when necessary.\n 3）Physically capable of safely handling and carrying loads of up to 10 kg.\n 4）No known allergies or medical restrictions that would prevent safe handling of chemical reagents in a manufacturing environment.\n JOB RESPONSIBILITY \n 1. Manufacturing Operations & Process Execution\n • Execute cell culture operations in compliance with SOP and MBR requirements, ensuring activities are completed as scheduled, and all records are completed accurately and timely.\n • Perform cell culture operations such as cell thawing, cell expansion, process equipment parameters setup, inoculation, feeding, in-process sampling and harvest activities.\n • Prepare media, feeds and buffers, and manage sample collection and sample handover.\n • Operate and monitor cell culture equipment, including incubation shaker, wave reactor, bioreactor and other single-use systems for cell culture, and escalate abnormal trends promptly.\n • Always maintain aseptic technique and record all activities accurately and in a timely manner, following good documentation practices (GDP).\n 2. Equipment Qualification & Facility Support\n • Participate in FAT (Factory Acceptance Testing), SAT (Site Acceptance Testing), and IOPQ (Installation, Operational, and Performance Qualification) activities.\n • Support workshop and facility maintenance to ensure production equipment and facilities operate as intended and meet operational requirements.\n 3. Quality Compliance & Documentation\n • Draft, review, and maintain SOPs and relevant process documentation according to leadership direction.\n • Support quality activities related to deviations, change control, audits, and other quality system processes as assigned.\n • Support internal and external audits and inspections, providing documentation and operational support as required.\n • Utilize and maintain records within electronic systems, including MasterControl, LIMS, MDH, OneBPM, and other applicable systems.\n 4. Team Support & Continuous Learning\n • Support smooth daily operations, including shift execution, handover, and task alignment with the team.\n • Represent the team in communication with internal and external stakeholders, ensuring alignment on operational and quality-related matters.\n • Support project production readiness, including participation in project scheduling activities.\n • Assist in drafting and reviewing solution lists and Bill of Materials (BOM) to ensure timely material and resource availability.\n 5. Other Responsibilities\n • Complete other ad-hoc or interim tasks assigned by leadership to support operational and business needs.",
+  "posted": "2026-11-24",
+  "original_posted": "2026-11-24",
+  "expiry": "2026-12-24",
+  "salary": {
+   "min": 3500,
+   "max": 6000,
+   "source": "stated on MyCareersFuture"
+  },
+  "employment_type": "Full Time",
+  "position_level": "Executive",
+  "min_years": 2,
+  "applications": 19,
+  "views": 274,
+  "vacancies": 1,
+  "skills": [
+   "Sampling",
+   "Factory Acceptance Testing",
+   "Coordination",
+   "hands-on skills",
+   "out-of-hours support",
+   "Cell Culture Techniques",
+   "Implementation of Compliance Requirements",
+   "shifts schedules",
+   "Equipment Qualification",
+   "Task Delegation",
+   "activity schedules",
+   "Microsoft Word",
+   "Sample Management",
+   "Scheduling",
+   "Aseptic Technique"
+  ],
+  "categories": [
+   "Manufacturing"
+  ],
+  "location": null,
+  "district": "Islandwide",
+  "employer": "Wuxi Xdc Singapore Private Limited",
+  "sector": "Industry",
+  "score": 15.5,
+  "focus": [
+   "Immunology",
+   "Molecular biology",
+   "Cell biology",
+   "Bioprocess / GMP"
+  ],
+  "hands_on": "Medium",
+  "immuno_terms": [
+   "antibod",
+   "allerg"
+  ],
+  "role_family": "Other lab role",
+  "techniques": [
+   "Cell culture",
+   "Bioprocess / GMP"
+  ],
+  "degree": "Diploma",
+  "contract": "Full Time",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-24",
+  "active": false,
+  "last_checked": "2026-12-24",
+  "salary_compare": {
+   "family": "Other lab role",
+   "n": 59,
+   "p25": 4000,
+   "median": 5000,
+   "p75": 6750,
+   "min": 2425,
+   "max": 18250,
+   "diff_pct": -5,
+   "label": "Around market"
+  },
+  "pros": [
+   "Immunology focus",
+   "Permanent / full-time role",
+   "Open to Diploma holders",
+   "Industry setting: often better pay progression"
+  ],
+  "cons": [],
+  "closed_on": "2026-12-25"
+ },
+ {
+  "id": "mcf-350d2b854e708a1257eb264377bcdb13",
+  "source": "MyCareersFuture",
+  "title": "Drug Substance Technician (Purification/Bioconjugation)",
+  "url": "https://www.mycareersfuture.gov.sg/job/manufacturing/drug-substance-technician-wuxi-xdc-singapore-350d2b854e708a1257eb264377bcdb13",
+  "api_url": "https://api.mycareersfuture.gov.sg/v2/jobs/350d2b854e708a1257eb264377bcdb13",
+  "description": "Purpose \n Support the production of quality products conforming to cGMP standards and compliance with regulatory and client requirements\n\n Education background/ Experience \n Education\n\n• Diploma or equivalent in Biomedical Science, Biotechnology, Chemical/Biomolecular Engineering, Pharmaceutical Science, Applied Chemistry, or related fields.\n Experience\n\n• Fresh graduates are welcome to apply; no prior industry experience is required. Internship, final-year project, or lab experience in biopharmaceutical, pharmaceutical or life-science settings is an advantage.\n\n• Experienced with chromatography, filtration, aseptic technique or cell culture from coursework or course is a plus.\n Special knowledge \n 1）Basic awareness of cGMP, GDP and data integrity principles.\n 2）Foundational understanding of bioprocessing unit operations, such as chromatography, ultrafiltration / diafiltration (UF/DF) and buffer and solution preparation\n 3）Strong interest in antibody downstream and/or ADC (Antibody–Drug Conjugate) processes and/or CMO manufacturing environments.\n Skills \n 1）Good attention to detail and a good quality mindset, with awareness of compliance and documentation requirements.\n 2）Good hands-on and operational skills to support routine manufacturing activities.\n 3）Demonstrates good communication and coordination skills, with willingness to ask questions and learn from senior colleagues.\n 4）Proficient in basic use of Microsoft Word, PowerPoint, and Excel for documentation and reporting.\n 5）Eager to learn, take ownership of tasks, and follow procedures and operational plans.\n Other requirements (e.g.: working time) \n 1）Ability to work 12-hour shift schedules as required by operational needs.\n 2）Willingness and ability to support overtime (OT) when necessary.\n 3）Physically capable of safely handling and carrying loads of up to 10 kg.\n 4）No known allergies or medical restrictions that would prevent safe handling of chemical reagents in a manufacturing environment.\n\n JOB RESPONSIBILITY \n 1. Manufacturing Operations & Process Execution\n • Execute manufacturing operations in compliance with SOP and MBR requirements, ensuring activities are completed as scheduled, and all records are completed accurately and timely.\n • Perform buffer and solution preparation, drug conjugation reactions, purification (chromatography and UF/DF), weighing, sampling, and sample management activities.\n • Operate and support equipment related to conjugation and purification processes to ensure safe and efficient manufacturing operations.\n 2. Equipment Qualification & Facility Support\n • Participate in FAT (Factory Acceptance Testing), SAT (Site Acceptance Testing), and IOPQ (Installation, Operational, and Performance Qualification) activities.\n • Support workshop and facility maintenance to ensure production equipment and facilities operate as intended and meet operational requirements.\n 3. Quality Compliance & Documentation\n • Draft, review, and maintain SOPs and relevant process documentation according to leadership direction.\n • Support activities related to deviations, change control, audits, and other quality system processes as assigned.\n • Support internal and external audits and inspections, providing documentation and operational support as required.\n • Utilize and maintain records within electronic systems, including MasterControl, LIMS, MDH, OneBPM, and other applicable systems.\n 4. Team Support & Continuous Learning\n • Support smooth daily operations, including shift execution, handover, and task alignment with the team.\n • Represent the team in communication with internal and external stakeholders, ensuring alignment on operational and quality-related matters.\n • Support project production readiness, including participation in project scheduling activities.\n • Assist in drafting and reviewing solution lists and Bill of Materials (BOM) to ensure timely material and resource availability.\n 5. Other Responsibilities\n • Complete other ad-hoc or interim tasks assigned by leadership to support operational and business needs.",
+  "posted": "2026-11-24",
+  "original_posted": "2026-11-24",
+  "expiry": "2026-12-24",
+  "salary": {
+   "min": 3500,
+   "max": 6000,
+   "source": "stated on MyCareersFuture"
+  },
+  "employment_type": "Full Time",
+  "position_level": "Executive",
+  "min_years": 2,
+  "applications": 42,
+  "views": 358,
+  "vacancies": 3,
+  "skills": [
+   "Operational Requirements",
+   "Installations",
+   "Strong Attention To Detail",
+   "hands-on skills",
+   "Record Keeping",
+   "special skill",
+   "Cell Culture",
+   "Bioprocess",
+   "Purification",
+   "Preparation",
+   "Data Integrity",
+   "Equipment Qualification",
+   "Life Sciences",
+   "compliance documentation",
+   "Manufacturing Execution Systems"
+  ],
+  "categories": [
+   "Manufacturing"
+  ],
+  "location": null,
+  "district": "Islandwide",
+  "employer": "Wuxi Xdc Singapore Private Limited",
+  "sector": "Industry",
+  "score": 15.5,
+  "focus": [
+   "Immunology",
+   "Molecular biology",
+   "Cell biology",
+   "Bioprocess / GMP"
+  ],
+  "hands_on": "Medium",
+  "immuno_terms": [
+   "antibod",
+   "allerg"
+  ],
+  "role_family": "Other lab role",
+  "techniques": [
+   "Cell culture",
+   "Bioprocess / GMP"
+  ],
+  "degree": "Diploma",
+  "contract": "Full Time",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-24",
+  "active": false,
+  "last_checked": "2026-12-24",
+  "salary_compare": {
+   "family": "Other lab role",
+   "n": 59,
+   "p25": 4000,
+   "median": 5000,
+   "p75": 6750,
+   "min": 2425,
+   "max": 18250,
+   "diff_pct": -5,
+   "label": "Around market"
+  },
+  "pros": [
+   "Immunology focus",
+   "Permanent / full-time role",
+   "Open to Diploma holders",
+   "Industry setting: often better pay progression"
+  ],
+  "cons": [],
+  "closed_on": "2026-12-25"
+ },
+ {
   "id": "mcf-a6dbb8557e96afece324aecf0221c313",
   "source": "MyCareersFuture",
   "title": "Senior FM Engineer",
@@ -10867,6 +10505,432 @@
   ],
   "cons": [],
   "closed_on": "2026-12-22"
+ },
+ {
+  "id": "mcf-ce2c16b82c041109af6d1624c348e904",
+  "source": "MyCareersFuture",
+  "title": "Manufacturing Engineer (Drug Substance, Purification/Bioconjugation)",
+  "url": "https://www.mycareersfuture.gov.sg/job/manufacturing/manufacturing-engineer-wuxi-xdc-singapore-ce2c16b82c041109af6d1624c348e904",
+  "api_url": "https://api.mycareersfuture.gov.sg/v2/jobs/ce2c16b82c041109af6d1624c348e904",
+  "description": "Company Overview \n\n• WuXi XDC Cayman Inc. (“WuXi XDC”, stock code: 2268.HK) is a global CRDMO specializing in antibody drug conjugates (ADC) and bioconjugates. It offers end-to-end research, development, and manufacturing services, accelerating ADC projects to IND filing in 15 months or less.\n Job Summary \n Perform bioconjugation and downstream protein purification manufacturing operations to support biopharmaceutical production in compliance with GMP and regulatory standards.\n Responsibilities \n\n• Perform bioconjugation reactions and purify antibody intermediates and conjugated drug substances to meet quality standards\n\n• Operate chromatography systems and other downstream processing equipment including ultrafiltration/diafiltration, viral inactivation, nanofiltration, and filtration to support manufacturing processes\n\n• Prepare and maintain accurate manufacturing documentation such as batch records, SOPs, protocols, reports, and validation documents to ensure compliance\n\n• Monitor manufacturing process parameters and performance trends in real time to identify and resolve deviations or anomalies\n\n• Investigate and communicate operational issues during manufacturing activities and support timely resolution\n\n• Execute manufacturing operations in accordance with SOPs, GMP, safety, and regulatory requirements\n\n• Participate in shift operations and adapt to operational demands including overtime, weekend work, or temporary assignments\n\n• Support continuous improvement initiatives to enhance operational efficiency, compliance, and productivity\n\n• Comply with cleanroom protocols and wear required personal protective equipment (PPE) during manufacturing activities\n\n• Perform other duties and projects as assigned by management\n Preferred competencies and qualifications \n\n• Diploma or Bachelor's degree in Biotechnology, Biology, Biochemistry, Chemical Engineering, Pharmaceutical Engineering, Life Sciences, or related discipline\n\n• Experience of at least 2 years in protein purification, bioconjugation, biologics manufacturing, or related biopharmaceutical operations\n\n• Hands-on experience with downstream processing technologies such as chromatography, ultrafiltration/diafiltration (UF/DF), viral inactivation, and filtration\n\n• Familiarity with GMP requirements and manufacturing documentation practices in regulated pharmaceutical or biopharmaceutical environments\n\n• Demonstrated skills in execution, planning, problem-solving, and organization applied to manufacturing operations\n\n• Effective communication, teamwork, and interpersonal skills to collaborate within cross-functional teams\n\n• Strong attention to detail and commitment to quality, compliance, and safety standards\n\n• Positive work attitude, willingness to learn, and adaptability to changing business needs\n\n• Ability to work effectively in a GMP cleanroom environment while adhering to PPE requirements\n\n• Willingness to work shifts and support operational demands including overtime and weekend work",
+  "posted": "2026-11-24",
+  "original_posted": "2026-11-24",
+  "expiry": "2026-12-24",
+  "salary": {
+   "min": 4000,
+   "max": 6500,
+   "source": "stated on MyCareersFuture"
+  },
+  "employment_type": "Full Time",
+  "position_level": "Executive",
+  "min_years": 2,
+  "applications": 23,
+  "views": 261,
+  "vacancies": 2,
+  "skills": [
+   "Manufacturing Operations Management",
+   "Standard Operating Procedures",
+   "Compliance Procedures",
+   "Manufacturing Engineering",
+   "Deviations",
+   "Bioconjugation",
+   "Continuous Improvement Management",
+   "Ultrafiltration",
+   "GMP",
+   "Safety",
+   "Chromatography Equipment Operation and Control",
+   "Resolve Technical and Operational Issues",
+   "shifts schedules",
+   "Protocol",
+   "Compliance Issues"
+  ],
+  "categories": [
+   "Manufacturing"
+  ],
+  "location": null,
+  "district": "Islandwide",
+  "employer": "Wuxi Xdc Singapore Private Limited",
+  "sector": "Industry",
+  "score": 13.5,
+  "focus": [
+   "Immunology",
+   "Bioprocess / GMP"
+  ],
+  "hands_on": "Low",
+  "immuno_terms": [
+   "antibod"
+  ],
+  "role_family": "Other lab role",
+  "techniques": [
+   "Western blot / protein",
+   "Bioprocess / GMP"
+  ],
+  "degree": "Diploma",
+  "contract": "Full Time",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-24",
+  "active": false,
+  "last_checked": "2026-12-24",
+  "salary_compare": {
+   "family": "Other lab role",
+   "n": 59,
+   "p25": 4000,
+   "median": 5000,
+   "p75": 6750,
+   "min": 2425,
+   "max": 18250,
+   "diff_pct": 5,
+   "label": "Around market"
+  },
+  "pros": [
+   "Immunology focus",
+   "Permanent / full-time role",
+   "Open to Diploma holders",
+   "Industry setting: often better pay progression"
+  ],
+  "cons": [
+   "Little hands-on lab work is mentioned"
+  ],
+  "closed_on": "2026-12-25"
+ },
+ {
+  "id": "mcf-6472602579585ac97ceddfe017722e75",
+  "source": "MyCareersFuture",
+  "title": "Senior Clinic Executive",
+  "url": "https://www.mycareersfuture.gov.sg/job/healthcare/senior-clinic-executive-mydoctorhq-6472602579585ac97ceddfe017722e75",
+  "api_url": "https://api.mycareersfuture.gov.sg/v2/jobs/6472602579585ac97ceddfe017722e75",
+  "description": "Senior Clinic Executive \n Company: MyDoctor@HQ Pte. Ltd.\n Job Summary \n We are seeking a responsible, experienced and service-oriented Senior Clinic Executive to support the daily operations of our GP clinics.\n The successful candidate will be responsible for clinical and administrative support, patient service delivery, inventory management, healthcare claims administration and operational coordination. The role also involves undertaking relief Clinic Coordinator responsibilities to ensure operational continuity in the absence of the designated Clinic Coordinator.\n Key Duties and Responsibilities \n 1. Clinical Support and Patient Care \n Assist doctors during consultations, clinical examinations and medical procedures where required.\n Prepare and dispense medications accurately in accordance with doctors' instructions, including verification of patients' medication allergies.\n Handle laboratory specimens and patient medical reports accurately and responsibly.\n Track and follow up on patients' laboratory results and medical reports.\n Coordinate patient appointments, including Healthier SG (HSG), Screen for Life (SFL) and general medical consultations.\n Maintain a clean, organised and safe clinical environment.\n Ensure compliance with established clinical protocols and standard operating procedures (SOPs).\n 2. Patient Services and Administrative Management \n Deliver excellent customer service to patients and visitors.\n Attend to telephone calls, email enquiries and patient requests promptly and professionally.\n Manage and resolve frontline patient complaints, escalating matters where necessary.\n Ensure accurate and timely patient registration, billing and payment collection.\n Reconcile daily payment collections against records in the clinic management system.\n Maintain accurate patient records, administrative data and proper documentation.\n Ensure patient confidentiality and appropriate handling of medical information.\n 3. Healthcare Claims and Administration \n Ensure timely and accurate daily submission of Third-Party Administrator (TPA) and MHCP claims.\n Monitor changes in claimable charges and reimbursement rates, and communicate relevant updates to the doctor in charge.\n Liaise with government agencies, corporate clients and insurance providers on claims and payment-related matters.\n Monitor and follow up on outstanding patient invoices and payments.\n Maintain proper documentation and records of supplier invoices.\n 4. Inventory Management and Stock Accountability \n Oversee the management of clinic inventory, including medications, vaccines, medical consumables and general supplies.\n Monitor inventory levels and coordinate timely stock replenishment to ensure uninterrupted clinic operations.\n Maintain sufficient inventory and consumables in accordance with the company's minimum stockholding requirements.\n Monitor medication and vaccine expiry dates and facilitate appropriate stock rotation to minimise wastage.\n Conduct quarterly stocktakes to ensure inventory accuracy and accountability.\n Maintain accurate inventory records and identify stock discrepancies, shortages and potential wastage.\n Ensure compliance with the company's inventory management policies and procedures.\n 5. Clinic Operations and Manpower Coordination \n Undertake relief Clinic Coordinator responsibilities when the designated Clinic Coordinator is unavailable.\n Coordinate daily clinic operations to ensure efficient workflow and continuity of patient services.\n Assist management in preparing and coordinating work rosters for clinical staff and doctors.\n Arrange appropriate manpower coverage in the event of staff shortages or unexpected absences.\n Provide operational guidance and support to clinic personnel.\n Liaise with HQ management on operational matters and escalate issues requiring management intervention.\n Support the implementation of company policies, operational procedures and service standards.\n 6. Regulatory Compliance and Professional Standards \n Maintain compliance with applicable healthcare legislation, regulatory requirements and government directives.\n Adhere to the company's clinical and operational SOPs.\n Maintain high standards of professionalism, integrity and accountability.\n Work collaboratively with doctors, clinic personnel and HQ management to achieve operational objectives.\n Perform other duties and responsibilities as assigned by management.\n Job Requirements \n Relevant 3 years of working experience in a GP clinic or healthcare environment.\n Familiarity with clinic management systems, medication dispensing and healthcare claims administration.\n Experience in inventory management and stock control.\n Good organisational, interpersonal and communication skills.\n Strong attention to detail and a high level of accountability.\n Ability to multitask and work independently in a fast-paced clinical environment.\n Ability to coordinate manpower arrangements and provide operational guidance to clinic personnel.\n Prior experience in clinic coordination or supervisory responsibilities would be advantageous.",
+  "posted": "2026-12-10",
+  "original_posted": "2026-12-10",
+  "expiry": "2026-12-24",
+  "salary": {
+   "min": 3500,
+   "max": 3700,
+   "source": "stated on MyCareersFuture"
+  },
+  "employment_type": "Full Time",
+  "position_level": "Senior Executive",
+  "min_years": 3,
+  "applications": 18,
+  "views": 166,
+  "vacancies": 1,
+  "skills": [
+   "Clinical Management",
+   "Allocate Responsibilities",
+   "Claims Management",
+   "vaccine administration",
+   "Clinics",
+   "Inventory Handling",
+   "Job Descriptions",
+   "Clinical Support",
+   "Maintenance of Inventory",
+   "prescription medicines",
+   "Continuity of Patient Care",
+   "Inventory Management",
+   "company website",
+   "Vaccines",
+   "Inventory Analysis"
+  ],
+  "categories": [
+   "Healthcare / Pharmaceutical"
+  ],
+  "location": null,
+  "district": "Islandwide",
+  "employer": "Mydoctor@Hq Pte. Ltd.",
+  "sector": "Industry",
+  "score": 13.5,
+  "focus": [
+   "Immunology"
+  ],
+  "hands_on": "Low",
+  "immuno_terms": [
+   "vaccine",
+   "mhc",
+   "allerg"
+  ],
+  "role_family": "Other lab role",
+  "techniques": [],
+  "degree": "Not stated",
+  "contract": "Full Time",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-24",
+  "active": false,
+  "last_checked": "2026-12-24",
+  "salary_compare": {
+   "family": "Other lab role",
+   "n": 59,
+   "p25": 4000,
+   "median": 5000,
+   "p75": 6750,
+   "min": 2425,
+   "max": 18250,
+   "diff_pct": -28,
+   "label": "Below market"
+  },
+  "pros": [
+   "Immunology focus",
+   "Permanent / full-time role",
+   "Industry setting: often better pay progression"
+  ],
+  "cons": [
+   "Pay is about 28% below the median for Other lab role posts",
+   "Little hands-on lab work is mentioned"
+  ],
+  "closed_on": "2026-12-25"
+ },
+ {
+  "id": "mcf-9dd60455329ad8c88795db7c12776095",
+  "source": "MyCareersFuture",
+  "title": "Research Officer",
+  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-officer-cytomed-therapeutics-9dd60455329ad8c88795db7c12776095",
+  "api_url": "https://api.mycareersfuture.gov.sg/v2/jobs/9dd60455329ad8c88795db7c12776095",
+  "description": "Role Description \n This is afull-time on-site role for a Research Officer atCytoMed Therapeutics Limited in Singapore. The Research Officer will beinvolved mainly in the research of iPSCs as well as other ongoing projects. He/ She will assist the lead investigators in the execution of the project.\n Job Duties & Responsibilities: \n · Conduct wet-lab experiments,including mammalian cell culture, flow cytometry, etc.\n · Assist in process developmentfor manufacturing\n · Keep accurate and completerecords as per GMP requirements\n · Laboratory maintenance: assistin organization and upkeep of laboratory supplies, care and maintenance oflaboratory equipment\n · Take on administrative roleswhere necessary, such as procurement of lab supplies, lab safety oversight\n · Liaising with vendors forconsumable purchase\n · Assist in all other tasksassigned from time to time",
+  "posted": "2026-11-24",
+  "original_posted": "2026-10-22",
+  "expiry": "2026-12-24",
+  "salary": {
+   "min": 3000,
+   "max": 4000,
+   "source": "stated on MyCareersFuture"
+  },
+  "employment_type": "Full Time",
+  "position_level": "Fresh/entry level",
+  "min_years": 0,
+  "applications": 125,
+  "views": 995,
+  "vacancies": 1,
+  "skills": [
+   "GMP Environment",
+   "Allocate Tasks",
+   "Process Manufacturing",
+   "Biology",
+   "Equipment Maintenance",
+   "Flow Cytometry",
+   "Molecular Biology",
+   "Mammalian Cell Culture",
+   "Life Sciences",
+   "Lab Equipment"
+  ],
+  "categories": [
+   "Sciences / Laboratory / R&D"
+  ],
+  "location": "ONE COMMONWEALTH, COMMONWEALTH LANE",
+  "district": "D03 Queenstown, Bukit Merah, Tiong Bahru",
+  "employer": "Cytomed Therapeutics Limited",
+  "sector": "Industry",
+  "score": 13.0,
+  "focus": [
+   "Immunology",
+   "Cell biology",
+   "Bioprocess / GMP"
+  ],
+  "hands_on": "Medium",
+  "immuno_terms": [
+   "flow cytometr"
+  ],
+  "role_family": "Research Associate / Officer",
+  "techniques": [
+   "Flow cytometry",
+   "Cell culture",
+   "Organoids / stem cells",
+   "Bioprocess / GMP"
+  ],
+  "degree": "Not stated",
+  "contract": "Full Time",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-24",
+  "active": false,
+  "last_checked": "2026-12-24",
+  "salary_compare": {
+   "family": "Research Associate / Officer",
+   "n": 17,
+   "p25": 4575,
+   "median": 4750,
+   "p75": 5250,
+   "min": 3250,
+   "max": 7000,
+   "diff_pct": -26,
+   "label": "Below market"
+  },
+  "pros": [
+   "Immunology focus",
+   "Broad technique exposure: Flow cytometry, Cell culture, Organoids / stem cells, Bioprocess / GMP",
+   "Permanent / full-time role",
+   "Industry setting: often better pay progression"
+  ],
+  "cons": [
+   "Pay is about 26% below the median for Research Associate / Officer posts",
+   "High competition: 125 applications already"
+  ],
+  "closed_on": "2026-12-25"
+ },
+ {
+  "id": "mcf-8ffab62fbdbd3342a533d1f9c7d56243",
+  "source": "MyCareersFuture",
+  "title": "QC Technician",
+  "url": "https://www.mycareersfuture.gov.sg/job/others/qc-technician-esco-aster-8ffab62fbdbd3342a533d1f9c7d56243",
+  "api_url": "https://api.mycareersfuture.gov.sg/v2/jobs/8ffab62fbdbd3342a533d1f9c7d56243",
+  "description": "The Opportunity \n\n Esco Lifesciences Group is Singapore’s most globalized life sciences company, with annual revenues close to SGD 200M and global operations in over 42 locations and 26 direct countries across North America, Europe, Asia, Oceania.\n\n Esco Aster Pte Ltd is an affiliate of Esco Lifesciences Group and was first incorporated in 2017.\n\n Esco Aster is a contract research development and manufacturing organization founded and deeply rooted by scientists enabling fellow scientists to translate their bench work into commercially available products at affordable prices.\n\n Our scientific work is in emerging and frontier biology utilizing cells as a final product or deriving products from cells which often we use cells as the factory to derive our target product.\n\n Our first commercial breakthrough success is Esco Aster is commercially first in class being first in the world to be certified for cultivated/cell-based meat to FSSC 22000 and by a competent food regulatory body.\n\n We are first in the region to operate an end-to-end integrated full cell line creation/immortalization or engineered cell line, cell culture process development, analytical development for stem cells and exosomes with full cGMP Capabilities from Drug Substance and small-scale fill & finish for final Cell Therapy Product.\n\n The work we do creates a remarkable and lasting impact on our world. We offer you an opportunity to be part of this exciting journey to own your career and firsthand exposure to new emerging modalities supporting translational sciences.\n\n Join us as we redefine BioSolutions for One World and One Health for the current and future generations to come.\n\n Esco Aster.\n\n One World Biosolutions for One Health.\n\n Who we’re looking for \n\n Physical/Mental Requirements/Work Environment \n\n• Ability to focus\n\n• Repetitive motions due to certain laboratory techniques\n\n Report To: \n\n Selected candidate will report to Quality Manager, or others as assigned.\n\n The Scope \n\n You will be part of Esco Aster's Quality Control team and contribute to the overall site mission and objectives. Specifically, you will contribute to microbial-related analytical testing and operational activities.\n\n Primary work location: Ayer Rajah Crescent, Singapore\n\n Job Responsibilities \n\n• Perform routine/non-routine Environmental Monitoring and utility sampling for all required cleanroom and lab areas.\n\n• Perform day-to-day general plate reading.\n\n• Assists in day-to-day laboratory operation e.g. sample receiving, inventory control of laboratory supplies etc.\n\n• Ensure proper record keeping and data management.\n\n• Perform all tasks in accordance with cGMP regulations.\n\n• Adhere to all site safety requirement.\n\n• Perform routine laboratory housekeeping and proper waste disposal.\n\n• Perform any other administrative/ ad-hoc duties as assigned.\n\n Requirements \n\n• Minimally an ITE or Diploma holder in Microbiology, Biotechnology or related field.\n\n• Minimum of 1 year of experience in Microbiological Testing or Environmental Monitoring is preferred.\n\n• Comfortable working in a cleanroom environment with full PPE.\n\n• Fresh graduates are strongly encouraged to apply.\n\n• Proficient in MS Office Suite (Microsoft Word, PowerPoint, Excel).\n\n• Strong interpersonal and communication skills, with the ability to work effectively both independently and as part of a team.\n\n• Fluent in both spoken and written English.\n\n• Demonstrates a committed and results-oriented mindset.\n\n• Able to work efficiently under pressure in a fast-paced environment.\n\n Apply now by submitting a Cover Letter and CV to jobs@escoaster.com .",
+  "posted": "2026-11-24",
+  "original_posted": "2026-11-24",
+  "expiry": "2026-12-24",
+  "salary": {
+   "min": 2500,
+   "max": 3500,
+   "source": "stated on MyCareersFuture"
+  },
+  "employment_type": "Full Time",
+  "position_level": "Non-executive",
+  "min_years": 1,
+  "applications": 7,
+  "views": 180,
+  "vacancies": 2,
+  "skills": [
+   "Microsoft Office",
+   "CGMP manufacturing",
+   "cGMP",
+   "Quality Control",
+   "CGMP practices",
+   "Microbiology",
+   "Biotechnology",
+   "Team Player",
+   "Life Sciences",
+   "Able To Work Independently"
+  ],
+  "categories": [
+   "Others"
+  ],
+  "location": null,
+  "district": "Islandwide",
+  "employer": "Esco Aster Pte. Ltd.",
+  "sector": "Industry",
+  "score": 13.0,
+  "focus": [
+   "Cell biology",
+   "Infection / microbiology",
+   "Bioprocess / GMP"
+  ],
+  "hands_on": "Medium",
+  "immuno_terms": [],
+  "role_family": "Other lab role",
+  "techniques": [
+   "Cell culture",
+   "Microbiology",
+   "Organoids / stem cells"
+  ],
+  "degree": "Diploma",
+  "contract": "Full Time",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-24",
+  "active": false,
+  "last_checked": "2026-12-24",
+  "salary_compare": {
+   "family": "Other lab role",
+   "n": 59,
+   "p25": 4000,
+   "median": 5000,
+   "p75": 6750,
+   "min": 2425,
+   "max": 18250,
+   "diff_pct": -40,
+   "label": "Below market"
+  },
+  "pros": [
+   "Permanent / full-time role",
+   "Low competition so far: 7 applications",
+   "Open to Diploma holders",
+   "Industry setting: often better pay progression"
+  ],
+  "cons": [
+   "Pay is about 40% below the median for Other lab role posts"
+  ],
+  "closed_on": "2026-12-25"
+ },
+ {
+  "id": "mcf-10d691baa6e70473c9945ef4ca08b521",
+  "source": "MyCareersFuture",
+  "title": "Manufacturing Leadership Associate – Upstream Manufacturing",
+  "url": "https://www.mycareersfuture.gov.sg/job/manufacturing/manufacturing-leadership-associate-%E2%80%93-upstream-manufacturing-wuxi-xdc-singapore-10d691baa6e70473c9945ef4ca08b521",
+  "api_url": "https://api.mycareersfuture.gov.sg/v2/jobs/10d691baa6e70473c9945ef4ca08b521",
+  "description": "Manufacturing Leadership Associate – Upstream Manufacturing \n Department \n ________________________________________\n Position Level\n Senior Engineer, Principal Engineer, Manager, Senior Manager, or Associate Director, with the final level determined based on the candidate’s experience and qualifications.\n ________________________________________\n Program Overview\n The Manufacturing Leadership Associate Program is designed to develop future manufacturing professionals with strong technical expertise, operational understanding, regulatory inspection experience, and leadership potential. This is a manufacturing operations-focused role intended to develop production and people leadership capabilities, rather than an MSAT or process development position.\n Successful candidates will join XBCM3 Singapore and undertake a 6–12 month rotational development assignment at the company’s manufacturing site in China. Upon completion of the rotation, they will return to Singapore and assume a suitable manufacturing role based on business needs, individual strengths, and development progress.\n ________________________________________\n Key Responsibilities\n China Rotational Development Assignment (6–12 Months)\n • Support health authority inspections, customer audits, and inspection readiness activities.\n • Participate in inspection preparation, on-site support, observation response, and post-inspection follow-up activities.\n • Gain hands-on experience in GMP biologics manufacturing operations.\n • Develop practical experience in shop-floor leadership, production planning, shift and personnel coordination, manufacturing execution, and daily operational management.\n • Develop understanding of manufacturing execution, technology transfer, process validation, quality systems, and manufacturing management practices.\n • Collaborate with Manufacturing, QA, QC, MSAT, Engineering, Supply Chain, Validation, and other site functions.\n • Serve as a cultural bridge between the China and Singapore teams by facilitating cross-cultural communication, mutual understanding, knowledge sharing, and effective collaboration.\n • Support continuous improvement and operational excellence initiatives.\n Post-Rotation Assignment in Singapore\n • Support manufacturing operations within XBCM3, which may include shift work in shopfloors.\n • Undertake responsibilities based on organizational needs and individual development progression.\n • Continue rotational learning and provide support across relevant manufacturing teams within XBCM3, where required by business needs and individual development plans.\n • Lead or support technical, operational, compliance, and business improvement initiatives.\n • Build broader manufacturing and leadership capabilities through cross-functional exposure and project involvement.\n ________________________________________\n Education\n Bachelor's Degree or above in Biotechnology, Biochemistry, Bioprocess Engineering, Chemical Engineering, Pharmaceutical Sciences, Life Sciences, or related disciplines.\n ________________________________________\n Experience\n Required\n • Minimum 5 years of GMP large-scale mammalian cell culture manufacturing experience.\n • Direct experience in manufacturing operations, including shop-floor production execution and coordination; candidates whose experience is primarily limited to MSAT, process development, or laboratory-based roles may not meet the requirements of this position.\n • Experience in commercial-scale biologics manufacturing environments.\n Preferred\n • 10 or more years of relevant biologics manufacturing experience.\n • Experience leading teams, projects, or manufacturing operations.\n • Experience serving as Host, SME, or primary representative during regulatory inspections or customer audits.\n • Experience in technology transfer, process validation, manufacturing start-up, or manufacturing readiness activities.\n ________________________________________\n Additional Requirements\n • Willing to undertake a full-time 6–12 month development assignment in China.\n • Willing to return to Singapore and take up an appropriate role within XBCM3 upon completion of the rotational assignment.\n • Professional proficiency in English.\n • Mandarin proficiency is an advantage due to frequent cross-site collaboration.",
+  "posted": "2026-11-24",
+  "original_posted": "2026-11-24",
+  "expiry": "2026-12-24",
+  "salary": {
+   "min": 4500,
+   "max": 8500,
+   "source": "stated on MyCareersFuture"
+  },
+  "employment_type": "Full Time",
+  "position_level": "Professional",
+  "min_years": 5,
+  "applications": 5,
+  "views": 231,
+  "vacancies": 1,
+  "skills": [
+   "Requirement Specification",
+   "Technology Transfer",
+   "Production Planning",
+   "Onsite Support",
+   "FDA GMP",
+   "Manufacturing Management",
+   "Process Validation",
+   "Auditing",
+   "Quality Systems",
+   "Knowledge Sharing",
+   "Managing Daily Operations",
+   "Inspection",
+   "Managing the Shop",
+   "Cross-cultural Teams",
+   "Health Authorities"
+  ],
+  "categories": [
+   "Manufacturing"
+  ],
+  "location": null,
+  "district": "Islandwide",
+  "employer": "Wuxi Xdc Singapore Private Limited",
+  "sector": "Industry",
+  "score": 13.0,
+  "focus": [
+   "Cell biology",
+   "Bioprocess / GMP"
+  ],
+  "hands_on": "Medium",
+  "immuno_terms": [],
+  "role_family": "Other lab role",
+  "techniques": [
+   "Cell culture",
+   "Bioprocess / GMP"
+  ],
+  "degree": "Bachelor",
+  "contract": "Full Time",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-24",
+  "active": false,
+  "last_checked": "2026-12-24",
+  "salary_compare": {
+   "family": "Other lab role",
+   "n": 59,
+   "p25": 4000,
+   "median": 5000,
+   "p75": 6750,
+   "min": 2425,
+   "max": 18250,
+   "diff_pct": 30,
+   "label": "Above market"
+  },
+  "pros": [
+   "Pay is about 30% above the median for Other lab role posts",
+   "Permanent / full-time role",
+   "Low competition so far: 5 applications",
+   "Open to Bachelor holders",
+   "Industry setting: often better pay progression"
+  ],
+  "cons": [
+   "Needs about 5+ years of experience"
+  ],
+  "closed_on": "2026-12-25"
  },
  {
   "id": "mcf-9fc0636f52b9a77d3165a940ef4bcc39",
