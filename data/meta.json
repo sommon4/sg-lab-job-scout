@@ -1,39 +1,19 @@
 {
- "updated": "2026-12-25T11:02+08:00",
+ "updated": "2026-12-25T19:45+08:00",
  "today": "2026-12-25",
  "counts": {
   "active": 127,
-  "new_today": 1,
-  "closed_today": 7,
+  "new_today": 0,
+  "closed_today": 0,
   "tracked": 161,
   "ai_enriched_this_run": 0
  },
- "new_ids": [
-  "nus-54776744"
- ],
- "closed_ids": [
-  "mcf-97cfe090e60a360c3dacf5eaa778e344",
-  "mcf-350d2b854e708a1257eb264377bcdb13",
-  "mcf-ce2c16b82c041109af6d1624c348e904",
-  "mcf-6472602579585ac97ceddfe017722e75",
-  "mcf-9dd60455329ad8c88795db7c12776095",
-  "mcf-8ffab62fbdbd3342a533d1f9c7d56243",
-  "mcf-10d691baa6e70473c9945ef4ca08b521"
- ],
+ "new_ids": [],
+ "closed_ids": [],
  "news": [
   {
    "type": "summary",
-   "text": "1 new job(s) today, 7 closed, 127 open in total."
-  },
-  {
-   "type": "new",
-   "id": "nus-54776744",
-   "text": "NEW: Research Assistant (Bioinformatics Specialist) – NUS"
-  },
-  {
-   "type": "immuno",
-   "id": "nus-54776744",
-   "text": "Immunology: Research Assistant (Bioinformatics Specialist) – NUS"
+   "text": "0 new job(s) today, 0 closed, 127 open in total."
   },
   {
    "type": "closing",
@@ -63,7 +43,7 @@
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 659,
+   "fetched": 661,
    "status": "ok",
    "kept": 54
   },
@@ -73,12 +53,12 @@
    "kept": 21
   },
   "A*STAR Careers": {
-   "fetched": 150,
+   "fetched": 146,
    "status": "ok",
    "kept": 21
   },
   "SingHealth Careers": {
-   "fetched": 145,
+   "fetched": 144,
    "status": "ok",
    "kept": 9
   },
@@ -201,13 +181,13 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 269,
+ "run_seconds": 258,
  "log": [
-  "Run started 2026-12-25T11:02+08:00 SGT",
-  "MyCareersFuture: 659 unique postings from 30 searches",
+  "Run started 2026-12-25T19:45+08:00 SGT",
+  "MyCareersFuture: 661 unique postings from 30 searches",
   "NUS Careers: 130 unique postings",
-  "A*STAR Careers: 150 unique postings",
-  "SingHealth Careers: 145 unique postings",
+  "A*STAR Careers: 146 unique postings",
+  "SingHealth Careers: 144 unique postings",
   "NHG Health Careers: 128 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
