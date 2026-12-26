@@ -1,69 +1,90 @@
 {
- "updated": "2026-12-25T19:45+08:00",
- "today": "2026-12-25",
+ "updated": "2026-12-26T10:56+08:00",
+ "today": "2026-12-26",
  "counts": {
-  "active": 127,
-  "new_today": 0,
-  "closed_today": 0,
-  "tracked": 161,
+  "active": 120,
+  "new_today": 1,
+  "closed_today": 8,
+  "tracked": 162,
   "ai_enriched_this_run": 0
  },
- "new_ids": [],
- "closed_ids": [],
+ "new_ids": [
+  "astar-54863144"
+ ],
+ "closed_ids": [
+  "mcf-bfb09fc1edc8559fa1abdcd592b3be18",
+  "mcf-98e9049910e20de406f850a19a085056",
+  "mcf-fd6dbd6d2026e07af9ca51f58957de6d",
+  "mcf-463223922b621c64f77f510cdabec1a6",
+  "mcf-9fd71a272d496346b1affda9aed05df2",
+  "mcf-c3fb2021c0505092343c135b3af12e7e",
+  "mcf-27c337e1777dc3446046d0f907c49725",
+  "mcf-fff8b2e6c24c797430455e50e63df72b"
+ ],
  "news": [
   {
    "type": "summary",
-   "text": "0 new job(s) today, 0 closed, 127 open in total."
+   "text": "1 new job(s) today, 8 closed, 120 open in total."
+  },
+  {
+   "type": "new",
+   "id": "astar-54863144",
+   "text": "NEW: Senior Scientist, ImmunoDx | Diagnostics Development Hub (DxD) | A*STAR – A*STAR"
+  },
+  {
+   "type": "immuno",
+   "id": "astar-54863144",
+   "text": "Immunology: Senior Scientist, ImmunoDx | Diagnostics Development Hub (DxD) | A*STAR – A*STAR"
   },
   {
    "type": "closing",
-   "id": "mcf-463223922b621c64f77f510cdabec1a6",
-   "text": "Closing 2026-12-25: Research Assistant (Microbiology & Immunology) – NUS"
+   "id": "mcf-282969afc98b813f9841377eafa89b09",
+   "text": "Closing 2026-12-26: Research Lab Technician (Food Additive) - Up to 3.8K #HHL – Recruit Express Pte Ltd"
   },
   {
    "type": "closing",
-   "id": "mcf-9fd71a272d496346b1affda9aed05df2",
-   "text": "Closing 2026-12-25: Contract Research Associate (HPLC/ GC exp!) - 3months or longer #HHL – Recruit Express Pte Ltd"
+   "id": "mcf-509af1ae7c40ea4e6ea0276cca269b63",
+   "text": "Closing 2026-12-26: Associate Scientist I – Sigma-Aldrich Pte. Ltd."
   },
   {
    "type": "closing",
-   "id": "mcf-bfb09fc1edc8559fa1abdcd592b3be18",
-   "text": "Closing 2026-12-25: Scientist, Molecular & NGS – Mirxes Pte. Ltd."
+   "id": "mcf-d1688461d4cc7891df965e3c2266852c",
+   "text": "Closing 2026-12-27: Medical Laboratory Technologist_Molecular Diagnostics (Genetics & Genomics)*(10564) – NUHS"
   },
   {
    "type": "closing",
-   "id": "mcf-fd6dbd6d2026e07af9ca51f58957de6d",
-   "text": "Closing 2026-12-25: Research Assistant (Long read and Spatial) – Next Level Genomics Pte. Ltd."
+   "id": "mcf-65a0fd3ff42935c06079e0f6cc511dfb",
+   "text": "Closing 2026-12-30: Dr Yue Gen Hua Group: Assistant Research Officer / Research Officer – Temasek Life Sciences Laboratory Limited"
   },
   {
    "type": "closing",
-   "id": "mcf-27c337e1777dc3446046d0f907c49725",
-   "text": "Closing 2026-12-25: 3 Months Contract Research Assistant NORTH Up to $3800  #HJN – Recruit Express Pte Ltd"
+   "id": "mcf-7b13730c27041e86d639b9386c31aa07",
+   "text": "Closing 2026-12-30: Dr Yue Gen Hua Group: Assistant Research Officer – Temasek Life Sciences Laboratory Limited"
   }
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 661,
+   "fetched": 632,
    "status": "ok",
-   "kept": 54
+   "kept": 46
   },
   "NUS Careers": {
-   "fetched": 130,
+   "fetched": 123,
    "status": "ok",
    "kept": 21
   },
   "A*STAR Careers": {
-   "fetched": 146,
+   "fetched": 148,
    "status": "ok",
    "kept": 21
   },
   "SingHealth Careers": {
-   "fetched": 144,
+   "fetched": 146,
    "status": "ok",
    "kept": 9
   },
   "NHG Health Careers": {
-   "fetched": 128,
+   "fetched": 135,
    "status": "ok",
    "kept": 11
   },
@@ -73,8 +94,8 @@
   }
  },
  "removed_for_degree": {
-  "postdoc / research fellow title": 56,
-  "PhD required": 41
+  "postdoc / research fellow title": 51,
+  "PhD required": 42
  },
  "benchmarks": {
   "Research Assistant / Technician": {
@@ -181,14 +202,14 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 258,
+ "run_seconds": 253,
  "log": [
-  "Run started 2026-12-25T19:45+08:00 SGT",
-  "MyCareersFuture: 661 unique postings from 30 searches",
-  "NUS Careers: 130 unique postings",
-  "A*STAR Careers: 146 unique postings",
-  "SingHealth Careers: 144 unique postings",
-  "NHG Health Careers: 128 unique postings",
+  "Run started 2026-12-26T10:56+08:00 SGT",
+  "MyCareersFuture: 632 unique postings from 30 searches",
+  "NUS Careers: 123 unique postings",
+  "A*STAR Careers: 148 unique postings",
+  "SingHealth Careers: 146 unique postings",
+  "NHG Health Careers: 135 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
  "ai_enabled": false
