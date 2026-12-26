@@ -18,7 +18,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 3,
-  "views": 43,
+  "views": 49,
   "vacancies": 2,
   "skills": [
    "GraphPad Prism",
@@ -111,7 +111,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 68,
-  "views": 610,
+  "views": 618,
   "vacancies": 2,
   "skills": [
    "Microbiology",
@@ -1306,7 +1306,7 @@
   "position_level": "Professional",
   "min_years": 0,
   "applications": 2,
-  "views": 62,
+  "views": 64,
   "vacancies": 1,
   "skills": [
    "documentation of test results",
@@ -1397,7 +1397,7 @@
   "position_level": "Junior Executive",
   "min_years": 3,
   "applications": 40,
-  "views": 397,
+  "views": 398,
   "vacancies": 2,
   "skills": [
    "Biochemistry",
@@ -1483,7 +1483,7 @@
   "position_level": "Executive",
   "min_years": 3,
   "applications": 18,
-  "views": 239,
+  "views": 243,
   "vacancies": 1,
   "skills": [
    "Clinical Research Organization",
@@ -1577,7 +1577,7 @@
   "position_level": "Professional",
   "min_years": 2,
   "applications": 5,
-  "views": 96,
+  "views": 101,
   "vacancies": 1,
   "skills": [
    "Standard Operating Procedures",
@@ -1664,7 +1664,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 13,
-  "views": 193,
+  "views": 197,
   "vacancies": 1,
   "skills": [
    "Data Analysis",
@@ -1928,7 +1928,7 @@
   "position_level": "Executive",
   "min_years": 5,
   "applications": 9,
-  "views": 157,
+  "views": 159,
   "vacancies": 3,
   "skills": [
    "Results analysis",
@@ -2074,8 +2074,8 @@
   "employment_type": "Contract",
   "position_level": "Professional",
   "min_years": 1,
-  "applications": 7,
-  "views": 161,
+  "applications": 8,
+  "views": 166,
   "vacancies": 2,
   "skills": [
    "Ethics",
@@ -2129,7 +2129,7 @@
   },
   "pros": [
    "Immunology focus",
-   "Low competition so far: 7 applications",
+   "Low competition so far: 8 applications",
    "Open to Bachelor holders",
    "Academic / institute setting: publications and training"
   ],
@@ -2558,7 +2558,7 @@
   "position_level": "Executive",
   "min_years": 4,
   "applications": 156,
-  "views": 1206,
+  "views": 1211,
   "vacancies": 1,
   "skills": [
    "Communication",
@@ -2931,7 +2931,7 @@
   "position_level": "Junior Executive",
   "min_years": 2,
   "applications": 87,
-  "views": 829,
+  "views": 832,
   "vacancies": 3,
   "skills": [
    "Standard Operating Procedures",
@@ -3012,7 +3012,7 @@
   "position_level": "Junior Executive",
   "min_years": 2,
   "applications": 91,
-  "views": 993,
+  "views": 998,
   "vacancies": 2,
   "skills": [
    "Assay Development",
@@ -3091,7 +3091,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 40,
-  "views": 596,
+  "views": 600,
   "vacancies": 2,
   "skills": [
    "media techniques",
@@ -3272,6 +3272,64 @@
   ]
  },
  {
+  "id": "astar-59734944",
+  "source": "A*STAR Careers",
+  "title": "Research Engineer (SCBT), ISCE2",
+  "url": "https://careers.a-star.edu.sg/job/Research-Engineer-%28SCBT%29%2C-ISCE2/59734944/",
+  "description": "ISCE2 is seeking a talented Research Engineer to be part of a young, dynamic, multi-disciplinary team to develop next-generation sustainable technology for the biomanufacturing of fine and specialty chemicals. This position offers an opportunity to develop new enzymes for streamlined manufacturing of complex molecules. The ideal candidate is passionate about science and sustainability, self-motivated, organised, detail-oriented, enjoys laboratory work, and has excellent communication and teamwork skills. The successful candidate may be responsible for but not limited to: \n\n• Conduct experiments related to molecular biology, including molecular design and cloning \n\n• Perform protein expression in bacterial systems, including molecular cloning, fermentation in bioreactors/shake flasks, and protein separation and immunoassays \n\n• Design, plan, and execute experiments based on proposed project scope \n\n• Be comfortable with the use of technology (i.e. automation and computation) to aid experiments \n\n• Support screening, biocatalysts characterization, and hits validation efforts \n\n• Analyze data, interpret results, and troubleshoot \n\n• Presentation at regular project meetings and summarizing results in reports \n\n• Presentation and review of relevant literature \n\n• Assist in the preparation of scientific communications; publications, figures, and posters \n\n• Perform general lab housekeeping \n\n• Other duties as assigned by the manager \n\n Requirements: \n\n• BSc or Master’s degree with some laboratory experience, preferably in Microbiology, Biotechnology, Chemical Engineering, or Biological Engineering. \n\n• Preferred hands-on experience with microbial culture. \n\n• Experience with bioreactors will be advantageous. \n\n• Preferred hands-on experience with molecular cloning and bioanalytical techniques, such as PCR, Gel electrophoresis, LC-MS, etc. \n\n• Team player who is self-motivated and enjoy applied research work in a multidisciplinary environment \n\n• Adaptable to team-oriented goals and requirements \n\n• Good problem-solving skills \n\n• Rigorous data analysis and interpretation skills \n\n• Meticulous, attention to detail and organized \n\n• Excellent oral/written communication, documentation and organization skills \n\n• Ability to prioritize responsibilities and multitask \n\n ISCE2 offers a challenging and rewarding work environment with opportunities for career development. If you are passionate about science and sustainability, and want to make a difference in the world, we encourage you to apply.",
+  "posted": "2026-12-10",
+  "expiry": null,
+  "salary": null,
+  "employment_type": null,
+  "location": "SG",
+  "employer": "A*STAR",
+  "sector": "Research institute",
+  "score": 18.5,
+  "focus": [
+   "Molecular biology",
+   "Infection / microbiology",
+   "Bioprocess / GMP"
+  ],
+  "hands_on": "High",
+  "immuno_terms": [],
+  "role_family": "Research Associate / Officer",
+  "techniques": [
+   "ELISA / immunoassay",
+   "PCR / qPCR",
+   "Molecular cloning",
+   "Western blot / protein",
+   "Microbiology",
+   "Mass spec / proteomics",
+   "Bioprocess / GMP"
+  ],
+  "degree": "Bachelor",
+  "contract": "Not stated",
+  "min_years": null,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-26",
+  "active": true,
+  "last_checked": "2026-12-26",
+  "salary_compare": {
+   "family": "Research Associate / Officer",
+   "n": 17,
+   "p25": 4575,
+   "median": 4750,
+   "p75": 5250,
+   "min": 3250,
+   "max": 7000,
+   "label": "Not stated – typical range shown"
+  },
+  "pros": [
+   "Strong hands-on wet-lab content",
+   "Broad technique exposure: ELISA / immunoassay, PCR / qPCR, Molecular cloning, Western blot / protein",
+   "Open to Bachelor holders",
+   "Academic / institute setting: publications and training"
+  ],
+  "cons": [
+   "Salary is not stated in the post"
+  ]
+ },
+ {
   "id": "astar-59252044",
   "source": "A*STAR Careers",
   "title": "Research Officer - Retinal Gene Therapy, IMCB",
@@ -3329,64 +3387,6 @@
   "cons": [
    "Salary is not stated in the post",
    "Includes animal work (in vivo) – note if this matters to you"
-  ]
- },
- {
-  "id": "astar-59734944",
-  "source": "A*STAR Careers",
-  "title": "Research Engineer (SCBT), ISCE2",
-  "url": "https://careers.a-star.edu.sg/job/Research-Engineer-%28SCBT%29%2C-ISCE2/59734944/",
-  "description": "ISCE2 is seeking a talented Research Engineer to be part of a young, dynamic, multi-disciplinary team to develop next-generation sustainable technology for the biomanufacturing of fine and specialty chemicals. This position offers an opportunity to develop new enzymes for streamlined manufacturing of complex molecules. The ideal candidate is passionate about science and sustainability, self-motivated, organised, detail-oriented, enjoys laboratory work, and has excellent communication and teamwork skills. The successful candidate may be responsible for but not limited to: \n\n• Conduct experiments related to molecular biology, including molecular design and cloning \n\n• Perform protein expression in bacterial systems, including molecular cloning, fermentation in bioreactors/shake flasks, and protein separation and immunoassays \n\n• Design, plan, and execute experiments based on proposed project scope \n\n• Be comfortable with the use of technology (i.e. automation and computation) to aid experiments \n\n• Support screening, biocatalysts characterization, and hits validation efforts \n\n• Analyze data, interpret results, and troubleshoot \n\n• Presentation at regular project meetings and summarizing results in reports \n\n• Presentation and review of relevant literature \n\n• Assist in the preparation of scientific communications; publications, figures, and posters \n\n• Perform general lab housekeeping \n\n• Other duties as assigned by the manager \n\n Requirements: \n\n• BSc or Master’s degree with some laboratory experience, preferably in Microbiology, Biotechnology, Chemical Engineering, or Biological Engineering. \n\n• Preferred hands-on experience with microbial culture. \n\n• Experience with bioreactors will be advantageous. \n\n• Preferred hands-on experience with molecular cloning and bioanalytical techniques, such as PCR, Gel electrophoresis, LC-MS, etc. \n\n• Team player who is self-motivated and enjoy applied research work in a multidisciplinary environment \n\n• Adaptable to team-oriented goals and requirements \n\n• Good problem-solving skills \n\n• Rigorous data analysis and interpretation skills \n\n• Meticulous, attention to detail and organized \n\n• Excellent oral/written communication, documentation and organization skills \n\n• Ability to prioritize responsibilities and multitask \n\n ISCE2 offers a challenging and rewarding work environment with opportunities for career development. If you are passionate about science and sustainability, and want to make a difference in the world, we encourage you to apply.",
-  "posted": "2026-12-10",
-  "expiry": null,
-  "salary": null,
-  "employment_type": null,
-  "location": "SG",
-  "employer": "A*STAR",
-  "sector": "Research institute",
-  "score": 18.5,
-  "focus": [
-   "Molecular biology",
-   "Infection / microbiology",
-   "Bioprocess / GMP"
-  ],
-  "hands_on": "High",
-  "immuno_terms": [],
-  "role_family": "Research Associate / Officer",
-  "techniques": [
-   "ELISA / immunoassay",
-   "PCR / qPCR",
-   "Molecular cloning",
-   "Western blot / protein",
-   "Microbiology",
-   "Mass spec / proteomics",
-   "Bioprocess / GMP"
-  ],
-  "degree": "Bachelor",
-  "contract": "Not stated",
-  "min_years": null,
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
-  "active": true,
-  "last_checked": "2026-12-26",
-  "salary_compare": {
-   "family": "Research Associate / Officer",
-   "n": 17,
-   "p25": 4575,
-   "median": 4750,
-   "p75": 5250,
-   "min": 3250,
-   "max": 7000,
-   "label": "Not stated – typical range shown"
-  },
-  "pros": [
-   "Strong hands-on wet-lab content",
-   "Broad technique exposure: ELISA / immunoassay, PCR / qPCR, Molecular cloning, Western blot / protein",
-   "Open to Bachelor holders",
-   "Academic / institute setting: publications and training"
-  ],
-  "cons": [
-   "Salary is not stated in the post"
   ]
  },
  {
@@ -3954,7 +3954,7 @@
   "position_level": "Senior Executive",
   "min_years": 7,
   "applications": 2,
-  "views": 115,
+  "views": 117,
   "vacancies": 1,
   "skills": [
    "Liaising with cross functional teams",
@@ -4097,7 +4097,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 22,
-  "views": 376,
+  "views": 384,
   "vacancies": 2,
   "skills": [
    "Translational Research",
@@ -4177,7 +4177,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 10,
-  "views": 310,
+  "views": 316,
   "vacancies": 2,
   "skills": [
    "Biochemistry",
@@ -4258,7 +4258,7 @@
   "position_level": "Junior Executive",
   "min_years": 1,
   "applications": 38,
-  "views": 473,
+  "views": 485,
   "vacancies": 1,
   "skills": [
    "Analytical Chemistry",
@@ -4418,7 +4418,7 @@
    }
   ],
   "applications": 6,
-  "views": 245,
+  "views": 255,
   "skills": [
    "Biochemistry",
    "Communication",
@@ -4739,7 +4739,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 3,
-  "views": 120,
+  "views": 121,
   "vacancies": 2,
   "skills": [
    "Communication",
@@ -4816,8 +4816,8 @@
   "employment_type": "Full Time",
   "position_level": "Junior Executive",
   "min_years": 1,
-  "applications": 38,
-  "views": 304,
+  "applications": 42,
+  "views": 309,
   "vacancies": 2,
   "skills": [
    "Standard Operating Procedures",
@@ -4898,7 +4898,7 @@
   "position_level": "Executive",
   "min_years": 1,
   "applications": 27,
-  "views": 351,
+  "views": 353,
   "vacancies": 1,
   "skills": [
    "Fish biology",
@@ -4985,7 +4985,7 @@
   "position_level": "Executive",
   "min_years": 1,
   "applications": 34,
-  "views": 401,
+  "views": 405,
   "vacancies": 1,
   "skills": [
    "Fish biology",
@@ -5069,7 +5069,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 85,
-  "views": 569,
+  "views": 572,
   "vacancies": 1,
   "skills": [
    "Molecular Diagnostics",
@@ -5151,7 +5151,7 @@
   "position_level": "Executive",
   "min_years": 1,
   "applications": 3,
-  "views": 151,
+  "views": 152,
   "vacancies": 1,
   "skills": [
    "Biochemistry",
@@ -5233,7 +5233,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 10,
-  "views": 187,
+  "views": 196,
   "vacancies": 1,
   "skills": [
    "Leadership",
@@ -5732,7 +5732,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 153,
-  "views": 926,
+  "views": 928,
   "vacancies": 2,
   "skills": [
    "Release Testing",
@@ -5816,7 +5816,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 153,
-  "views": 1014,
+  "views": 1015,
   "vacancies": 2,
   "skills": [
    "Release Testing",
@@ -6045,7 +6045,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 1,
-  "views": 94,
+  "views": 96,
   "vacancies": 1,
   "skills": [
    "Scientific Writing and Communication",
@@ -6131,7 +6131,7 @@
   "position_level": "Non-executive",
   "min_years": 5,
   "applications": 5,
-  "views": 93,
+  "views": 95,
   "vacancies": 1,
   "skills": [
    "Constructability",
@@ -6313,7 +6313,7 @@
   "position_level": "Senior Executive",
   "min_years": 5,
   "applications": 4,
-  "views": 153,
+  "views": 155,
   "vacancies": 2,
   "skills": [
    "Enquiries From Patients",
@@ -6394,8 +6394,8 @@
   "employment_type": "Permanent, Full Time",
   "position_level": "Executive",
   "min_years": 1,
-  "applications": 122,
-  "views": 956,
+  "applications": 123,
+  "views": 958,
   "vacancies": 2,
   "skills": [
    "Enquiries From Patients",
@@ -6454,7 +6454,7 @@
   ],
   "cons": [
    "Little hands-on lab work is mentioned",
-   "High competition: 122 applications already"
+   "High competition: 123 applications already"
   ]
  },
  {
@@ -6555,7 +6555,7 @@
   "position_level": "Junior Executive",
   "min_years": 1,
   "applications": 123,
-  "views": 935,
+  "views": 941,
   "vacancies": 1,
   "skills": [
    "Environmental Monitoring",
@@ -6636,8 +6636,8 @@
   "employment_type": "Full Time",
   "position_level": "Fresh/entry level",
   "min_years": 0,
-  "applications": 43,
-  "views": 448,
+  "applications": 44,
+  "views": 453,
   "vacancies": 1,
   "skills": [
    "Manufacturing Operations Management",
@@ -6826,7 +6826,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 1,
-  "views": 16,
+  "views": 21,
   "vacancies": 1,
   "skills": [
    "Biochemistry",
@@ -6910,7 +6910,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 4,
-  "views": 176,
+  "views": 177,
   "vacancies": 1,
   "skills": [
    "Biochemistry",
@@ -6993,7 +6993,7 @@
   "employment_type": "Full Time",
   "position_level": "Senior Executive",
   "min_years": 5,
-  "applications": 13,
+  "applications": 15,
   "views": 234,
   "vacancies": 1,
   "skills": [
@@ -7047,7 +7047,7 @@
   "pros": [
    "Pay is about 35% above the median for Scientist posts",
    "Permanent / full-time role",
-   "Low competition so far: 13 applications",
+   "Low competition so far: 15 applications",
    "Open to Bachelor holders",
    "Industry setting: often better pay progression"
   ],
@@ -7074,7 +7074,7 @@
   "position_level": "Non-executive",
   "min_years": 1,
   "applications": 11,
-  "views": 403,
+  "views": 407,
   "vacancies": 2,
   "skills": [
    "Communication",
@@ -7154,7 +7154,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 1,
-  "views": 35,
+  "views": 36,
   "vacancies": 1,
   "skills": [
    "Process Analyser Maintenance Management",
@@ -7239,7 +7239,7 @@
   "position_level": "Junior Executive",
   "min_years": 2,
   "applications": 13,
-  "views": 116,
+  "views": 122,
   "vacancies": 5,
   "skills": [
    "Critical Appraisal",
@@ -7319,7 +7319,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 34,
-  "views": 289,
+  "views": 293,
   "vacancies": 1,
   "skills": [
    "Troubleshooting",
@@ -7572,8 +7572,8 @@
   "employment_type": "Permanent",
   "position_level": "Non-executive",
   "min_years": 5,
-  "applications": 3,
-  "views": 30,
+  "applications": 4,
+  "views": 34,
   "vacancies": 1,
   "skills": [
    "Contacting candidates",
@@ -7629,7 +7629,7 @@
   "pros": [
    "Immunology focus",
    "Permanent / full-time role",
-   "Low competition so far: 3 applications",
+   "Low competition so far: 4 applications",
    "Open to Diploma holders"
   ],
   "cons": [
@@ -7656,7 +7656,7 @@
   "position_level": "Non-executive",
   "min_years": 1,
   "applications": 1,
-  "views": 14,
+  "views": 21,
   "vacancies": 1,
   "skills": [
    "Communication",

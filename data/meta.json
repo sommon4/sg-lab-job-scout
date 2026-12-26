@@ -1,40 +1,19 @@
 {
- "updated": "2026-12-26T10:56+08:00",
+ "updated": "2026-12-26T19:14+08:00",
  "today": "2026-12-26",
  "counts": {
   "active": 120,
-  "new_today": 1,
-  "closed_today": 8,
+  "new_today": 0,
+  "closed_today": 0,
   "tracked": 162,
   "ai_enriched_this_run": 0
  },
- "new_ids": [
-  "astar-54863144"
- ],
- "closed_ids": [
-  "mcf-bfb09fc1edc8559fa1abdcd592b3be18",
-  "mcf-98e9049910e20de406f850a19a085056",
-  "mcf-fd6dbd6d2026e07af9ca51f58957de6d",
-  "mcf-463223922b621c64f77f510cdabec1a6",
-  "mcf-9fd71a272d496346b1affda9aed05df2",
-  "mcf-c3fb2021c0505092343c135b3af12e7e",
-  "mcf-27c337e1777dc3446046d0f907c49725",
-  "mcf-fff8b2e6c24c797430455e50e63df72b"
- ],
+ "new_ids": [],
+ "closed_ids": [],
  "news": [
   {
    "type": "summary",
-   "text": "1 new job(s) today, 8 closed, 120 open in total."
-  },
-  {
-   "type": "new",
-   "id": "astar-54863144",
-   "text": "NEW: Senior Scientist, ImmunoDx | Diagnostics Development Hub (DxD) | A*STAR – A*STAR"
-  },
-  {
-   "type": "immuno",
-   "id": "astar-54863144",
-   "text": "Immunology: Senior Scientist, ImmunoDx | Diagnostics Development Hub (DxD) | A*STAR – A*STAR"
+   "text": "0 new job(s) today, 0 closed, 120 open in total."
   },
   {
    "type": "closing",
@@ -64,7 +43,7 @@
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 632,
+   "fetched": 635,
    "status": "ok",
    "kept": 46
   },
@@ -74,17 +53,17 @@
    "kept": 21
   },
   "A*STAR Careers": {
-   "fetched": 148,
+   "fetched": 147,
    "status": "ok",
    "kept": 21
   },
   "SingHealth Careers": {
-   "fetched": 146,
+   "fetched": 144,
    "status": "ok",
    "kept": 9
   },
   "NHG Health Careers": {
-   "fetched": 135,
+   "fetched": 136,
    "status": "ok",
    "kept": 11
   },
@@ -95,7 +74,7 @@
  },
  "removed_for_degree": {
   "postdoc / research fellow title": 51,
-  "PhD required": 42
+  "PhD required": 41
  },
  "benchmarks": {
   "Research Assistant / Technician": {
@@ -202,14 +181,14 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 253,
+ "run_seconds": 278,
  "log": [
-  "Run started 2026-12-26T10:56+08:00 SGT",
-  "MyCareersFuture: 632 unique postings from 30 searches",
+  "Run started 2026-12-26T19:14+08:00 SGT",
+  "MyCareersFuture: 635 unique postings from 30 searches",
   "NUS Careers: 123 unique postings",
-  "A*STAR Careers: 148 unique postings",
-  "SingHealth Careers: 146 unique postings",
-  "NHG Health Careers: 135 unique postings",
+  "A*STAR Careers: 147 unique postings",
+  "SingHealth Careers: 144 unique postings",
+  "NHG Health Careers: 136 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
  "ai_enabled": false
