@@ -1,29 +1,19 @@
 {
- "updated": "2026-12-27T10:32+08:00",
+ "updated": "2026-12-27T19:24+08:00",
  "today": "2026-12-27",
  "counts": {
   "active": 119,
-  "new_today": 1,
-  "closed_today": 2,
+  "new_today": 0,
+  "closed_today": 0,
   "tracked": 163,
   "ai_enriched_this_run": 0
  },
- "new_ids": [
-  "astar-54906244"
- ],
- "closed_ids": [
-  "mcf-282969afc98b813f9841377eafa89b09",
-  "mcf-509af1ae7c40ea4e6ea0276cca269b63"
- ],
+ "new_ids": [],
+ "closed_ids": [],
  "news": [
   {
    "type": "summary",
-   "text": "1 new job(s) today, 2 closed, 119 open in total."
-  },
-  {
-   "type": "new",
-   "id": "astar-54906244",
-   "text": "NEW: Research Officer, Laboratory of Translational Cancer Biology (GIS) – A*STAR"
+   "text": "0 new job(s) today, 0 closed, 119 open in total."
   },
   {
    "type": "closing",
@@ -53,7 +43,7 @@
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 620,
+   "fetched": 622,
    "status": "ok",
    "kept": 44
   },
@@ -63,12 +53,12 @@
    "kept": 20
   },
   "A*STAR Careers": {
-   "fetched": 127,
+   "fetched": 126,
    "status": "ok",
    "kept": 22
   },
   "SingHealth Careers": {
-   "fetched": 153,
+   "fetched": 152,
    "status": "ok",
    "kept": 9
   },
@@ -84,7 +74,7 @@
  },
  "removed_for_degree": {
   "postdoc / research fellow title": 52,
-  "PhD required": 40
+  "PhD required": 41
  },
  "benchmarks": {
   "Research Assistant / Technician": {
@@ -191,13 +181,13 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 237,
+ "run_seconds": 240,
  "log": [
-  "Run started 2026-12-27T10:32+08:00 SGT",
-  "MyCareersFuture: 620 unique postings from 30 searches",
+  "Run started 2026-12-27T19:24+08:00 SGT",
+  "MyCareersFuture: 622 unique postings from 30 searches",
   "NUS Careers: 128 unique postings",
-  "A*STAR Careers: 127 unique postings",
-  "SingHealth Careers: 153 unique postings",
+  "A*STAR Careers: 126 unique postings",
+  "SingHealth Careers: 152 unique postings",
   "NHG Health Careers: 136 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
