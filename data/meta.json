@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-26T19:14+08:00",
- "today": "2026-12-26",
+ "updated": "2026-12-27T10:32+08:00",
+ "today": "2026-12-27",
  "counts": {
-  "active": 120,
-  "new_today": 0,
-  "closed_today": 0,
-  "tracked": 162,
+  "active": 119,
+  "new_today": 1,
+  "closed_today": 2,
+  "tracked": 163,
   "ai_enriched_this_run": 0
  },
- "new_ids": [],
- "closed_ids": [],
+ "new_ids": [
+  "astar-54906244"
+ ],
+ "closed_ids": [
+  "mcf-282969afc98b813f9841377eafa89b09",
+  "mcf-509af1ae7c40ea4e6ea0276cca269b63"
+ ],
  "news": [
   {
    "type": "summary",
-   "text": "0 new job(s) today, 0 closed, 120 open in total."
+   "text": "1 new job(s) today, 2 closed, 119 open in total."
   },
   {
-   "type": "closing",
-   "id": "mcf-282969afc98b813f9841377eafa89b09",
-   "text": "Closing 2026-12-26: Research Lab Technician (Food Additive) - Up to 3.8K #HHL – Recruit Express Pte Ltd"
-  },
-  {
-   "type": "closing",
-   "id": "mcf-509af1ae7c40ea4e6ea0276cca269b63",
-   "text": "Closing 2026-12-26: Associate Scientist I – Sigma-Aldrich Pte. Ltd."
+   "type": "new",
+   "id": "astar-54906244",
+   "text": "NEW: Research Officer, Laboratory of Translational Cancer Biology (GIS) – A*STAR"
   },
   {
    "type": "closing",
@@ -39,26 +39,36 @@
    "type": "closing",
    "id": "mcf-7b13730c27041e86d639b9386c31aa07",
    "text": "Closing 2026-12-30: Dr Yue Gen Hua Group: Assistant Research Officer – Temasek Life Sciences Laboratory Limited"
+  },
+  {
+   "type": "closing",
+   "id": "mcf-d8c4652146b599cce71e5a7d20dfbb28",
+   "text": "Closing 2026-12-31: Senior Technical Application Scientist – Illumina Singapore Pte. Ltd."
+  },
+  {
+   "type": "closing",
+   "id": "mcf-721dde15bba9e3779d05345dcf13edc1",
+   "text": "Closing 2026-12-31: Research Assistant in Mid-size Molecule Chemistry Unit – Chugai Pharmabody Research Pte. Ltd."
   }
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 635,
+   "fetched": 620,
    "status": "ok",
-   "kept": 46
+   "kept": 44
   },
   "NUS Careers": {
-   "fetched": 123,
+   "fetched": 128,
    "status": "ok",
-   "kept": 21
+   "kept": 20
   },
   "A*STAR Careers": {
-   "fetched": 147,
+   "fetched": 127,
    "status": "ok",
-   "kept": 21
+   "kept": 22
   },
   "SingHealth Careers": {
-   "fetched": 144,
+   "fetched": 153,
    "status": "ok",
    "kept": 9
   },
@@ -73,8 +83,8 @@
   }
  },
  "removed_for_degree": {
-  "postdoc / research fellow title": 51,
-  "PhD required": 41
+  "postdoc / research fellow title": 52,
+  "PhD required": 40
  },
  "benchmarks": {
   "Research Assistant / Technician": {
@@ -181,13 +191,13 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 278,
+ "run_seconds": 237,
  "log": [
-  "Run started 2026-12-26T19:14+08:00 SGT",
-  "MyCareersFuture: 635 unique postings from 30 searches",
-  "NUS Careers: 123 unique postings",
-  "A*STAR Careers: 147 unique postings",
-  "SingHealth Careers: 144 unique postings",
+  "Run started 2026-12-27T10:32+08:00 SGT",
+  "MyCareersFuture: 620 unique postings from 30 searches",
+  "NUS Careers: 128 unique postings",
+  "A*STAR Careers: 127 unique postings",
+  "SingHealth Careers: 153 unique postings",
   "NHG Health Careers: 136 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],

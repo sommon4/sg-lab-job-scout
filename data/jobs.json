@@ -18,7 +18,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 3,
-  "views": 49,
+  "views": 55,
   "vacancies": 2,
   "skills": [
    "GraphPad Prism",
@@ -64,9 +64,9 @@
   "degree": "Bachelor",
   "contract": "Contract (1-year)",
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -111,7 +111,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 68,
-  "views": 618,
+  "views": 620,
   "vacancies": 2,
   "skills": [
    "Microbiology",
@@ -158,9 +158,9 @@
   "degree": "Bachelor",
   "contract": "Contract (1-year)",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -223,9 +223,9 @@
   "contract": "Contract (1-year)",
   "min_years": null,
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -290,9 +290,9 @@
   "contract": "Contract (1-year)",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -359,9 +359,9 @@
   "contract": "Not stated",
   "min_years": 3,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Scientist",
    "n": 14,
@@ -423,9 +423,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Scientist",
    "n": 14,
@@ -485,9 +485,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -549,9 +549,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -606,9 +606,9 @@
   "contract": "Contract (2-year)",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -669,9 +669,9 @@
   "contract": "Not stated",
   "min_years": 1,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -728,9 +728,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Scientist",
    "n": 14,
@@ -786,9 +786,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -846,9 +846,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -910,9 +910,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -974,9 +974,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -1028,9 +1028,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -1087,9 +1087,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -1143,9 +1143,9 @@
   "contract": "Contract",
   "min_years": null,
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -1201,9 +1201,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -1263,9 +1263,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -1306,7 +1306,7 @@
   "position_level": "Professional",
   "min_years": 0,
   "applications": 2,
-  "views": 64,
+  "views": 67,
   "vacancies": 1,
   "skills": [
    "documentation of test results",
@@ -1351,9 +1351,9 @@
   "degree": "Bachelor",
   "contract": "Contract, Full Time",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -1397,7 +1397,7 @@
   "position_level": "Junior Executive",
   "min_years": 3,
   "applications": 40,
-  "views": 398,
+  "views": 400,
   "vacancies": 2,
   "skills": [
    "Biochemistry",
@@ -1441,9 +1441,9 @@
   "degree": "Bachelor",
   "contract": "Permanent",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -1482,8 +1482,8 @@
   "employment_type": "Full Time",
   "position_level": "Executive",
   "min_years": 3,
-  "applications": 18,
-  "views": 243,
+  "applications": 20,
+  "views": 249,
   "vacancies": 1,
   "skills": [
    "Clinical Research Organization",
@@ -1534,9 +1534,9 @@
   "degree": "Diploma",
   "contract": "Full Time (3-year)",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -1577,7 +1577,7 @@
   "position_level": "Professional",
   "min_years": 2,
   "applications": 5,
-  "views": 101,
+  "views": 105,
   "vacancies": 1,
   "skills": [
    "Standard Operating Procedures",
@@ -1621,9 +1621,9 @@
   "degree": "Not stated",
   "contract": "Contract, Full Time",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Scientist",
    "n": 14,
@@ -1664,7 +1664,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 13,
-  "views": 197,
+  "views": 201,
   "vacancies": 1,
   "skills": [
    "Data Analysis",
@@ -1713,9 +1713,9 @@
   "degree": "Bachelor",
   "contract": "Contract, Permanent",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -1772,9 +1772,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Senior / Principal Scientist",
    "n": 8,
@@ -1830,9 +1830,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -1886,9 +1886,9 @@
   "contract": "Contract",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -1928,7 +1928,7 @@
   "position_level": "Executive",
   "min_years": 5,
   "applications": 9,
-  "views": 159,
+  "views": 164,
   "vacancies": 3,
   "skills": [
    "Results analysis",
@@ -1972,9 +1972,9 @@
   "degree": "Bachelor",
   "contract": "Contract",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Scientist",
    "n": 14,
@@ -2033,9 +2033,9 @@
   "contract": "Contract",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Other lab role",
    "n": 59,
@@ -2075,7 +2075,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 8,
-  "views": 166,
+  "views": 169,
   "vacancies": 2,
   "skills": [
    "Ethics",
@@ -2113,9 +2113,9 @@
   "degree": "Bachelor",
   "contract": "Contract (1-year)",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -2172,9 +2172,9 @@
   "contract": "Not stated",
   "min_years": 2,
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -2226,9 +2226,9 @@
   "contract": "Contract (1-year)",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -2283,9 +2283,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -2337,9 +2337,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -2395,9 +2395,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -2458,9 +2458,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -2515,9 +2515,9 @@
   "contract": "Contract (1-year)",
   "min_years": null,
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -2558,7 +2558,7 @@
   "position_level": "Executive",
   "min_years": 4,
   "applications": 156,
-  "views": 1211,
+  "views": 1215,
   "vacancies": 1,
   "skills": [
    "Communication",
@@ -2606,9 +2606,9 @@
   "degree": "Not stated",
   "contract": "Contract",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -2665,9 +2665,9 @@
   "contract": "Contract",
   "min_years": null,
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -2725,9 +2725,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -2779,9 +2779,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Scientist",
    "n": 14,
@@ -2835,9 +2835,9 @@
   "contract": "Not stated",
   "min_years": 2,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -2890,9 +2890,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -2931,7 +2931,7 @@
   "position_level": "Junior Executive",
   "min_years": 2,
   "applications": 87,
-  "views": 832,
+  "views": 837,
   "vacancies": 3,
   "skills": [
    "Standard Operating Procedures",
@@ -2971,9 +2971,9 @@
   "degree": "Not stated",
   "contract": "Permanent, Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -3011,8 +3011,8 @@
   "employment_type": "Full Time",
   "position_level": "Junior Executive",
   "min_years": 2,
-  "applications": 91,
-  "views": 998,
+  "applications": 92,
+  "views": 1010,
   "vacancies": 2,
   "skills": [
    "Assay Development",
@@ -3048,9 +3048,9 @@
   "degree": "Bachelor",
   "contract": "Full Time",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -3091,7 +3091,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 40,
-  "views": 600,
+  "views": 604,
   "vacancies": 2,
   "skills": [
    "media techniques",
@@ -3139,9 +3139,9 @@
   "degree": "Bachelor",
   "contract": "Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Scientist",
    "n": 14,
@@ -3160,57 +3160,6 @@
    "Industry setting: often better pay progression"
   ],
   "cons": []
- },
- {
-  "id": "nus-59311944",
-  "source": "NUS Careers",
-  "title": "Research Assistant (Tumor Engineering)",
-  "url": "https://careers.nus.edu.sg/NUS/job/COLLEGE-OF-DESIGN-&-ENG-Research-Assistant-%28Tumor-Engineering%29-Kent/59311944/",
-  "description": "Job Description \n\n The Translational Tumour Engineering (TTE) laboratory at the National University of Singapore is seeking a Research Assistant/Engineer. The successful candidate will contribute to the development of an advanced tumor explant platform for the functional evaluation of cancer therapies. Responsibilities include establishing and maintaining explant cultures across multiple tumor types, optimizing hydrogel-based culture protocols to extend tissue viability beyond current limits, performing cryopreservation of explant tissues, and supporting the generation of transcriptomic and spatial profiling data for primary tumors and their matched explants. The role also involves general lab management.\n\n Qualifications \n\n • Possess at least a bachelor's or master’s degree in biomedical engineering, Cell Biology, Biochemistry or a related discipline.\n\n • Has hands-on experience in mammalian tissue or primary cell culture. Familiarity with hydrogel or 3D culture systems, histology and immunostaining, or handling of human tissue samples would be an advantage. \n\n • Meticulous, well organized and comfortable working with primary patient-derived material in a collaborative translational research setting. \n\n • Open to fixed-term contract.",
-  "posted": "2026-12-22",
-  "expiry": null,
-  "salary": null,
-  "employment_type": null,
-  "location": "COLLEGE OF DESIGN & ENG, Kent Ridge Campus, SG",
-  "employer": "NUS",
-  "sector": "University",
-  "score": 18.5,
-  "focus": [
-   "Cell biology",
-   "Cancer biology"
-  ],
-  "hands_on": "Medium",
-  "immuno_terms": [],
-  "role_family": "Research Assistant / Technician",
-  "techniques": [
-   "Cell culture",
-   "Histology / IHC"
-  ],
-  "degree": "Bachelor",
-  "contract": "Contract",
-  "min_years": null,
-  "first_seen": "2026-12-22",
-  "last_seen": "2026-12-26",
-  "active": true,
-  "last_checked": "2026-12-26",
-  "salary_compare": {
-   "family": "Research Assistant / Technician",
-   "n": 31,
-   "p25": 3708,
-   "median": 4750,
-   "p75": 5000,
-   "min": 3000,
-   "max": 5500,
-   "label": "Not stated – typical range shown"
-  },
-  "pros": [
-   "Open to Bachelor holders",
-   "Academic / institute setting: publications and training"
-  ],
-  "cons": [
-   "Salary is not stated in the post",
-   "Contract – check renewal and grant funding"
-  ]
  },
  {
   "id": "nus-59921044",
@@ -3248,9 +3197,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -3306,9 +3255,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -3365,9 +3314,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -3419,9 +3368,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Scientist",
    "n": 14,
@@ -3469,9 +3418,9 @@
   "contract": "Not stated",
   "min_years": 2,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -3490,6 +3439,57 @@
   "cons": [
    "Salary is not stated in the post",
    "Includes animal work (in vivo) – note if this matters to you"
+  ]
+ },
+ {
+  "id": "nus-59311944",
+  "source": "NUS Careers",
+  "title": "Research Assistant (Tumor Engineering)",
+  "url": "https://careers.nus.edu.sg/NUS/job/COLLEGE-OF-DESIGN-&-ENG-Research-Assistant-%28Tumor-Engineering%29-Kent/59311944/",
+  "description": "Job Description \n\n The Translational Tumour Engineering (TTE) laboratory at the National University of Singapore is seeking a Research Assistant/Engineer. The successful candidate will contribute to the development of an advanced tumor explant platform for the functional evaluation of cancer therapies. Responsibilities include establishing and maintaining explant cultures across multiple tumor types, optimizing hydrogel-based culture protocols to extend tissue viability beyond current limits, performing cryopreservation of explant tissues, and supporting the generation of transcriptomic and spatial profiling data for primary tumors and their matched explants. The role also involves general lab management.\n\n Qualifications \n\n • Possess at least a bachelor's or master’s degree in biomedical engineering, Cell Biology, Biochemistry or a related discipline.\n\n • Has hands-on experience in mammalian tissue or primary cell culture. Familiarity with hydrogel or 3D culture systems, histology and immunostaining, or handling of human tissue samples would be an advantage. \n\n • Meticulous, well organized and comfortable working with primary patient-derived material in a collaborative translational research setting. \n\n • Open to fixed-term contract.",
+  "posted": "2026-12-22",
+  "expiry": null,
+  "salary": null,
+  "employment_type": null,
+  "location": "COLLEGE OF DESIGN & ENG, Kent Ridge Campus, SG",
+  "employer": "NUS",
+  "sector": "University",
+  "score": 18.5,
+  "focus": [
+   "Cell biology",
+   "Cancer biology"
+  ],
+  "hands_on": "Medium",
+  "immuno_terms": [],
+  "role_family": "Research Assistant / Technician",
+  "techniques": [
+   "Cell culture",
+   "Histology / IHC"
+  ],
+  "degree": "Bachelor",
+  "contract": "Contract",
+  "min_years": null,
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-27",
+  "active": true,
+  "last_checked": "2026-12-27",
+  "salary_compare": {
+   "family": "Research Assistant / Technician",
+   "n": 31,
+   "p25": 3708,
+   "median": 4750,
+   "p75": 5000,
+   "min": 3000,
+   "max": 5500,
+   "label": "Not stated – typical range shown"
+  },
+  "pros": [
+   "Open to Bachelor holders",
+   "Academic / institute setting: publications and training"
+  ],
+  "cons": [
+   "Salary is not stated in the post",
+   "Contract – check renewal and grant funding"
   ]
  },
  {
@@ -3523,9 +3523,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -3580,9 +3580,9 @@
   "contract": "Not stated",
   "min_years": 1,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -3637,9 +3637,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -3691,9 +3691,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -3744,9 +3744,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -3796,9 +3796,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Scientist",
    "n": 14,
@@ -3853,9 +3853,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -3911,9 +3911,9 @@
   "contract": "Contract",
   "min_years": 8,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Senior / Principal Scientist",
    "n": 8,
@@ -3954,7 +3954,7 @@
   "position_level": "Senior Executive",
   "min_years": 7,
   "applications": 2,
-  "views": 117,
+  "views": 119,
   "vacancies": 1,
   "skills": [
    "Liaising with cross functional teams",
@@ -3999,9 +3999,9 @@
   "degree": "Bachelor",
   "contract": "Full Time",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Other lab role",
    "n": 59,
@@ -4057,9 +4057,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -4097,7 +4097,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 22,
-  "views": 384,
+  "views": 390,
   "vacancies": 2,
   "skills": [
    "Translational Research",
@@ -4135,9 +4135,9 @@
   "degree": "Masters",
   "contract": "Contract",
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -4177,7 +4177,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 10,
-  "views": 316,
+  "views": 323,
   "vacancies": 2,
   "skills": [
    "Biochemistry",
@@ -4213,9 +4213,9 @@
   "degree": "Masters",
   "contract": "Contract (1-year)",
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -4258,7 +4258,7 @@
   "position_level": "Junior Executive",
   "min_years": 1,
   "applications": 38,
-  "views": 485,
+  "views": 503,
   "vacancies": 1,
   "skills": [
    "Analytical Chemistry",
@@ -4301,9 +4301,9 @@
   "degree": "Bachelor",
   "contract": "Contract, Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -4322,59 +4322,6 @@
   ],
   "cons": [
    "Contract, Full Time – check renewal and grant funding",
-   "Includes animal work (in vivo) – note if this matters to you"
-  ]
- },
- {
-  "id": "nus-57531044",
-  "source": "NUS Careers",
-  "title": "Research Associate (Biochemistry)",
-  "url": "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Research-Associate-%28Biochemistry%29-Kent/57531044/",
-  "description": "Job Description \n\n The National University of Singapore invites applications for a Research Associate in the lab of Assistant Prof. Vincenzo Sorrentino, part of the Department of Biochemistry and of the Healthy Longevity Translational Research Programme, Yong Loo Lin School of Medicine. The Dept. of Biochemistry and the Healthy Longevity TRP, with their vanguard integrative research programs, and state-of-the-art facilities to promote basic, clinical and transformative research, aim at leading the field of prevention, early detection and precise management of diseases at every stage of life. By bridging preclinical and clinical research, a major focus of our research is to develop interventions to delay ageing and chronic disease onset, to improve life quality. Appointments will be on a 1-year contract in the first instance, with the possibility of extension. \n\n Purpose of the post \nThe Research Associate (RA) will be responsible to, and work closely with, Assistant Prof. Vincenzo Sorrentino to provide support in research projects, lab management and procurement, operations and safety in Dr. Sorrentino’s laboratories. The RA is expected to facilitate team members’ onboarding and provide experimental support to the team.\n\n Main duties and responsibilities \nThe RA is expected to:\n1. Manage laboratory operation and management in relation to creation, review and revision of risk assessment and SOPs, materials’ inventory, procurement, post-procurement processing, equipment maintenance, asset management, safety trainings, housekeeping of safety tools in Prof Sorrentino’s laboratory;\n2. Provide administrative and experimental support to the projects, such as collaborating with other members of the research team, arranging materials transfers with collaborators, and keep track of ordering materials needed and arranging lab duties for the different members; in particular, activities would include experimental validation using molecular biology, cell culture, enzymatic and metabolic assays for potential drug candidates emerging from a bioinformatics PhD project in the team. Therefore the RA is expected to closely support the PhD student in carrying the needed experimental activities.\n3. Execute on other tasks including facilitating lab visits, audit/inspections as delegated by the PI;\n4. Maintain the highest standard of professional conduct and record keeping in accordance with policies and procedures\n\n Qualifications \n\n The applicant should:\n\n• Have a master's degree with good results in life sciences, biochemistry or related disciplines;\n\n• Be passionate about lab safety, operations and management, self-motivated, naturally take ownership of assignments, and proactively propose solutions to arising obstacles;\n\n• Be able to work independently and in a team, have an investigative nature, attention to detail;\n\n• Have knowledge of computer applications, e.g. MS office, PowerPoint, GraphPad;\n\n• Experiences in preclinical areas of research, e.g. cell/tissue culture, model organisms experimental design and execution (rodents, nematodes), and in particular in molecular biology, mitochondrial and enzymatic assays, would be of great advantage\n\n Remuneration will be commensurate with the candidate’s qualifications and experience. Informal enquiries are welcome and should be made to Prof. Vincenzo Sorrentino , at vsorrent@nus.edu.sg \n\n Formal application : Please submit your application of (1) letter of motivation describing the applicant’s relevant experience and interest in joining the lab; (2) full CV (up to two pages) including personal particulars, academic and employment history, complete list of publications/oral presentations, and contacts of 3 referees; (3) indication of current/expected salary , to this job portal.\n\n We regret that only shortlisted candidates will be notified.",
-  "posted": "2026-12-24",
-  "expiry": null,
-  "salary": null,
-  "employment_type": null,
-  "location": "YONG LOO LIN SCH OF MEDICINE, Kent Ridge Campus, SG",
-  "employer": "NUS",
-  "sector": "University",
-  "score": 17.0,
-  "focus": [
-   "Molecular biology",
-   "Cell biology"
-  ],
-  "hands_on": "Medium",
-  "immuno_terms": [],
-  "role_family": "Research Associate / Officer",
-  "techniques": [
-   "Cell culture",
-   "Animal work (in vivo)"
-  ],
-  "degree": "Masters",
-  "contract": "Contract (1-year)",
-  "min_years": null,
-  "first_seen": "2026-12-24",
-  "last_seen": "2026-12-26",
-  "active": true,
-  "last_checked": "2026-12-26",
-  "salary_compare": {
-   "family": "Research Associate / Officer",
-   "n": 17,
-   "p25": 4575,
-   "median": 4750,
-   "p75": 5250,
-   "min": 3250,
-   "max": 7000,
-   "label": "Not stated – typical range shown"
-  },
-  "pros": [
-   "Academic / institute setting: publications and training"
-  ],
-  "cons": [
-   "Salary is not stated in the post",
-   "Contract (1-year) – check renewal and grant funding",
-   "Asks for at least a Master's degree",
-   "Mentions PhD (preferred or alternative) – check the exact wording",
    "Includes animal work (in vivo) – note if this matters to you"
   ]
  },
@@ -4418,7 +4365,7 @@
    }
   ],
   "applications": 6,
-  "views": 255,
+  "views": 260,
   "skills": [
    "Biochemistry",
    "Communication",
@@ -4433,9 +4380,9 @@
   ],
   "vacancies": 3,
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -4454,6 +4401,59 @@
   ],
   "cons": [
    "Contract – check renewal and grant funding",
+   "Includes animal work (in vivo) – note if this matters to you"
+  ]
+ },
+ {
+  "id": "nus-57531044",
+  "source": "NUS Careers",
+  "title": "Research Associate (Biochemistry)",
+  "url": "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Research-Associate-%28Biochemistry%29-Kent/57531044/",
+  "description": "Job Description \n\n The National University of Singapore invites applications for a Research Associate in the lab of Assistant Prof. Vincenzo Sorrentino, part of the Department of Biochemistry and of the Healthy Longevity Translational Research Programme, Yong Loo Lin School of Medicine. The Dept. of Biochemistry and the Healthy Longevity TRP, with their vanguard integrative research programs, and state-of-the-art facilities to promote basic, clinical and transformative research, aim at leading the field of prevention, early detection and precise management of diseases at every stage of life. By bridging preclinical and clinical research, a major focus of our research is to develop interventions to delay ageing and chronic disease onset, to improve life quality. Appointments will be on a 1-year contract in the first instance, with the possibility of extension. \n\n Purpose of the post \nThe Research Associate (RA) will be responsible to, and work closely with, Assistant Prof. Vincenzo Sorrentino to provide support in research projects, lab management and procurement, operations and safety in Dr. Sorrentino’s laboratories. The RA is expected to facilitate team members’ onboarding and provide experimental support to the team.\n\n Main duties and responsibilities \nThe RA is expected to:\n1. Manage laboratory operation and management in relation to creation, review and revision of risk assessment and SOPs, materials’ inventory, procurement, post-procurement processing, equipment maintenance, asset management, safety trainings, housekeeping of safety tools in Prof Sorrentino’s laboratory;\n2. Provide administrative and experimental support to the projects, such as collaborating with other members of the research team, arranging materials transfers with collaborators, and keep track of ordering materials needed and arranging lab duties for the different members; in particular, activities would include experimental validation using molecular biology, cell culture, enzymatic and metabolic assays for potential drug candidates emerging from a bioinformatics PhD project in the team. Therefore the RA is expected to closely support the PhD student in carrying the needed experimental activities.\n3. Execute on other tasks including facilitating lab visits, audit/inspections as delegated by the PI;\n4. Maintain the highest standard of professional conduct and record keeping in accordance with policies and procedures\n\n Qualifications \n\n The applicant should:\n\n• Have a master's degree with good results in life sciences, biochemistry or related disciplines;\n\n• Be passionate about lab safety, operations and management, self-motivated, naturally take ownership of assignments, and proactively propose solutions to arising obstacles;\n\n• Be able to work independently and in a team, have an investigative nature, attention to detail;\n\n• Have knowledge of computer applications, e.g. MS office, PowerPoint, GraphPad;\n\n• Experiences in preclinical areas of research, e.g. cell/tissue culture, model organisms experimental design and execution (rodents, nematodes), and in particular in molecular biology, mitochondrial and enzymatic assays, would be of great advantage\n\n Remuneration will be commensurate with the candidate’s qualifications and experience. Informal enquiries are welcome and should be made to Prof. Vincenzo Sorrentino , at vsorrent@nus.edu.sg \n\n Formal application : Please submit your application of (1) letter of motivation describing the applicant’s relevant experience and interest in joining the lab; (2) full CV (up to two pages) including personal particulars, academic and employment history, complete list of publications/oral presentations, and contacts of 3 referees; (3) indication of current/expected salary , to this job portal.\n\n We regret that only shortlisted candidates will be notified.",
+  "posted": "2026-12-24",
+  "expiry": null,
+  "salary": null,
+  "employment_type": null,
+  "location": "YONG LOO LIN SCH OF MEDICINE, Kent Ridge Campus, SG",
+  "employer": "NUS",
+  "sector": "University",
+  "score": 17.0,
+  "focus": [
+   "Molecular biology",
+   "Cell biology"
+  ],
+  "hands_on": "Medium",
+  "immuno_terms": [],
+  "role_family": "Research Associate / Officer",
+  "techniques": [
+   "Cell culture",
+   "Animal work (in vivo)"
+  ],
+  "degree": "Masters",
+  "contract": "Contract (1-year)",
+  "min_years": null,
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-27",
+  "active": true,
+  "last_checked": "2026-12-27",
+  "salary_compare": {
+   "family": "Research Associate / Officer",
+   "n": 17,
+   "p25": 4575,
+   "median": 4750,
+   "p75": 5250,
+   "min": 3250,
+   "max": 7000,
+   "label": "Not stated – typical range shown"
+  },
+  "pros": [
+   "Academic / institute setting: publications and training"
+  ],
+  "cons": [
+   "Salary is not stated in the post",
+   "Contract (1-year) – check renewal and grant funding",
+   "Asks for at least a Master's degree",
+   "Mentions PhD (preferred or alternative) – check the exact wording",
    "Includes animal work (in vivo) – note if this matters to you"
   ]
  },
@@ -4488,9 +4488,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -4540,9 +4540,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -4596,9 +4596,9 @@
   "contract": "Not stated",
   "min_years": 3,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Other lab role",
    "n": 59,
@@ -4647,9 +4647,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -4698,9 +4698,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -4739,7 +4739,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 3,
-  "views": 121,
+  "views": 122,
   "vacancies": 2,
   "skills": [
    "Communication",
@@ -4773,9 +4773,9 @@
   "degree": "Bachelor",
   "contract": "Contract (1-year)",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -4817,7 +4817,7 @@
   "position_level": "Junior Executive",
   "min_years": 1,
   "applications": 42,
-  "views": 309,
+  "views": 316,
   "vacancies": 2,
   "skills": [
    "Standard Operating Procedures",
@@ -4858,9 +4858,9 @@
   "degree": "Bachelor",
   "contract": "Full Time",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -4898,7 +4898,7 @@
   "position_level": "Executive",
   "min_years": 1,
   "applications": 27,
-  "views": 353,
+  "views": 358,
   "vacancies": 1,
   "skills": [
    "Fish biology",
@@ -4942,9 +4942,9 @@
   "degree": "Bachelor",
   "contract": "Contract, Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -4985,7 +4985,7 @@
   "position_level": "Executive",
   "min_years": 1,
   "applications": 34,
-  "views": 405,
+  "views": 409,
   "vacancies": 1,
   "skills": [
    "Fish biology",
@@ -5027,9 +5027,9 @@
   "degree": "Bachelor",
   "contract": "Contract, Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -5069,7 +5069,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 85,
-  "views": 572,
+  "views": 577,
   "vacancies": 1,
   "skills": [
    "Molecular Diagnostics",
@@ -5109,9 +5109,9 @@
   "degree": "Bachelor",
   "contract": "Contract, Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -5133,88 +5133,6 @@
   ]
  },
  {
-  "id": "mcf-282969afc98b813f9841377eafa89b09",
-  "source": "MyCareersFuture",
-  "title": "Research Lab Technician (Food Additive) - Up to 3.8K #HHL",
-  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-lab-technician-38k-hhl-recruit-express-282969afc98b813f9841377eafa89b09",
-  "api_url": "https://api.mycareersfuture.gov.sg/v2/jobs/282969afc98b813f9841377eafa89b09",
-  "description": "📍Location: Woodland\n ⏰Working hour : Mon-Fri, Office hour\n 💰Salary: Up to 3800 per month\n Job scope \n\n• Conduct laboratory experiments and support product development.\n\n• Review scientific literature and analyse experimental data.\n\n• Evaluate laboratory methods and follow SOPs.\n\n• Prepare technical reports and presentations.\n\n• Maintain laboratory equipment, supplies and safety standards.\n Requirements \n\n• Min. Degree in Animal Science, Nutrition, Microbiology, Molecular Biology, Biochemistry, Chemistry or a related field.\n\n• Minimum 2 years of research/product development laboratory experience.\n\n• Proficient in in vitro biochemical assays and analytical techniques such as HPLC, GC or LC-MS/MS.\n\n• Enzyme activity testing and GLP/ISO laboratory experience are advantages.\n 📩 Email your resume to alexgoh@recruitexpress.com.sg or Telegram @alexgohhl.\n ➖\n Alex Goh Hock Leong\n CEI No.: R1763413\n Recruit Express Pte Ltd (Healthcare & Life Sciences)\n EA Licence No.: 99C4599",
-  "posted": "2026-11-26",
-  "original_posted": "2026-11-26",
-  "expiry": "2026-12-26",
-  "salary": {
-   "min": 3000,
-   "max": 3800,
-   "source": "stated on MyCareersFuture"
-  },
-  "employment_type": "Permanent",
-  "position_level": "Executive",
-  "min_years": 1,
-  "applications": 3,
-  "views": 152,
-  "vacancies": 1,
-  "skills": [
-   "Biochemistry",
-   "GLP (Good Laboratory Practice)",
-   "LC-MS",
-   "HPLC-MS",
-   "Microbiology",
-   "Human Nutrition",
-   "Chemistry",
-   "Technical Report Writing",
-   "Biological Assays",
-   "Molecular Biology",
-   "Animal Science",
-   "Biological Sciences",
-   "Experimental Research",
-   "Lab Production",
-   "Lab Equipment"
-  ],
-  "categories": [
-   "Sciences / Laboratory / R&D"
-  ],
-  "location": null,
-  "district": "Islandwide",
-  "employer": "Recruit Express Pte Ltd",
-  "sector": "Recruitment agency",
-  "score": 15.5,
-  "focus": [
-   "Molecular biology",
-   "Infection / microbiology"
-  ],
-  "hands_on": "Medium",
-  "immuno_terms": [],
-  "role_family": "Research Assistant / Technician",
-  "techniques": [
-   "Microbiology",
-   "Mass spec / proteomics"
-  ],
-  "degree": "Not stated",
-  "contract": "Permanent",
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
-  "active": true,
-  "last_checked": "2026-12-26",
-  "salary_compare": {
-   "family": "Research Assistant / Technician",
-   "n": 31,
-   "p25": 3708,
-   "median": 4750,
-   "p75": 5000,
-   "min": 3000,
-   "max": 5500,
-   "diff_pct": -28,
-   "label": "Below market"
-  },
-  "pros": [
-   "Permanent / full-time role",
-   "Low competition so far: 3 applications"
-  ],
-  "cons": [
-   "Pay is about 28% below the median for Research Assistant / Technician posts"
-  ]
- },
- {
   "id": "mcf-34c69159374feb06be738fc947c1ffd8",
   "source": "MyCareersFuture",
   "title": "SG54 Scientist, R&D Bioapplications",
@@ -5233,7 +5151,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 10,
-  "views": 196,
+  "views": 201,
   "vacancies": 1,
   "skills": [
    "Leadership",
@@ -5274,9 +5192,9 @@
   "degree": "Masters",
   "contract": "Full Time",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Scientist",
    "n": 14,
@@ -5297,54 +5215,6 @@
   "cons": [
    "Asks for at least a Master's degree",
    "Mentions PhD (preferred or alternative) – check the exact wording"
-  ]
- },
- {
-  "id": "nus-59307744",
-  "source": "NUS Careers",
-  "title": "Research Assistant (Dept of Biochemistry)",
-  "url": "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Research-Assistant-%28Dept-of-Biochemistry%29-Kent/59307744/",
-  "description": "Job Description \n\n The National University of Singapore invites applications for a Research Assistant/Associate position in the Department of Biochemistry, Yong Loo Lin School of Medicine. Our laboratory conducts interdisciplinary research at the interface of human genetics, functional genomics, molecular biology and cardiometabolic disease, with a particular interest in understanding the molecular mechanisms underlying obesity, dyslipidaemia, atherosclerosis and related metabolic disorders. We combine genetic and multi-omics approaches with cellular and animal models and high-throughput functional studies to identify and validate disease-relevant pathways and therapeutic targets.\n\n The successful candidate will join a dynamic research team and play a key role in supporting the day-to-day operation of the laboratory while also contributing to ongoing research projects. The appointment will be made on a contract basis in the first instance, with the possibility of extension subject to satisfactory performance and funding availability.\n\n Purpose of the post \n\n The Research Assistant/Associate will work closely with the Principal Investigator and other members of the research team to ensure the smooth and efficient operation of the laboratory. The successful candidate will be responsible for general laboratory management, including procurement, inventory management, equipment maintenance, laboratory safety and administrative coordination. Depending on experience and research needs, the candidate will also have opportunities to support and participate in ongoing research projects.\n\n Main duties and responsibilities \n\n The Research Assistant/Associate will be accountable to the Principal Investigator and will be expected to:\n\n• Oversee the day-to-day management and general operation of the laboratory;\n\n• Manage procurement of laboratory consumables, reagents and equipment, including quotations, ordering, deliveries and relevant documentation;\n\n• Maintain laboratory inventories and ensure adequate stocks of commonly used reagents, consumables and supplies;\n\n• Coordinate the maintenance, servicing, calibration and repair of laboratory equipment, including liaison with vendors and relevant university units;\n\n• Maintain laboratory documentation and support compliance with institutional laboratory safety, biosafety and administrative requirements, including laboratory access and onboarding of new staff and students.\n\n Qualifications \n\n The applicant should:\n\n (a) Have a Bachelor's degree or Master's degree in Biochemistry, Biomedical Sciences, Life Sciences, Molecular Biology or a related discipline;\n\n (b) Have prior laboratory research experience; experience in laboratory management, procurement, equipment maintenance or research administration would be advantageous;\n\n (c) Be highly organised, responsible and detail-oriented, with the ability to manage multiple tasks and priorities;\n\n (d) Be able to work independently while also functioning effectively as part of a research team;\n\n (e) Have good interpersonal and communication skills and be comfortable coordinating with researchers, administrative staff, vendors and service providers;\n\n (f) Be proficient in common computer applications, including Microsoft Office applications such as Word, Excel and PowerPoint;\n\n Candidates who are proactive, dependable and interested in contributing to both the scientific and operational aspects of an academic research laboratory are particularly encouraged to apply.\n\n Remuneration will be commensurate with the candidate’s qualifications and experience. Informal enquiries are welcome and should be made to Dr. Haojie Yu at bchhaoy@nus.edu.sg .\n\n Formal application: Please submit your application through the job portal, indicating your current and expected salary, together with a detailed CV including personal particulars, academic and employment history, and the full contact details of three (3) referees.\n\n We regret that only shortlisted candidates will be notified.",
-  "posted": "2026-12-22",
-  "expiry": null,
-  "salary": null,
-  "employment_type": null,
-  "location": "YONG LOO LIN SCH OF MEDICINE, Kent Ridge Campus, SG",
-  "employer": "NUS",
-  "sector": "University",
-  "score": 15.5,
-  "focus": [
-   "Molecular biology"
-  ],
-  "hands_on": "Low",
-  "immuno_terms": [],
-  "role_family": "Research Assistant / Technician",
-  "techniques": [],
-  "degree": "Bachelor",
-  "contract": "Contract",
-  "min_years": null,
-  "first_seen": "2026-12-22",
-  "last_seen": "2026-12-26",
-  "active": true,
-  "last_checked": "2026-12-26",
-  "salary_compare": {
-   "family": "Research Assistant / Technician",
-   "n": 31,
-   "p25": 3708,
-   "median": 4750,
-   "p75": 5000,
-   "min": 3000,
-   "max": 5500,
-   "label": "Not stated – typical range shown"
-  },
-  "pros": [
-   "Open to Bachelor holders",
-   "Academic / institute setting: publications and training"
-  ],
-  "cons": [
-   "Salary is not stated in the post",
-   "Little hands-on lab work is mentioned",
-   "Contract – check renewal and grant funding"
   ]
  },
  {
@@ -5374,9 +5244,9 @@
   "contract": "Contract (1-year)",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -5396,6 +5266,54 @@
    "Salary is not stated in the post",
    "Little hands-on lab work is mentioned",
    "Contract (1-year) – check renewal and grant funding"
+  ]
+ },
+ {
+  "id": "nus-59307744",
+  "source": "NUS Careers",
+  "title": "Research Assistant (Dept of Biochemistry)",
+  "url": "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Research-Assistant-%28Dept-of-Biochemistry%29-Kent/59307744/",
+  "description": "Job Description \n\n The National University of Singapore invites applications for a Research Assistant/Associate position in the Department of Biochemistry, Yong Loo Lin School of Medicine. Our laboratory conducts interdisciplinary research at the interface of human genetics, functional genomics, molecular biology and cardiometabolic disease, with a particular interest in understanding the molecular mechanisms underlying obesity, dyslipidaemia, atherosclerosis and related metabolic disorders. We combine genetic and multi-omics approaches with cellular and animal models and high-throughput functional studies to identify and validate disease-relevant pathways and therapeutic targets.\n\n The successful candidate will join a dynamic research team and play a key role in supporting the day-to-day operation of the laboratory while also contributing to ongoing research projects. The appointment will be made on a contract basis in the first instance, with the possibility of extension subject to satisfactory performance and funding availability.\n\n Purpose of the post \n\n The Research Assistant/Associate will work closely with the Principal Investigator and other members of the research team to ensure the smooth and efficient operation of the laboratory. The successful candidate will be responsible for general laboratory management, including procurement, inventory management, equipment maintenance, laboratory safety and administrative coordination. Depending on experience and research needs, the candidate will also have opportunities to support and participate in ongoing research projects.\n\n Main duties and responsibilities \n\n The Research Assistant/Associate will be accountable to the Principal Investigator and will be expected to:\n\n• Oversee the day-to-day management and general operation of the laboratory;\n\n• Manage procurement of laboratory consumables, reagents and equipment, including quotations, ordering, deliveries and relevant documentation;\n\n• Maintain laboratory inventories and ensure adequate stocks of commonly used reagents, consumables and supplies;\n\n• Coordinate the maintenance, servicing, calibration and repair of laboratory equipment, including liaison with vendors and relevant university units;\n\n• Maintain laboratory documentation and support compliance with institutional laboratory safety, biosafety and administrative requirements, including laboratory access and onboarding of new staff and students.\n\n Qualifications \n\n The applicant should:\n\n (a) Have a Bachelor's degree or Master's degree in Biochemistry, Biomedical Sciences, Life Sciences, Molecular Biology or a related discipline;\n\n (b) Have prior laboratory research experience; experience in laboratory management, procurement, equipment maintenance or research administration would be advantageous;\n\n (c) Be highly organised, responsible and detail-oriented, with the ability to manage multiple tasks and priorities;\n\n (d) Be able to work independently while also functioning effectively as part of a research team;\n\n (e) Have good interpersonal and communication skills and be comfortable coordinating with researchers, administrative staff, vendors and service providers;\n\n (f) Be proficient in common computer applications, including Microsoft Office applications such as Word, Excel and PowerPoint;\n\n Candidates who are proactive, dependable and interested in contributing to both the scientific and operational aspects of an academic research laboratory are particularly encouraged to apply.\n\n Remuneration will be commensurate with the candidate’s qualifications and experience. Informal enquiries are welcome and should be made to Dr. Haojie Yu at bchhaoy@nus.edu.sg .\n\n Formal application: Please submit your application through the job portal, indicating your current and expected salary, together with a detailed CV including personal particulars, academic and employment history, and the full contact details of three (3) referees.\n\n We regret that only shortlisted candidates will be notified.",
+  "posted": "2026-12-22",
+  "expiry": null,
+  "salary": null,
+  "employment_type": null,
+  "location": "YONG LOO LIN SCH OF MEDICINE, Kent Ridge Campus, SG",
+  "employer": "NUS",
+  "sector": "University",
+  "score": 15.5,
+  "focus": [
+   "Molecular biology"
+  ],
+  "hands_on": "Low",
+  "immuno_terms": [],
+  "role_family": "Research Assistant / Technician",
+  "techniques": [],
+  "degree": "Bachelor",
+  "contract": "Contract",
+  "min_years": null,
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-27",
+  "active": true,
+  "last_checked": "2026-12-27",
+  "salary_compare": {
+   "family": "Research Assistant / Technician",
+   "n": 31,
+   "p25": 3708,
+   "median": 4750,
+   "p75": 5000,
+   "min": 3000,
+   "max": 5500,
+   "label": "Not stated – typical range shown"
+  },
+  "pros": [
+   "Open to Bachelor holders",
+   "Academic / institute setting: publications and training"
+  ],
+  "cons": [
+   "Salary is not stated in the post",
+   "Little hands-on lab work is mentioned",
+   "Contract – check renewal and grant funding"
   ]
  },
  {
@@ -5428,9 +5346,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -5483,9 +5401,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -5535,9 +5453,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -5589,9 +5507,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -5641,9 +5559,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -5692,9 +5610,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -5732,7 +5650,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 153,
-  "views": 928,
+  "views": 931,
   "vacancies": 2,
   "skills": [
    "Release Testing",
@@ -5774,9 +5692,9 @@
   "degree": "Diploma",
   "contract": "Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -5816,7 +5734,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 153,
-  "views": 1015,
+  "views": 1018,
   "vacancies": 2,
   "skills": [
    "Release Testing",
@@ -5858,9 +5776,9 @@
   "degree": "Diploma",
   "contract": "Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -5879,53 +5797,6 @@
   ],
   "cons": [
    "High competition: 153 applications already"
-  ]
- },
- {
-  "id": "astar-58366144",
-  "source": "A*STAR Careers",
-  "title": "Research Officer, Lab of AI & Compute (GIS)",
-  "url": "https://careers.a-star.edu.sg/job/Research-Officer%2C-Lab-of-AI-&-Compute-%28GIS%29/58366144/",
-  "description": "Description\n\n About the Lab \nOur Lab of AI & Compute at the Genome Institute of Singapore (GIS), A*STAR works in computational transcriptomics, with a focus on method development for long-read transcriptome analysis and RNA modification detection. We build the software and pipelines that turn sequencing data into biological insight.\n\n The Role \nWe are seeking a Research Officer to provide computational and technical support to the lab. This is a hands-on, execution-focused position rather than an independent research role. You will run and maintain our analysis pipelines, process sequencing datasets, and help implement and test the tools developed by the team.\nThe role suits someone with a software engineering or computer science background who writes reliable code, works in an organised and systematic way, and enjoys supporting scientific work. Research direction and study design are set by the lab; your focus will be on delivering accurate, reproducible computational work that the rest of the team depends on.\n\n Key responsibilities: \n• Run, maintain, and troubleshoot bioinformatics pipelines for RNA-seq and long-read sequencing data\n• Process, organise, and quality check sequencing datasets, and keep clear records of data and analyses\n• Implement, test, and document software tools and analysis scripts under the guidance of senior lab members\n• Support benchmarking of methods by preparing datasets, running comparisons, and summarising results\n• Maintain code, documentation, and computing resources so that analyses are reproducible\n• Provide day-to-day computational support to lab members and collaborators\n\n Requirements \n• Degree in computer science, software engineering, bioinformatics, computational biology, or a related quantitative discipline\n• Solid programming ability, particularly in Python, and comfort writing clear, reliable code\n• Comfortable working in a Linux / command line environment and with Git\n• Hands-on experience with bioinformatics tools and workflows\n• Experience with RNA-seq data analysis\n• Genuine interest in bioinformatics and computational biology\n• Disciplined and organised, with strong attention to detail and record-keeping\n• Resilient and able to work steadily through technical problems\n• A collaborative team player who works well with others and follows through on tasks\n\n Desirable (nice to have) \n• Familiarity with long-read sequencing platforms (e.g. Oxford Nanopore, PacBio)\n• Experience with workflow managers (e.g.Nextflow, Snakemake) or containers (Docker, Singularity)\n• Experience working on HPC clusters or in cloud environments\n• Exposure to machine learning frameworks (e.g. PyTorch)\n• Scripting in R or Bash\n\n What We Offer \n• A stable, well supported role in an active computational genomics lab\n• Training and mentorship in long-read sequencing and RNA genomics\n• A collaborative, interdisciplinary environment spanning computing and genomics\n• Access to world-class sequencing data and computational infrastructure\n\n How to Apply \nPlease send your CV and a brief cover letter describing your technical experience and interests to Chen Ying at chen_ying@a-star.edu.sg. Links to a GitHub profile or examples of code you have written are welcome.\nWe thank all applicants for their interest; only shortlisted candidates will be contacted.",
-  "posted": "2026-12-22",
-  "expiry": null,
-  "salary": null,
-  "employment_type": null,
-  "location": "SG",
-  "employer": "A*STAR",
-  "sector": "Research institute",
-  "score": 15.0,
-  "focus": [
-   "Molecular biology"
-  ],
-  "hands_on": "Medium",
-  "immuno_terms": [],
-  "role_family": "Research Associate / Officer",
-  "techniques": [
-   "Sequencing / NGS"
-  ],
-  "degree": "Not stated",
-  "contract": "Not stated",
-  "min_years": null,
-  "first_seen": "2026-12-22",
-  "last_seen": "2026-12-26",
-  "active": true,
-  "last_checked": "2026-12-26",
-  "salary_compare": {
-   "family": "Research Associate / Officer",
-   "n": 17,
-   "p25": 4575,
-   "median": 4750,
-   "p75": 5250,
-   "min": 3250,
-   "max": 7000,
-   "label": "Not stated – typical range shown"
-  },
-  "pros": [
-   "Academic / institute setting: publications and training"
-  ],
-  "cons": [
-   "Salary is not stated in the post"
   ]
  },
  {
@@ -5956,9 +5827,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -5971,6 +5842,53 @@
   },
   "pros": [
    "Immunology focus",
+   "Academic / institute setting: publications and training"
+  ],
+  "cons": [
+   "Salary is not stated in the post"
+  ]
+ },
+ {
+  "id": "astar-58366144",
+  "source": "A*STAR Careers",
+  "title": "Research Officer, Lab of AI & Compute (GIS)",
+  "url": "https://careers.a-star.edu.sg/job/Research-Officer%2C-Lab-of-AI-&-Compute-%28GIS%29/58366144/",
+  "description": "Description\n\n About the Lab \nOur Lab of AI & Compute at the Genome Institute of Singapore (GIS), A*STAR works in computational transcriptomics, with a focus on method development for long-read transcriptome analysis and RNA modification detection. We build the software and pipelines that turn sequencing data into biological insight.\n\n The Role \nWe are seeking a Research Officer to provide computational and technical support to the lab. This is a hands-on, execution-focused position rather than an independent research role. You will run and maintain our analysis pipelines, process sequencing datasets, and help implement and test the tools developed by the team.\nThe role suits someone with a software engineering or computer science background who writes reliable code, works in an organised and systematic way, and enjoys supporting scientific work. Research direction and study design are set by the lab; your focus will be on delivering accurate, reproducible computational work that the rest of the team depends on.\n\n Key responsibilities: \n• Run, maintain, and troubleshoot bioinformatics pipelines for RNA-seq and long-read sequencing data\n• Process, organise, and quality check sequencing datasets, and keep clear records of data and analyses\n• Implement, test, and document software tools and analysis scripts under the guidance of senior lab members\n• Support benchmarking of methods by preparing datasets, running comparisons, and summarising results\n• Maintain code, documentation, and computing resources so that analyses are reproducible\n• Provide day-to-day computational support to lab members and collaborators\n\n Requirements \n• Degree in computer science, software engineering, bioinformatics, computational biology, or a related quantitative discipline\n• Solid programming ability, particularly in Python, and comfort writing clear, reliable code\n• Comfortable working in a Linux / command line environment and with Git\n• Hands-on experience with bioinformatics tools and workflows\n• Experience with RNA-seq data analysis\n• Genuine interest in bioinformatics and computational biology\n• Disciplined and organised, with strong attention to detail and record-keeping\n• Resilient and able to work steadily through technical problems\n• A collaborative team player who works well with others and follows through on tasks\n\n Desirable (nice to have) \n• Familiarity with long-read sequencing platforms (e.g. Oxford Nanopore, PacBio)\n• Experience with workflow managers (e.g.Nextflow, Snakemake) or containers (Docker, Singularity)\n• Experience working on HPC clusters or in cloud environments\n• Exposure to machine learning frameworks (e.g. PyTorch)\n• Scripting in R or Bash\n\n What We Offer \n• A stable, well supported role in an active computational genomics lab\n• Training and mentorship in long-read sequencing and RNA genomics\n• A collaborative, interdisciplinary environment spanning computing and genomics\n• Access to world-class sequencing data and computational infrastructure\n\n How to Apply \nPlease send your CV and a brief cover letter describing your technical experience and interests to Chen Ying at chen_ying@a-star.edu.sg. Links to a GitHub profile or examples of code you have written are welcome.\nWe thank all applicants for their interest; only shortlisted candidates will be contacted.",
+  "posted": "2026-12-22",
+  "expiry": null,
+  "salary": null,
+  "employment_type": null,
+  "location": "SG",
+  "employer": "A*STAR",
+  "sector": "Research institute",
+  "score": 15.0,
+  "focus": [
+   "Molecular biology"
+  ],
+  "hands_on": "Medium",
+  "immuno_terms": [],
+  "role_family": "Research Associate / Officer",
+  "techniques": [
+   "Sequencing / NGS"
+  ],
+  "degree": "Not stated",
+  "contract": "Not stated",
+  "min_years": null,
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-27",
+  "active": true,
+  "last_checked": "2026-12-27",
+  "salary_compare": {
+   "family": "Research Associate / Officer",
+   "n": 17,
+   "p25": 4575,
+   "median": 4750,
+   "p75": 5250,
+   "min": 3250,
+   "max": 7000,
+   "label": "Not stated – typical range shown"
+  },
+  "pros": [
    "Academic / institute setting: publications and training"
   ],
   "cons": [
@@ -6005,9 +5923,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -6045,7 +5963,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 1,
-  "views": 96,
+  "views": 97,
   "vacancies": 1,
   "skills": [
    "Scientific Writing and Communication",
@@ -6086,9 +6004,9 @@
   "degree": "Masters",
   "contract": "Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Other lab role",
    "n": 59,
@@ -6131,7 +6049,7 @@
   "position_level": "Non-executive",
   "min_years": 5,
   "applications": 5,
-  "views": 95,
+  "views": 97,
   "vacancies": 1,
   "skills": [
    "Constructability",
@@ -6170,9 +6088,9 @@
   "degree": "Diploma",
   "contract": "Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Other lab role",
    "n": 59,
@@ -6223,9 +6141,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -6272,9 +6190,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -6350,9 +6268,9 @@
   "degree": "Not stated",
   "contract": "Permanent, Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -6395,7 +6313,7 @@
   "position_level": "Executive",
   "min_years": 1,
   "applications": 123,
-  "views": 958,
+  "views": 962,
   "vacancies": 2,
   "skills": [
    "Enquiries From Patients",
@@ -6432,9 +6350,9 @@
   "degree": "Diploma",
   "contract": "Permanent, Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -6476,7 +6394,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 3,
-  "views": 131,
+  "views": 136,
   "vacancies": 2,
   "skills": [
    "Deep Learning",
@@ -6511,9 +6429,9 @@
   "degree": "Bachelor",
   "contract": "Contract",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -6537,88 +6455,6 @@
   ]
  },
  {
-  "id": "mcf-509af1ae7c40ea4e6ea0276cca269b63",
-  "source": "MyCareersFuture",
-  "title": "Associate Scientist I",
-  "url": "https://www.mycareersfuture.gov.sg/job/sciences/associate-scientist-sigma-aldrich-509af1ae7c40ea4e6ea0276cca269b63",
-  "api_url": "https://api.mycareersfuture.gov.sg/v2/jobs/509af1ae7c40ea4e6ea0276cca269b63",
-  "description": "Work Your Magic with us! \n Ready to explore, break barriers, and discover more? We know you’ve got big plans – so do we! Our colleagues across the globe love innovating with science and technology to enrich people’s lives with our solutions in Healthcare, Life Science, and Electronics. Together, we dream big and are passionate about caring for our rich mix of people, customers, patients, and planet. That's why we are always looking for curious minds that see themselves imagining the unimaginable with us. \n Your Role \n Reporting into the Lab Manager-Biosafety Testing, the Associate Scientist I – Biosafety Testing responsible is to perform a wide variety of routine tasks to support GLP and GMP operations and primarily focusses on Microbiology / Mycoplasma work related to biosafety testing. Responsibilities include performing Microbiology / Mycoplasma assays required to characterize product, laboratory housekeeping, and preparation of reagents, stock control and general equipment maintenance. The ability to maintain effective working relationships with support services, scientists, and laboratory personnel will be critical for success in the role.Training will be provided upon onboarding to ensure you are train to qualify level before performing any routine testing. \n Brief role description: \n You should be able to perform the following functions independently, with minimal guidance. \n\n•  Works within the laboratory following Standard Operating Procedures and relevant compliance regulations to ensure routine studies are completed on time and accurately recorded to meet appropriate scientific and GLP/GMP regulatory standards  \n\n• Maintains Laboratory SOP books ensuring removal of superseded versions (where appropriate)  \n\n• Performs routine peer review of raw data records as required  \n\n• Maintains stock control in the laboratory and order consumables and reagents through i-procurement  \n\n• Informs relevant personnel immediately when any deviation occurred during routine testing and acts according to instruction to raise a deviation  \n\n• Carries out housekeeping and equipment checks as appropriate to ensure that laboratory compliance is maintained at all times \n\n• Performs environmental and personnel monitoring activities \n\n• Proactively implements improvements to laboratory processes and procedures to improve efficiencies and reduce waste  \n\n• Ensure lab is at constant audit readiness state \n\n• Participate in internal Quality Audit \n\n• Maintains a clean, tidy and safe work environment \n\n• Ensures a safe and healthy work environment at all times by not only complying with but actively embracing health and safety policies and procedures, ensuring the safety of yourself and others within the workplace  \n\n The above list of job functions is not exclusive or exhaustive and the post holder will be required to undertake such tasks as may reasonably be expected within the scope of the post. Job descriptions will be regularly reviewed to ensure they are an accurate representation of the post.  \n Who You Are \n\n• Minimum Degree in Biological Sciences or higher qualification in relevant scientific subject. \n\n• 0 to 2 years of working experience in biologics or biopharmaceutical industry \n\n• 1 plus year experience in a scientific laboratory role, ideally in a regulated environment (GLP / GMP or equivalent) \n\n• Good oral and written communication skills in English \n\n• Proficient in Microsoft programs (Word, Excel, PowerPoint, etc) \n\n• ERP (Oracle / LIMS / Trackwise) \n\n• Adheres to safety SOPs and follows safe work practices \n\n• Always ensures a safe and healthy work environment \n\n What we offer: We are curious minds that come from a broad range of backgrounds, perspectives, and life experiences. We believe that this variety drives excellence and innovation, strengthening our ability to lead in science and technology. We are committed to creating access and opportunities for all to develop and grow at your own pace. Join us in building a culture of inclusion and belonging that impacts millions and empowers everyone to work their magic and champion human progress!\n Apply now and become a part of a team that is dedicated to Sparking Discovery and Elevating Humanity!",
-  "posted": "2026-11-26",
-  "original_posted": "2026-11-26",
-  "expiry": "2026-12-26",
-  "salary": {
-   "min": 3800,
-   "max": 5000,
-   "source": "stated on MyCareersFuture"
-  },
-  "employment_type": "Permanent, Full Time",
-  "position_level": "Junior Executive",
-  "min_years": 1,
-  "applications": 123,
-  "views": 941,
-  "vacancies": 1,
-  "skills": [
-   "Environmental Monitoring",
-   "Laboratory Work",
-   "data quality audits",
-   "Health & Safety Practices",
-   "Laboratory Safety",
-   "Process Improvement",
-   "ERP",
-   "Laboratory Management",
-   "GMP",
-   "Environmental Permitting",
-   "Computer Proficiency",
-   "Test Procedures",
-   "Healthy Work Environment",
-   "Inventory Control Processes",
-   "Biological Sciences"
-  ],
-  "categories": [
-   "Sciences / Laboratory / R&D"
-  ],
-  "location": "ASCENT, SCIENCE PARK DRIVE",
-  "district": "D05 Pasir Panjang, Hong Leong Garden, Clementi New Town",
-  "employer": "Sigma-Aldrich Pte. Ltd.",
-  "sector": "Industry",
-  "score": 13.5,
-  "focus": [
-   "Infection / microbiology",
-   "Bioprocess / GMP"
-  ],
-  "hands_on": "Medium",
-  "immuno_terms": [],
-  "role_family": "Research Associate / Officer",
-  "techniques": [
-   "Microbiology",
-   "Bioprocess / GMP"
-  ],
-  "degree": "Not stated",
-  "contract": "Permanent, Full Time",
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
-  "active": true,
-  "last_checked": "2026-12-26",
-  "salary_compare": {
-   "family": "Research Associate / Officer",
-   "n": 17,
-   "p25": 4575,
-   "median": 4750,
-   "p75": 5250,
-   "min": 3250,
-   "max": 7000,
-   "diff_pct": -7,
-   "label": "Around market"
-  },
-  "pros": [
-   "Permanent / full-time role",
-   "Industry setting: often better pay progression"
-  ],
-  "cons": [
-   "High competition: 123 applications already"
-  ]
- },
- {
   "id": "mcf-40717aca4ea4cc147a6d0cc612488ff1",
   "source": "MyCareersFuture",
   "title": "Biotechnologist",
@@ -6637,7 +6473,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 0,
   "applications": 44,
-  "views": 453,
+  "views": 458,
   "vacancies": 1,
   "skills": [
    "Manufacturing Operations Management",
@@ -6680,9 +6516,9 @@
   "degree": "Diploma",
   "contract": "Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Other lab role",
    "n": 59,
@@ -6702,6 +6538,57 @@
   ],
   "cons": [
    "Little hands-on lab work is mentioned"
+  ]
+ },
+ {
+  "id": "astar-54906244",
+  "source": "A*STAR Careers",
+  "title": "Research Officer, Laboratory of Translational Cancer Biology (GIS)",
+  "url": "https://careers.a-star.edu.sg/job/Research-Officer%2C-Laboratory-of-Translational-Cancer-Biology-%28GIS%29/54906244/",
+  "description": "Description\n\n Position for a Research Officer is available in the laboratory of Translational Cancer Biology at GIS. The laboratory is broadly interested in understanding the contributions of cancer stem cells and the tumour microenvironment, particularly in the aspect of cancer metabolism, to malignant cancer progression. We focus on dissecting the distinctive properties of cancer stem cells in various carcinomas and haematological cancers and seek to exploit metabolic pathway vulnerabilities towards the development of targeted cancer therapies.\n\n Applicants should have relevant training in the field of biomedical sciences. Prior experience in cancer, stem cell, animal models or translational research is desirable. Candidates are expected to be highly motivated, possess strong organization skills, and work effectively in an interdisciplinary environment.\n\n Requirements :\n\n• A Bachelor Degree in Biomedical Sciences or other relevant disciplines\n\n• Prior working experience with standard molecular biology and cell culture techniques\n\n• Possess excellent analytical, technical and problem-solving skills\n\n• Ability to work both independently and as a part of the team\n\n• Exceptional organizational and administrative skills\n\n Interested candidates are invited to send a cover letter stating your research interests and experience, curriculum vitae, and the names and email addresses of three references to Wai Leong TAM ( tamwl@a-star.edu.sg )",
+  "posted": "2026-12-27",
+  "expiry": null,
+  "salary": null,
+  "employment_type": null,
+  "location": "SG",
+  "employer": "A*STAR",
+  "sector": "Research institute",
+  "score": 13.5,
+  "focus": [
+   "Molecular biology",
+   "Cell biology",
+   "Cancer biology"
+  ],
+  "hands_on": "Medium",
+  "immuno_terms": [],
+  "role_family": "Research Associate / Officer",
+  "techniques": [
+   "Cell culture",
+   "Organoids / stem cells"
+  ],
+  "degree": "Bachelor",
+  "contract": "Not stated",
+  "min_years": null,
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27",
+  "active": true,
+  "last_checked": "2026-12-27",
+  "salary_compare": {
+   "family": "Research Associate / Officer",
+   "n": 17,
+   "p25": 4575,
+   "median": 4750,
+   "p75": 5250,
+   "min": 3250,
+   "max": 7000,
+   "label": "Not stated – typical range shown"
+  },
+  "pros": [
+   "Open to Bachelor holders",
+   "Academic / institute setting: publications and training"
+  ],
+  "cons": [
+   "Salary is not stated in the post"
   ]
  },
  {
@@ -6732,9 +6619,9 @@
   "contract": "Not stated",
   "min_years": 2,
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -6786,9 +6673,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Lab / Research Manager",
    "n": 6,
@@ -6826,7 +6713,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 1,
-  "views": 21,
+  "views": 28,
   "vacancies": 1,
   "skills": [
    "Biochemistry",
@@ -6868,9 +6755,9 @@
   "degree": "Bachelor",
   "contract": "Full Time",
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Other lab role",
    "n": 59,
@@ -6910,7 +6797,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 4,
-  "views": 177,
+  "views": 179,
   "vacancies": 1,
   "skills": [
    "Biochemistry",
@@ -6951,9 +6838,9 @@
   "degree": "Diploma",
   "contract": "Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Other lab role",
    "n": 59,
@@ -6994,7 +6881,7 @@
   "position_level": "Senior Executive",
   "min_years": 5,
   "applications": 15,
-  "views": 234,
+  "views": 240,
   "vacancies": 1,
   "skills": [
    "Applications",
@@ -7030,9 +6917,9 @@
   "degree": "Bachelor",
   "contract": "Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Scientist",
    "n": 14,
@@ -7074,7 +6961,7 @@
   "position_level": "Non-executive",
   "min_years": 1,
   "applications": 11,
-  "views": 407,
+  "views": 408,
   "vacancies": 2,
   "skills": [
    "Communication",
@@ -7111,9 +6998,9 @@
   "degree": "Bachelor",
   "contract": "Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Other lab role",
    "n": 59,
@@ -7154,7 +7041,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 1,
-  "views": 36,
+  "views": 42,
   "vacancies": 1,
   "skills": [
    "Process Analyser Maintenance Management",
@@ -7196,9 +7083,9 @@
   "degree": "Diploma",
   "contract": "Temporary, Contract, Part Time, Permanent, Full Time",
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -7238,8 +7125,8 @@
   "employment_type": "Full Time",
   "position_level": "Junior Executive",
   "min_years": 2,
-  "applications": 13,
-  "views": 122,
+  "applications": 15,
+  "views": 132,
   "vacancies": 5,
   "skills": [
    "Critical Appraisal",
@@ -7279,9 +7166,9 @@
   "degree": "Diploma",
   "contract": "Full Time",
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -7295,7 +7182,7 @@
   },
   "pros": [
    "Permanent / full-time role",
-   "Low competition so far: 13 applications",
+   "Low competition so far: 15 applications",
    "Open to Diploma holders"
   ],
   "cons": []
@@ -7319,7 +7206,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 34,
-  "views": 293,
+  "views": 300,
   "vacancies": 1,
   "skills": [
    "Troubleshooting",
@@ -7358,9 +7245,9 @@
   "degree": "Diploma",
   "contract": "Contract, Permanent, Full Time",
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -7408,9 +7295,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -7456,9 +7343,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -7531,9 +7418,9 @@
   "degree": "Not stated",
   "contract": "Permanent, Full Time",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Assistant / Technician",
    "n": 31,
@@ -7573,7 +7460,7 @@
   "position_level": "Non-executive",
   "min_years": 5,
   "applications": 4,
-  "views": 34,
+  "views": 43,
   "vacancies": 1,
   "skills": [
    "Contacting candidates",
@@ -7612,9 +7499,9 @@
   "degree": "Diploma",
   "contract": "Permanent",
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Other lab role",
    "n": 59,
@@ -7655,8 +7542,8 @@
   "employment_type": "Contract, Permanent",
   "position_level": "Non-executive",
   "min_years": 1,
-  "applications": 1,
-  "views": 21,
+  "applications": 2,
+  "views": 32,
   "vacancies": 1,
   "skills": [
    "Communication",
@@ -7695,9 +7582,9 @@
   "degree": "Diploma",
   "contract": "Contract, Permanent",
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Other lab role",
    "n": 59,
@@ -7712,7 +7599,7 @@
   "pros": [
    "Immunology focus",
    "Permanent / full-time role",
-   "Low competition so far: 1 applications",
+   "Low competition so far: 2 applications",
    "Open to Diploma holders",
    "Industry setting: often better pay progression"
   ],
@@ -7748,9 +7635,9 @@
   "contract": "Permanent",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Other lab role",
    "n": 59,
@@ -7798,9 +7685,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Other lab role",
    "n": 59,
@@ -7876,9 +7763,9 @@
   "degree": "Not stated",
   "contract": "Contract",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Lab Technologist / Executive",
    "n": 23,
@@ -7927,9 +7814,9 @@
   "contract": "Not stated",
   "min_years": null,
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "active": true,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "salary_compare": {
    "family": "Research Associate / Officer",
    "n": 17,
@@ -9471,6 +9358,89 @@
   "closed_on": "2026-12-17"
  },
  {
+  "id": "mcf-282969afc98b813f9841377eafa89b09",
+  "source": "MyCareersFuture",
+  "title": "Research Lab Technician (Food Additive) - Up to 3.8K #HHL",
+  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-lab-technician-38k-hhl-recruit-express-282969afc98b813f9841377eafa89b09",
+  "api_url": "https://api.mycareersfuture.gov.sg/v2/jobs/282969afc98b813f9841377eafa89b09",
+  "description": "📍Location: Woodland\n ⏰Working hour : Mon-Fri, Office hour\n 💰Salary: Up to 3800 per month\n Job scope \n\n• Conduct laboratory experiments and support product development.\n\n• Review scientific literature and analyse experimental data.\n\n• Evaluate laboratory methods and follow SOPs.\n\n• Prepare technical reports and presentations.\n\n• Maintain laboratory equipment, supplies and safety standards.\n Requirements \n\n• Min. Degree in Animal Science, Nutrition, Microbiology, Molecular Biology, Biochemistry, Chemistry or a related field.\n\n• Minimum 2 years of research/product development laboratory experience.\n\n• Proficient in in vitro biochemical assays and analytical techniques such as HPLC, GC or LC-MS/MS.\n\n• Enzyme activity testing and GLP/ISO laboratory experience are advantages.\n 📩 Email your resume to alexgoh@recruitexpress.com.sg or Telegram @alexgohhl.\n ➖\n Alex Goh Hock Leong\n CEI No.: R1763413\n Recruit Express Pte Ltd (Healthcare & Life Sciences)\n EA Licence No.: 99C4599",
+  "posted": "2026-11-26",
+  "original_posted": "2026-11-26",
+  "expiry": "2026-12-26",
+  "salary": {
+   "min": 3000,
+   "max": 3800,
+   "source": "stated on MyCareersFuture"
+  },
+  "employment_type": "Permanent",
+  "position_level": "Executive",
+  "min_years": 1,
+  "applications": 3,
+  "views": 152,
+  "vacancies": 1,
+  "skills": [
+   "Biochemistry",
+   "GLP (Good Laboratory Practice)",
+   "LC-MS",
+   "HPLC-MS",
+   "Microbiology",
+   "Human Nutrition",
+   "Chemistry",
+   "Technical Report Writing",
+   "Biological Assays",
+   "Molecular Biology",
+   "Animal Science",
+   "Biological Sciences",
+   "Experimental Research",
+   "Lab Production",
+   "Lab Equipment"
+  ],
+  "categories": [
+   "Sciences / Laboratory / R&D"
+  ],
+  "location": null,
+  "district": "Islandwide",
+  "employer": "Recruit Express Pte Ltd",
+  "sector": "Recruitment agency",
+  "score": 15.5,
+  "focus": [
+   "Molecular biology",
+   "Infection / microbiology"
+  ],
+  "hands_on": "Medium",
+  "immuno_terms": [],
+  "role_family": "Research Assistant / Technician",
+  "techniques": [
+   "Microbiology",
+   "Mass spec / proteomics"
+  ],
+  "degree": "Not stated",
+  "contract": "Permanent",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-26",
+  "active": false,
+  "last_checked": "2026-12-26",
+  "salary_compare": {
+   "family": "Research Assistant / Technician",
+   "n": 31,
+   "p25": 3708,
+   "median": 4750,
+   "p75": 5000,
+   "min": 3000,
+   "max": 5500,
+   "diff_pct": -28,
+   "label": "Below market"
+  },
+  "pros": [
+   "Permanent / full-time role",
+   "Low competition so far: 3 applications"
+  ],
+  "cons": [
+   "Pay is about 28% below the median for Research Assistant / Technician posts"
+  ],
+  "closed_on": "2026-12-27"
+ },
+ {
   "id": "mcf-463223922b621c64f77f510cdabec1a6",
   "source": "MyCareersFuture",
   "title": "Research Assistant (Microbiology & Immunology)",
@@ -10369,6 +10339,89 @@
   ],
   "cons": [],
   "closed_on": "2026-12-22"
+ },
+ {
+  "id": "mcf-509af1ae7c40ea4e6ea0276cca269b63",
+  "source": "MyCareersFuture",
+  "title": "Associate Scientist I",
+  "url": "https://www.mycareersfuture.gov.sg/job/sciences/associate-scientist-sigma-aldrich-509af1ae7c40ea4e6ea0276cca269b63",
+  "api_url": "https://api.mycareersfuture.gov.sg/v2/jobs/509af1ae7c40ea4e6ea0276cca269b63",
+  "description": "Work Your Magic with us! \n Ready to explore, break barriers, and discover more? We know you’ve got big plans – so do we! Our colleagues across the globe love innovating with science and technology to enrich people’s lives with our solutions in Healthcare, Life Science, and Electronics. Together, we dream big and are passionate about caring for our rich mix of people, customers, patients, and planet. That's why we are always looking for curious minds that see themselves imagining the unimaginable with us. \n Your Role \n Reporting into the Lab Manager-Biosafety Testing, the Associate Scientist I – Biosafety Testing responsible is to perform a wide variety of routine tasks to support GLP and GMP operations and primarily focusses on Microbiology / Mycoplasma work related to biosafety testing. Responsibilities include performing Microbiology / Mycoplasma assays required to characterize product, laboratory housekeeping, and preparation of reagents, stock control and general equipment maintenance. The ability to maintain effective working relationships with support services, scientists, and laboratory personnel will be critical for success in the role.Training will be provided upon onboarding to ensure you are train to qualify level before performing any routine testing. \n Brief role description: \n You should be able to perform the following functions independently, with minimal guidance. \n\n•  Works within the laboratory following Standard Operating Procedures and relevant compliance regulations to ensure routine studies are completed on time and accurately recorded to meet appropriate scientific and GLP/GMP regulatory standards  \n\n• Maintains Laboratory SOP books ensuring removal of superseded versions (where appropriate)  \n\n• Performs routine peer review of raw data records as required  \n\n• Maintains stock control in the laboratory and order consumables and reagents through i-procurement  \n\n• Informs relevant personnel immediately when any deviation occurred during routine testing and acts according to instruction to raise a deviation  \n\n• Carries out housekeeping and equipment checks as appropriate to ensure that laboratory compliance is maintained at all times \n\n• Performs environmental and personnel monitoring activities \n\n• Proactively implements improvements to laboratory processes and procedures to improve efficiencies and reduce waste  \n\n• Ensure lab is at constant audit readiness state \n\n• Participate in internal Quality Audit \n\n• Maintains a clean, tidy and safe work environment \n\n• Ensures a safe and healthy work environment at all times by not only complying with but actively embracing health and safety policies and procedures, ensuring the safety of yourself and others within the workplace  \n\n The above list of job functions is not exclusive or exhaustive and the post holder will be required to undertake such tasks as may reasonably be expected within the scope of the post. Job descriptions will be regularly reviewed to ensure they are an accurate representation of the post.  \n Who You Are \n\n• Minimum Degree in Biological Sciences or higher qualification in relevant scientific subject. \n\n• 0 to 2 years of working experience in biologics or biopharmaceutical industry \n\n• 1 plus year experience in a scientific laboratory role, ideally in a regulated environment (GLP / GMP or equivalent) \n\n• Good oral and written communication skills in English \n\n• Proficient in Microsoft programs (Word, Excel, PowerPoint, etc) \n\n• ERP (Oracle / LIMS / Trackwise) \n\n• Adheres to safety SOPs and follows safe work practices \n\n• Always ensures a safe and healthy work environment \n\n What we offer: We are curious minds that come from a broad range of backgrounds, perspectives, and life experiences. We believe that this variety drives excellence and innovation, strengthening our ability to lead in science and technology. We are committed to creating access and opportunities for all to develop and grow at your own pace. Join us in building a culture of inclusion and belonging that impacts millions and empowers everyone to work their magic and champion human progress!\n Apply now and become a part of a team that is dedicated to Sparking Discovery and Elevating Humanity!",
+  "posted": "2026-11-26",
+  "original_posted": "2026-11-26",
+  "expiry": "2026-12-26",
+  "salary": {
+   "min": 3800,
+   "max": 5000,
+   "source": "stated on MyCareersFuture"
+  },
+  "employment_type": "Permanent, Full Time",
+  "position_level": "Junior Executive",
+  "min_years": 1,
+  "applications": 123,
+  "views": 941,
+  "vacancies": 1,
+  "skills": [
+   "Environmental Monitoring",
+   "Laboratory Work",
+   "data quality audits",
+   "Health & Safety Practices",
+   "Laboratory Safety",
+   "Process Improvement",
+   "ERP",
+   "Laboratory Management",
+   "GMP",
+   "Environmental Permitting",
+   "Computer Proficiency",
+   "Test Procedures",
+   "Healthy Work Environment",
+   "Inventory Control Processes",
+   "Biological Sciences"
+  ],
+  "categories": [
+   "Sciences / Laboratory / R&D"
+  ],
+  "location": "ASCENT, SCIENCE PARK DRIVE",
+  "district": "D05 Pasir Panjang, Hong Leong Garden, Clementi New Town",
+  "employer": "Sigma-Aldrich Pte. Ltd.",
+  "sector": "Industry",
+  "score": 13.5,
+  "focus": [
+   "Infection / microbiology",
+   "Bioprocess / GMP"
+  ],
+  "hands_on": "Medium",
+  "immuno_terms": [],
+  "role_family": "Research Associate / Officer",
+  "techniques": [
+   "Microbiology",
+   "Bioprocess / GMP"
+  ],
+  "degree": "Not stated",
+  "contract": "Permanent, Full Time",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-26",
+  "active": false,
+  "last_checked": "2026-12-26",
+  "salary_compare": {
+   "family": "Research Associate / Officer",
+   "n": 17,
+   "p25": 4575,
+   "median": 4750,
+   "p75": 5250,
+   "min": 3250,
+   "max": 7000,
+   "diff_pct": -7,
+   "label": "Around market"
+  },
+  "pros": [
+   "Permanent / full-time role",
+   "Industry setting: often better pay progression"
+  ],
+  "cons": [
+   "High competition: 123 applications already"
+  ],
+  "closed_on": "2026-12-27"
  },
  {
   "id": "mcf-27c337e1777dc3446046d0f907c49725",
