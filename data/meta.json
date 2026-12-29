@@ -1,42 +1,26 @@
 {
- "updated": "2026-12-28T21:38+08:00",
- "today": "2026-12-28",
+ "updated": "2026-12-29T12:38+08:00",
+ "today": "2026-12-29",
  "counts": {
-  "active": 121,
-  "new_today": 2,
+  "active": 124,
+  "new_today": 1,
   "closed_today": 0,
-  "tracked": 166,
+  "tracked": 167,
   "ai_enriched_this_run": 0
  },
  "new_ids": [
-  "mcf-7756302e0382198c79ec5cd73289eb38",
-  "astar-62684844"
+  "mcf-21f352c35945c34bc0749b34636a69e9"
  ],
  "closed_ids": [],
  "news": [
   {
    "type": "summary",
-   "text": "2 new job(s) today, 0 closed, 121 open in total."
+   "text": "1 new job(s) today, 0 closed, 124 open in total."
   },
   {
    "type": "new",
-   "id": "astar-62684844",
-   "text": "NEW: [50005859-RTS3] Research Officer, Cancer Immunology & Immune Modulation – A*STAR"
-  },
-  {
-   "type": "new",
-   "id": "mcf-7756302e0382198c79ec5cd73289eb38",
-   "text": "NEW: Research Assistant (Bioinformatics Specialist) – NUS"
-  },
-  {
-   "type": "immuno",
-   "id": "astar-62684844",
-   "text": "Immunology: [50005859-RTS3] Research Officer, Cancer Immunology & Immune Modulation – A*STAR"
-  },
-  {
-   "type": "immuno",
-   "id": "mcf-7756302e0382198c79ec5cd73289eb38",
-   "text": "Immunology: Research Assistant (Bioinformatics Specialist) – NUS"
+   "id": "mcf-21f352c35945c34bc0749b34636a69e9",
+   "text": "NEW: Research Assistant in Mid-size Molecule Chemistry Unit – Chugai Pharmabody Research Pte. Ltd."
   },
   {
    "type": "closing",
@@ -62,33 +46,43 @@
    "type": "closing",
    "id": "mcf-23c85308461f660cc43225c06831d849",
    "text": "Closing 2027-01-01: Research Associate (Single-molecule biophysics) – NTU"
+  },
+  {
+   "type": "reopened",
+   "id": "mcf-739e1d11e40b8392d3ce2fe91886c8d0",
+   "text": "Re-opened: Research Assistant (Pharmacy and Pharmaceutical Sciences) – NUS"
+  },
+  {
+   "type": "reopened",
+   "id": "mcf-bfb09fc1edc8559fa1abdcd592b3be18",
+   "text": "Re-opened: Scientist, Molecular & NGS – Mirxes Pte. Ltd."
   }
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 637,
+   "fetched": 634,
    "status": "ok",
-   "kept": 45
+   "kept": 48
   },
   "NUS Careers": {
-   "fetched": 132,
+   "fetched": 131,
    "status": "ok",
-   "kept": 20
+   "kept": 21
   },
   "A*STAR Careers": {
-   "fetched": 123,
+   "fetched": 126,
    "status": "ok",
    "kept": 23
   },
   "SingHealth Careers": {
-   "fetched": 148,
+   "fetched": 147,
    "status": "ok",
-   "kept": 9
+   "kept": 8
   },
   "NHG Health Careers": {
-   "fetched": 127,
+   "fetched": 124,
    "status": "ok",
-   "kept": 11
+   "kept": 10
   },
   "NTU Careers": {
    "fetched": 0,
@@ -96,14 +90,14 @@
   }
  },
  "removed_for_degree": {
-  "postdoc / research fellow title": 52,
-  "PhD required": 41
+  "postdoc / research fellow title": 51,
+  "PhD required": 40
  },
  "benchmarks": {
   "Research Assistant / Technician": {
-   "n": 33,
-   "p25": 3715,
-   "median": 4750,
+   "n": 34,
+   "p25": 3724,
+   "median": 4625,
    "p75": 5000,
    "min": 3000,
    "max": 5500
@@ -157,7 +151,7 @@
    "max": 7000
   }
  },
- "salary_pool_size": 161,
+ "salary_pool_size": 162,
  "quick_links": [
   {
    "name": "LinkedIn: immunology Singapore",
@@ -204,14 +198,14 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 255,
+ "run_seconds": 419,
  "log": [
-  "Run started 2026-12-28T21:38+08:00 SGT",
-  "MyCareersFuture: 637 unique postings from 30 searches",
-  "NUS Careers: 132 unique postings",
-  "A*STAR Careers: 123 unique postings",
-  "SingHealth Careers: 148 unique postings",
-  "NHG Health Careers: 127 unique postings",
+  "Run started 2026-12-29T12:38+08:00 SGT",
+  "MyCareersFuture: 634 unique postings from 30 searches",
+  "NUS Careers: 131 unique postings",
+  "A*STAR Careers: 126 unique postings",
+  "SingHealth Careers: 147 unique postings",
+  "NHG Health Careers: 124 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
  "ai_enabled": false
