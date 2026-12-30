@@ -18,7 +18,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 5,
-  "views": 82,
+  "views": 86,
   "vacancies": 2,
   "skills": [
    "GraphPad Prism",
@@ -111,7 +111,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 71,
-  "views": 647,
+  "views": 654,
   "vacancies": 2,
   "skills": [
    "Microbiology",
@@ -841,7 +841,7 @@
   "position_level": "Professional",
   "min_years": 0,
   "applications": 39,
-  "views": 379,
+  "views": 387,
   "vacancies": 1,
   "skills": [
    "Problem Solving",
@@ -1045,8 +1045,8 @@
   "employment_type": "Permanent, Full Time",
   "position_level": "Fresh/entry level",
   "min_years": 1,
-  "applications": 1,
-  "views": 42,
+  "applications": 2,
+  "views": 46,
   "vacancies": 1,
   "skills": [
    "Clinical Research Associate",
@@ -1118,7 +1118,7 @@
    "Strong hands-on wet-lab content",
    "Broad technique exposure: Flow cytometry, ELISA / immunoassay, Cell culture, Molecular cloning",
    "Permanent / full-time role",
-   "Low competition so far: 1 applications",
+   "Low competition so far: 2 applications",
    "Academic / institute setting: publications and training"
   ],
   "cons": [
@@ -1325,8 +1325,8 @@
   "employment_type": "Contract, Full Time",
   "position_level": "Professional",
   "min_years": 0,
-  "applications": 0,
-  "views": 6,
+  "applications": 1,
+  "views": 24,
   "vacancies": 1,
   "skills": [
    "Analytical Approach",
@@ -1392,7 +1392,7 @@
    "Strong hands-on wet-lab content",
    "Broad technique exposure: ELISA / immunoassay, Cell culture, Western blot / protein, Microscopy / imaging",
    "Permanent / full-time role",
-   "Low competition so far: 0 applications",
+   "Low competition so far: 1 applications",
    "Open to Bachelor holders"
   ],
   "cons": [
@@ -1654,7 +1654,7 @@
   "position_level": "Professional",
   "min_years": 0,
   "applications": 2,
-  "views": 78,
+  "views": 79,
   "vacancies": 1,
   "skills": [
    "documentation of test results",
@@ -1745,7 +1745,7 @@
   "position_level": "Junior Executive",
   "min_years": 3,
   "applications": 41,
-  "views": 416,
+  "views": 419,
   "vacancies": 2,
   "skills": [
    "Biochemistry",
@@ -1831,7 +1831,7 @@
   "position_level": "Executive",
   "min_years": 3,
   "applications": 27,
-  "views": 302,
+  "views": 305,
   "vacancies": 1,
   "skills": [
    "Clinical Research Organization",
@@ -2011,8 +2011,8 @@
   "employment_type": "Contract, Permanent",
   "position_level": "Professional",
   "min_years": 1,
-  "applications": 16,
-  "views": 234,
+  "applications": 17,
+  "views": 237,
   "vacancies": 1,
   "skills": [
    "Data Analysis",
@@ -2276,7 +2276,7 @@
   "position_level": "Executive",
   "min_years": 5,
   "applications": 11,
-  "views": 185,
+  "views": 191,
   "vacancies": 3,
   "skills": [
    "Results analysis",
@@ -2386,7 +2386,7 @@
   "last_checked": "2026-12-30",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 60,
+   "n": 61,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -2423,7 +2423,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 11,
-  "views": 195,
+  "views": 198,
   "vacancies": 2,
   "skills": [
    "Ethics",
@@ -2848,8 +2848,8 @@
   "employment_type": "Full Time",
   "position_level": "Senior Executive",
   "min_years": 5,
-  "applications": 49,
-  "views": 561,
+  "applications": 50,
+  "views": 574,
   "vacancies": 1,
   "skills": [
    "qPCR",
@@ -2940,7 +2940,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 1,
-  "views": 47,
+  "views": 54,
   "vacancies": 2,
   "skills": [
    "Genomics",
@@ -3082,7 +3082,7 @@
   "position_level": "Executive",
   "min_years": 4,
   "applications": 156,
-  "views": 1250,
+  "views": 1256,
   "vacancies": 1,
   "skills": [
    "Communication",
@@ -3455,7 +3455,7 @@
   "position_level": "Junior Executive",
   "min_years": 2,
   "applications": 90,
-  "views": 891,
+  "views": 893,
   "vacancies": 3,
   "skills": [
    "Standard Operating Procedures",
@@ -3536,7 +3536,7 @@
   "position_level": "Junior Executive",
   "min_years": 2,
   "applications": 103,
-  "views": 1098,
+  "views": 1111,
   "vacancies": 2,
   "skills": [
    "Assay Development",
@@ -3617,7 +3617,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 42,
-  "views": 658,
+  "views": 661,
   "vacancies": 2,
   "skills": [
    "media techniques",
@@ -4480,7 +4480,7 @@
   "position_level": "Senior Executive",
   "min_years": 7,
   "applications": 4,
-  "views": 139,
+  "views": 143,
   "vacancies": 1,
   "skills": [
    "Liaising with cross functional teams",
@@ -4530,7 +4530,7 @@
   "last_checked": "2026-12-30",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 60,
+   "n": 61,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -4622,8 +4622,8 @@
   "employment_type": "Permanent, Full Time",
   "position_level": "Senior Executive",
   "min_years": 5,
-  "applications": 1,
-  "views": 25,
+  "applications": 2,
+  "views": 39,
   "vacancies": 1,
   "skills": [
    "Genome Sequencing",
@@ -4679,7 +4679,7 @@
   "pros": [
    "Pay is about 14% above the median for Senior / Principal Scientist posts",
    "Permanent / full-time role",
-   "Low competition so far: 1 applications",
+   "Low competition so far: 2 applications",
    "Open to Bachelor holders",
    "Industry setting: often better pay progression"
   ],
@@ -4707,7 +4707,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 22,
-  "views": 428,
+  "views": 431,
   "vacancies": 2,
   "skills": [
    "Translational Research",
@@ -4787,7 +4787,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 11,
-  "views": 338,
+  "views": 340,
   "vacancies": 2,
   "skills": [
    "Biochemistry",
@@ -4868,7 +4868,7 @@
   "position_level": "Junior Executive",
   "min_years": 1,
   "applications": 42,
-  "views": 608,
+  "views": 624,
   "vacancies": 1,
   "skills": [
    "Analytical Chemistry",
@@ -4975,7 +4975,7 @@
    }
   ],
   "applications": 8,
-  "views": 291,
+  "views": 294,
   "skills": [
    "Biochemistry",
    "Communication",
@@ -5211,7 +5211,7 @@
   "last_checked": "2026-12-30",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 60,
+   "n": 61,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -5348,8 +5348,8 @@
   "employment_type": "Contract",
   "position_level": "Professional",
   "min_years": 1,
-  "applications": 4,
-  "views": 136,
+  "applications": 6,
+  "views": 140,
   "vacancies": 2,
   "skills": [
    "Communication",
@@ -5399,7 +5399,7 @@
   },
   "pros": [
    "Immunology focus",
-   "Low competition so far: 4 applications",
+   "Low competition so far: 6 applications",
    "Open to Bachelor holders",
    "Academic / institute setting: publications and training"
   ],
@@ -5426,8 +5426,8 @@
   "employment_type": "Full Time",
   "position_level": "Junior Executive",
   "min_years": 1,
-  "applications": 51,
-  "views": 398,
+  "applications": 53,
+  "views": 409,
   "vacancies": 2,
   "skills": [
    "Standard Operating Procedures",
@@ -5507,8 +5507,8 @@
   "employment_type": "Contract, Full Time",
   "position_level": "Executive",
   "min_years": 1,
-  "applications": 27,
-  "views": 382,
+  "applications": 28,
+  "views": 385,
   "vacancies": 1,
   "skills": [
    "Fish biology",
@@ -5595,7 +5595,7 @@
   "position_level": "Executive",
   "min_years": 1,
   "applications": 34,
-  "views": 428,
+  "views": 433,
   "vacancies": 1,
   "skills": [
    "Fish biology",
@@ -5678,8 +5678,8 @@
   "employment_type": "Full Time",
   "position_level": "Professional",
   "min_years": 3,
-  "applications": 14,
-  "views": 254,
+  "applications": 16,
+  "views": 259,
   "vacancies": 1,
   "skills": [
    "Leadership",
@@ -5737,7 +5737,6 @@
   "pros": [
    "Immunology focus",
    "Permanent / full-time role",
-   "Low competition so far: 14 applications",
    "Industry setting: often better pay progression"
   ],
   "cons": [
@@ -6177,8 +6176,8 @@
   "employment_type": "Full Time",
   "position_level": "Professional",
   "min_years": 3,
-  "applications": 159,
-  "views": 964,
+  "applications": 161,
+  "views": 970,
   "vacancies": 2,
   "skills": [
    "Release Testing",
@@ -6240,7 +6239,7 @@
    "Academic / institute setting: publications and training"
   ],
   "cons": [
-   "High competition: 159 applications already"
+   "High competition: 161 applications already"
   ]
  },
  {
@@ -6262,7 +6261,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 156,
-  "views": 1052,
+  "views": 1058,
   "vacancies": 2,
   "skills": [
    "Release Testing",
@@ -6491,7 +6490,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 2,
-  "views": 113,
+  "views": 115,
   "vacancies": 1,
   "skills": [
    "Scientific Writing and Communication",
@@ -6537,7 +6536,7 @@
   "last_checked": "2026-12-30",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 60,
+   "n": 61,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -6621,7 +6620,7 @@
   "last_checked": "2026-12-30",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 60,
+   "n": 61,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -6759,7 +6758,7 @@
   "position_level": "Senior Executive",
   "min_years": 5,
   "applications": 4,
-  "views": 168,
+  "views": 169,
   "vacancies": 2,
   "skills": [
    "Enquiries From Patients",
@@ -6840,8 +6839,8 @@
   "employment_type": "Permanent, Full Time",
   "position_level": "Executive",
   "min_years": 1,
-  "applications": 124,
-  "views": 984,
+  "applications": 125,
+  "views": 992,
   "vacancies": 2,
   "skills": [
    "Enquiries From Patients",
@@ -6900,7 +6899,7 @@
   ],
   "cons": [
    "Little hands-on lab work is mentioned",
-   "High competition: 124 applications already"
+   "High competition: 125 applications already"
   ]
  },
  {
@@ -6922,7 +6921,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 4,
-  "views": 151,
+  "views": 154,
   "vacancies": 2,
   "skills": [
    "Deep Learning",
@@ -7000,8 +6999,8 @@
   "employment_type": "Full Time",
   "position_level": "Fresh/entry level",
   "min_years": 0,
-  "applications": 46,
-  "views": 504,
+  "applications": 49,
+  "views": 508,
   "vacancies": 1,
   "skills": [
    "Manufacturing Operations Management",
@@ -7049,7 +7048,7 @@
   "last_checked": "2026-12-30",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 60,
+   "n": 61,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -7241,7 +7240,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 9,
-  "views": 402,
+  "views": 405,
   "vacancies": 5,
   "skills": [
    "Biochemistry",
@@ -7375,7 +7374,7 @@
   "last_checked": "2026-12-30",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 60,
+   "n": 61,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -7412,7 +7411,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 5,
-  "views": 187,
+  "views": 188,
   "vacancies": 1,
   "skills": [
    "Biochemistry",
@@ -7458,7 +7457,7 @@
   "last_checked": "2026-12-30",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 60,
+   "n": 61,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -7495,8 +7494,8 @@
   "employment_type": "Full Time",
   "position_level": "Senior Executive",
   "min_years": 5,
-  "applications": 21,
-  "views": 284,
+  "applications": 24,
+  "views": 290,
   "vacancies": 1,
   "skills": [
    "Applications",
@@ -7575,7 +7574,7 @@
   "position_level": "Non-executive",
   "min_years": 1,
   "applications": 11,
-  "views": 420,
+  "views": 422,
   "vacancies": 2,
   "skills": [
    "Communication",
@@ -7617,7 +7616,7 @@
   "last_checked": "2026-12-30",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 60,
+   "n": 61,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -7655,7 +7654,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 0,
   "applications": 1,
-  "views": 20,
+  "views": 25,
   "vacancies": 1,
   "skills": [
    "NMR",
@@ -7732,8 +7731,8 @@
   "employment_type": "Temporary, Contract, Part Time, Permanent, Full Time",
   "position_level": "Executive",
   "min_years": 2,
-  "applications": 1,
-  "views": 65,
+  "applications": 2,
+  "views": 66,
   "vacancies": 1,
   "skills": [
    "Process Analyser Maintenance Management",
@@ -7792,7 +7791,7 @@
   "pros": [
    "Pay is about 60% above the median for Lab Technologist / Executive posts",
    "Permanent / full-time role",
-   "Low competition so far: 1 applications",
+   "Low competition so far: 2 applications",
    "Open to Diploma holders"
   ],
   "cons": [
@@ -7818,7 +7817,7 @@
   "position_level": "Junior Executive",
   "min_years": 2,
   "applications": 23,
-  "views": 221,
+  "views": 235,
   "vacancies": 5,
   "skills": [
    "Critical Appraisal",
@@ -7896,8 +7895,8 @@
   "employment_type": "Contract, Permanent, Full Time",
   "position_level": "Executive",
   "min_years": 2,
-  "applications": 39,
-  "views": 346,
+  "applications": 40,
+  "views": 356,
   "vacancies": 1,
   "skills": [
    "Troubleshooting",
@@ -8151,7 +8150,7 @@
   "position_level": "Non-executive",
   "min_years": 5,
   "applications": 7,
-  "views": 81,
+  "views": 82,
   "vacancies": 1,
   "skills": [
    "Contacting candidates",
@@ -8195,7 +8194,7 @@
   "last_checked": "2026-12-30",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 60,
+   "n": 61,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -8234,7 +8233,7 @@
   "position_level": "Non-executive",
   "min_years": 1,
   "applications": 5,
-  "views": 60,
+  "views": 62,
   "vacancies": 1,
   "skills": [
    "Communication",
@@ -8278,7 +8277,7 @@
   "last_checked": "2026-12-30",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 60,
+   "n": 61,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -8331,7 +8330,7 @@
   "last_checked": "2026-12-30",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 60,
+   "n": 61,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -8381,7 +8380,7 @@
   "last_checked": "2026-12-30",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 60,
+   "n": 61,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -10268,7 +10267,7 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 60,
+   "n": 61,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -10356,7 +10355,7 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 60,
+   "n": 61,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -10443,7 +10442,7 @@
   "last_checked": "2026-12-23",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 60,
+   "n": 61,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -10607,7 +10606,7 @@
   "last_checked": "2026-12-13",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 60,
+   "n": 61,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -10692,7 +10691,7 @@
   "last_checked": "2026-12-12",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 60,
+   "n": 61,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -11169,7 +11168,7 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 60,
+   "n": 61,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -11254,7 +11253,7 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 60,
+   "n": 61,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -11340,7 +11339,7 @@
   "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 60,
+   "n": 61,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -11507,7 +11506,7 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 60,
+   "n": 61,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -11592,7 +11591,7 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 60,
+   "n": 61,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -11677,7 +11676,7 @@
   "last_checked": "2026-12-21",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 60,
+   "n": 61,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -11842,7 +11841,7 @@
   "last_checked": "2026-12-14",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 60,
+   "n": 61,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
