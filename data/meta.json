@@ -1,52 +1,19 @@
 {
- "updated": "2026-12-31T11:41+08:00",
+ "updated": "2026-12-31T20:40+08:00",
  "today": "2026-12-31",
  "counts": {
   "active": 127,
-  "new_today": 3,
-  "closed_today": 3,
+  "new_today": 0,
+  "closed_today": 0,
   "tracked": 172,
   "ai_enriched_this_run": 0
  },
- "new_ids": [
-  "mcf-a6790810d113039c3db093d5e1f3ea53",
-  "astar-62741444",
-  "astar-62741744"
- ],
- "closed_ids": [
-  "mcf-d5b28c9ec635663a5b18c5761fb2536b",
-  "mcf-65a0fd3ff42935c06079e0f6cc511dfb",
-  "mcf-7b13730c27041e86d639b9386c31aa07"
- ],
+ "new_ids": [],
+ "closed_ids": [],
  "news": [
   {
    "type": "summary",
-   "text": "3 new job(s) today, 3 closed, 127 open in total."
-  },
-  {
-   "type": "new",
-   "id": "astar-62741444",
-   "text": "NEW: Research Officer (Skin Diseases & Inflammation), A*SRL – A*STAR"
-  },
-  {
-   "type": "new",
-   "id": "astar-62741744",
-   "text": "NEW: Scientist (Tissue immune interactions in inflammatory skin diseases), A*SRL – A*STAR"
-  },
-  {
-   "type": "new",
-   "id": "mcf-a6790810d113039c3db093d5e1f3ea53",
-   "text": "NEW: Associate Scientist II – Biosafety Testing (Microbiology) – Randstad Pte. Limited"
-  },
-  {
-   "type": "immuno",
-   "id": "astar-62741444",
-   "text": "Immunology: Research Officer (Skin Diseases & Inflammation), A*SRL – A*STAR"
-  },
-  {
-   "type": "immuno",
-   "id": "astar-62741744",
-   "text": "Immunology: Scientist (Tissue immune interactions in inflammatory skin diseases), A*SRL – A*STAR"
+   "text": "0 new job(s) today, 0 closed, 127 open in total."
   },
   {
    "type": "closing",
@@ -76,27 +43,27 @@
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 623,
+   "fetched": 628,
    "status": "ok",
    "kept": 49
   },
   "NUS Careers": {
-   "fetched": 142,
+   "fetched": 141,
    "status": "ok",
    "kept": 21
   },
   "A*STAR Careers": {
-   "fetched": 129,
+   "fetched": 130,
    "status": "ok",
-   "kept": 21
+   "kept": 22
   },
   "SingHealth Careers": {
-   "fetched": 154,
+   "fetched": 153,
    "status": "ok",
    "kept": 8
   },
   "NHG Health Careers": {
-   "fetched": 125,
+   "fetched": 124,
    "status": "ok",
    "kept": 10
   },
@@ -107,7 +74,7 @@
  },
  "removed_for_degree": {
   "postdoc / research fellow title": 53,
-  "PhD required": 41
+  "PhD required": 40
  },
  "benchmarks": {
   "Research Assistant / Technician": {
@@ -135,7 +102,7 @@
    "max": 11850
   },
   "Other lab role": {
-   "n": 61,
+   "n": 63,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -167,7 +134,7 @@
    "max": 7000
   }
  },
- "salary_pool_size": 166,
+ "salary_pool_size": 168,
  "quick_links": [
   {
    "name": "LinkedIn: immunology Singapore",
@@ -214,14 +181,14 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 275,
+ "run_seconds": 270,
  "log": [
-  "Run started 2026-12-31T11:41+08:00 SGT",
-  "MyCareersFuture: 623 unique postings from 30 searches",
-  "NUS Careers: 142 unique postings",
-  "A*STAR Careers: 129 unique postings",
-  "SingHealth Careers: 154 unique postings",
-  "NHG Health Careers: 125 unique postings",
+  "Run started 2026-12-31T20:40+08:00 SGT",
+  "MyCareersFuture: 628 unique postings from 30 searches",
+  "NUS Careers: 141 unique postings",
+  "A*STAR Careers: 130 unique postings",
+  "SingHealth Careers: 153 unique postings",
+  "NHG Health Careers: 124 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
  "ai_enabled": false

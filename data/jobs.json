@@ -18,7 +18,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 5,
-  "views": 95,
+  "views": 100,
   "vacancies": 2,
   "skills": [
    "GraphPad Prism",
@@ -111,7 +111,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 72,
-  "views": 661,
+  "views": 665,
   "vacancies": 2,
   "skills": [
    "Microbiology",
@@ -900,7 +900,7 @@
   "position_level": "Professional",
   "min_years": 0,
   "applications": 39,
-  "views": 391,
+  "views": 406,
   "vacancies": 1,
   "skills": [
    "Problem Solving",
@@ -1105,7 +1105,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 1,
   "applications": 2,
-  "views": 48,
+  "views": 51,
   "vacancies": 1,
   "skills": [
    "Clinical Research Associate",
@@ -1384,8 +1384,8 @@
   "employment_type": "Contract, Full Time",
   "position_level": "Professional",
   "min_years": 0,
-  "applications": 1,
-  "views": 37,
+  "applications": 4,
+  "views": 48,
   "vacancies": 1,
   "skills": [
    "Analytical Approach",
@@ -1451,7 +1451,7 @@
    "Strong hands-on wet-lab content",
    "Broad technique exposure: ELISA / immunoassay, Cell culture, Western blot / protein, Microscopy / imaging",
    "Permanent / full-time role",
-   "Low competition so far: 1 applications",
+   "Low competition so far: 4 applications",
    "Open to Bachelor holders"
   ],
   "cons": [
@@ -1713,7 +1713,7 @@
   "position_level": "Professional",
   "min_years": 0,
   "applications": 2,
-  "views": 85,
+  "views": 86,
   "vacancies": 1,
   "skills": [
    "documentation of test results",
@@ -1804,7 +1804,7 @@
   "position_level": "Junior Executive",
   "min_years": 3,
   "applications": 41,
-  "views": 421,
+  "views": 424,
   "vacancies": 2,
   "skills": [
    "Biochemistry",
@@ -1890,7 +1890,7 @@
   "position_level": "Executive",
   "min_years": 3,
   "applications": 28,
-  "views": 311,
+  "views": 319,
   "vacancies": 1,
   "skills": [
    "Clinical Research Organization",
@@ -1983,8 +1983,8 @@
   "employment_type": "Contract, Full Time",
   "position_level": "Professional",
   "min_years": 2,
-  "applications": 8,
-  "views": 127,
+  "applications": 9,
+  "views": 129,
   "vacancies": 1,
   "skills": [
    "Standard Operating Procedures",
@@ -2045,7 +2045,7 @@
   "pros": [
    "Immunology focus",
    "Permanent / full-time role",
-   "Low competition so far: 8 applications"
+   "Low competition so far: 9 applications"
   ],
   "cons": [
    "Pay is about 54% below the median for Scientist posts",
@@ -2071,7 +2071,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 17,
-  "views": 241,
+  "views": 247,
   "vacancies": 1,
   "skills": [
    "Data Analysis",
@@ -2335,7 +2335,7 @@
   "position_level": "Executive",
   "min_years": 5,
   "applications": 13,
-  "views": 192,
+  "views": 199,
   "vacancies": 3,
   "skills": [
    "Results analysis",
@@ -2445,7 +2445,7 @@
   "last_checked": "2026-12-31",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 61,
+   "n": 63,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -2482,7 +2482,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 11,
-  "views": 201,
+  "views": 204,
   "vacancies": 2,
   "skills": [
    "Ethics",
@@ -2907,8 +2907,8 @@
   "employment_type": "Full Time",
   "position_level": "Senior Executive",
   "min_years": 5,
-  "applications": 50,
-  "views": 579,
+  "applications": 51,
+  "views": 583,
   "vacancies": 1,
   "skills": [
    "qPCR",
@@ -2999,7 +2999,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 1,
-  "views": 58,
+  "views": 65,
   "vacancies": 2,
   "skills": [
    "Genomics",
@@ -3421,7 +3421,7 @@
   "position_level": "Junior Executive",
   "min_years": 2,
   "applications": 90,
-  "views": 895,
+  "views": 897,
   "vacancies": 3,
   "skills": [
    "Standard Operating Procedures",
@@ -3502,7 +3502,7 @@
   "position_level": "Junior Executive",
   "min_years": 2,
   "applications": 106,
-  "views": 1116,
+  "views": 1121,
   "vacancies": 2,
   "skills": [
    "Assay Development",
@@ -3583,7 +3583,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 43,
-  "views": 668,
+  "views": 674,
   "vacancies": 2,
   "skills": [
    "media techniques",
@@ -4446,7 +4446,7 @@
   "position_level": "Senior Executive",
   "min_years": 7,
   "applications": 4,
-  "views": 149,
+  "views": 151,
   "vacancies": 1,
   "skills": [
    "Liaising with cross functional teams",
@@ -4496,7 +4496,7 @@
   "last_checked": "2026-12-31",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 61,
+   "n": 63,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -4588,8 +4588,8 @@
   "employment_type": "Permanent, Full Time",
   "position_level": "Senior Executive",
   "min_years": 5,
-  "applications": 2,
-  "views": 46,
+  "applications": 3,
+  "views": 57,
   "vacancies": 1,
   "skills": [
    "Genome Sequencing",
@@ -4645,7 +4645,7 @@
   "pros": [
    "Pay is about 14% above the median for Senior / Principal Scientist posts",
    "Permanent / full-time role",
-   "Low competition so far: 2 applications",
+   "Low competition so far: 3 applications",
    "Open to Bachelor holders",
    "Industry setting: often better pay progression"
   ],
@@ -4673,7 +4673,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 23,
-  "views": 433,
+  "views": 434,
   "vacancies": 2,
   "skills": [
    "Translational Research",
@@ -4753,7 +4753,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 11,
-  "views": 344,
+  "views": 346,
   "vacancies": 2,
   "skills": [
    "Biochemistry",
@@ -4834,7 +4834,7 @@
   "position_level": "Junior Executive",
   "min_years": 1,
   "applications": 43,
-  "views": 640,
+  "views": 653,
   "vacancies": 1,
   "skills": [
    "Analytical Chemistry",
@@ -5046,7 +5046,7 @@
    }
   ],
   "applications": 9,
-  "views": 297,
+  "views": 300,
   "skills": [
    "Biochemistry",
    "Communication",
@@ -5177,7 +5177,7 @@
   "last_checked": "2026-12-31",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 61,
+   "n": 63,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -5442,8 +5442,8 @@
   "employment_type": "Full Time",
   "position_level": "Junior Executive",
   "min_years": 1,
-  "applications": 53,
-  "views": 419,
+  "applications": 55,
+  "views": 425,
   "vacancies": 2,
   "skills": [
    "Standard Operating Procedures",
@@ -5524,7 +5524,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 16,
-  "views": 264,
+  "views": 268,
   "vacancies": 1,
   "skills": [
    "Leadership",
@@ -6021,8 +6021,8 @@
   "employment_type": "Full Time",
   "position_level": "Professional",
   "min_years": 3,
-  "applications": 161,
-  "views": 972,
+  "applications": 162,
+  "views": 973,
   "vacancies": 2,
   "skills": [
    "Release Testing",
@@ -6084,7 +6084,7 @@
    "Academic / institute setting: publications and training"
   ],
   "cons": [
-   "High competition: 161 applications already"
+   "High competition: 162 applications already"
   ]
  },
  {
@@ -6106,7 +6106,7 @@
   "position_level": "Professional",
   "min_years": 3,
   "applications": 159,
-  "views": 1063,
+  "views": 1065,
   "vacancies": 2,
   "skills": [
    "Release Testing",
@@ -6381,7 +6381,7 @@
   "last_checked": "2026-12-31",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 61,
+   "n": 63,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -6421,7 +6421,7 @@
   "position_level": "Non-executive",
   "min_years": 5,
   "applications": 5,
-  "views": 104,
+  "views": 105,
   "vacancies": 1,
   "skills": [
    "Constructability",
@@ -6465,7 +6465,7 @@
   "last_checked": "2026-12-31",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 61,
+   "n": 63,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -6603,7 +6603,7 @@
   "position_level": "Senior Executive",
   "min_years": 5,
   "applications": 4,
-  "views": 171,
+  "views": 172,
   "vacancies": 2,
   "skills": [
    "Enquiries From Patients",
@@ -6685,7 +6685,7 @@
   "position_level": "Executive",
   "min_years": 1,
   "applications": 125,
-  "views": 994,
+  "views": 998,
   "vacancies": 2,
   "skills": [
    "Enquiries From Patients",
@@ -6766,7 +6766,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 5,
-  "views": 160,
+  "views": 162,
   "vacancies": 2,
   "skills": [
    "Deep Learning",
@@ -6845,7 +6845,7 @@
   "position_level": "Junior Executive",
   "min_years": 2,
   "applications": 26,
-  "views": 240,
+  "views": 242,
   "vacancies": 1,
   "skills": [
    "Development of Erp",
@@ -6924,8 +6924,8 @@
   "employment_type": "Full Time",
   "position_level": "Fresh/entry level",
   "min_years": 0,
-  "applications": 49,
-  "views": 511,
+  "applications": 51,
+  "views": 522,
   "vacancies": 1,
   "skills": [
    "Manufacturing Operations Management",
@@ -6973,7 +6973,7 @@
   "last_checked": "2026-12-31",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 61,
+   "n": 63,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -6989,58 +6989,6 @@
    "Industry setting: often better pay progression"
   ],
   "cons": [
-   "Little hands-on lab work is mentioned"
-  ]
- },
- {
-  "id": "nhghealth-57954144",
-  "source": "NHG Health Careers",
-  "title": "Asst Manager",
-  "url": "https://careers.nhghealth.com.sg/job/Asst-Manager/57954144/",
-  "description": "JOB SUMMARY\n\n As Project Coordinator in the Communicable Diseases Agency (CDA) Research Laboratory, you will play a pivotal role in supporting the division’s portfolio of public health research projects. CDA Research Laboratory (CRL) leads research to support evidence-based policy and operational decision-making on infectious diseases of public health significance. The laboratory’s multidisciplinary teams in bacteriology, virology, immunology and diagnostics work closely with national and international partners to address emerging and priority public health challenges. Beyond coordinating project timelines and operational requirements, the role contributes to strategic planning, stakeholder engagement, and the development of research roadmaps that advance the division’s scientific priorities.\n\n Depending on experience, the incumbent may take on broader responsibilities such as shaping project frameworks, driving cross-sectional alignment across scientific teams, advising on resource planning, and supporting the Division in high-level engagements.\n\n You will be working in a fast-paced and dynamic environment that would require the ability to manage multiple priorities and stakeholders at the same time.\n\n MAIN DUTIES AND RESPONSIBILITIES \n\n• Plan, coordinate, and monitor timelines, milestones, and deliverables for the CRL’s research projects.\n\n• Maintain a consolidated project tracker and oversee reporting structures for progress, risks, and key decision points.\n\n• Organize project meetings, prepare documentation, and ensure follow-up of action items across multiple scientific sections.\n\n• Support submissions and tracking of ethics, biosafety, and regulatory approvals.\n\n• Assist in project scoping, including defining objectives, identifying research gaps, and aligning resources.\n\n• Coordinate cross-sectional alignment to ensure projects are feasible, appropriately resourced, and scientifically coherent.\n\n• Develop briefing materials, analyses, and strategic documents for senior management, stakeholders, and external partners.\n\n• Maintain structured and auditable project documentation, including reports, meeting records, risk registers, and decision logs.\n\n• Assist with laboratory operations and other assigned duties.\n\n For Senior Project Coordinator: \n\n• Contribute to strategic assessments of emerging health threats or scientific opportunities and translate them into project concepts.\n\n• Maintain structured and auditable project documentation, including reports, meeting records, risk registers, and decision logs.\n\n• Mentor junior officers involved in research administration and project support.\n\n• Contribute to process improvements, workflow design, or development of project governance frameworks.\n\n• Represent the CRL in selected internal committees, as delegated.\n\n JOB REQUIREMENTS \n\n EDUCATION \n\n• Degree in Life Sciences, Public Health, Project Management, or related discipline.\n\n EXPERIENCE \n\n• Strong organisational skills with proven experience coordinating complex projects.\n\n• Excellent communication, writing, and stakeholder engagement skills.\n\n• Ability to work independently while partnering effectively with multidisciplinary teams.\n\n• Strong problem-solving abilities, with attention to detail and structured follow-through.\n\n• Experience in strategic planning, research administration, public health programmes, or science policy development is preferred.\n\n• Prior exposure to managing research portfolios, cross-agency programmes, or scientific operations is preferred",
-  "posted": "2026-12-09",
-  "expiry": null,
-  "salary": null,
-  "employment_type": null,
-  "location": "SG",
-  "employer": "NHG Health",
-  "sector": "Hospital / healthcare",
-  "score": 13.5,
-  "focus": [
-   "Immunology",
-   "Infection / microbiology"
-  ],
-  "hands_on": "Low",
-  "immuno_terms": [
-   "immunolog",
-   "infectious disease"
-  ],
-  "role_family": "Lab / Research Manager",
-  "techniques": [
-   "Virology / BSL-2+"
-  ],
-  "degree": "Not stated",
-  "contract": "Not stated",
-  "min_years": null,
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-31",
-  "active": true,
-  "last_checked": "2026-12-31",
-  "salary_compare": {
-   "family": "Lab / Research Manager",
-   "n": 6,
-   "p25": 6750,
-   "median": 7500,
-   "p75": 8250,
-   "min": 6000,
-   "max": 14400,
-   "label": "Not stated – typical range shown"
-  },
-  "pros": [
-   "Immunology focus"
-  ],
-  "cons": [
-   "Salary is not stated in the post",
    "Little hands-on lab work is mentioned"
   ]
  },
@@ -7147,6 +7095,58 @@
   ]
  },
  {
+  "id": "nhghealth-57954144",
+  "source": "NHG Health Careers",
+  "title": "Asst Manager",
+  "url": "https://careers.nhghealth.com.sg/job/Asst-Manager/57954144/",
+  "description": "JOB SUMMARY\n\n As Project Coordinator in the Communicable Diseases Agency (CDA) Research Laboratory, you will play a pivotal role in supporting the division’s portfolio of public health research projects. CDA Research Laboratory (CRL) leads research to support evidence-based policy and operational decision-making on infectious diseases of public health significance. The laboratory’s multidisciplinary teams in bacteriology, virology, immunology and diagnostics work closely with national and international partners to address emerging and priority public health challenges. Beyond coordinating project timelines and operational requirements, the role contributes to strategic planning, stakeholder engagement, and the development of research roadmaps that advance the division’s scientific priorities.\n\n Depending on experience, the incumbent may take on broader responsibilities such as shaping project frameworks, driving cross-sectional alignment across scientific teams, advising on resource planning, and supporting the Division in high-level engagements.\n\n You will be working in a fast-paced and dynamic environment that would require the ability to manage multiple priorities and stakeholders at the same time.\n\n MAIN DUTIES AND RESPONSIBILITIES \n\n• Plan, coordinate, and monitor timelines, milestones, and deliverables for the CRL’s research projects.\n\n• Maintain a consolidated project tracker and oversee reporting structures for progress, risks, and key decision points.\n\n• Organize project meetings, prepare documentation, and ensure follow-up of action items across multiple scientific sections.\n\n• Support submissions and tracking of ethics, biosafety, and regulatory approvals.\n\n• Assist in project scoping, including defining objectives, identifying research gaps, and aligning resources.\n\n• Coordinate cross-sectional alignment to ensure projects are feasible, appropriately resourced, and scientifically coherent.\n\n• Develop briefing materials, analyses, and strategic documents for senior management, stakeholders, and external partners.\n\n• Maintain structured and auditable project documentation, including reports, meeting records, risk registers, and decision logs.\n\n• Assist with laboratory operations and other assigned duties.\n\n For Senior Project Coordinator: \n\n• Contribute to strategic assessments of emerging health threats or scientific opportunities and translate them into project concepts.\n\n• Maintain structured and auditable project documentation, including reports, meeting records, risk registers, and decision logs.\n\n• Mentor junior officers involved in research administration and project support.\n\n• Contribute to process improvements, workflow design, or development of project governance frameworks.\n\n• Represent the CRL in selected internal committees, as delegated.\n\n JOB REQUIREMENTS \n\n EDUCATION \n\n• Degree in Life Sciences, Public Health, Project Management, or related discipline.\n\n EXPERIENCE \n\n• Strong organisational skills with proven experience coordinating complex projects.\n\n• Excellent communication, writing, and stakeholder engagement skills.\n\n• Ability to work independently while partnering effectively with multidisciplinary teams.\n\n• Strong problem-solving abilities, with attention to detail and structured follow-through.\n\n• Experience in strategic planning, research administration, public health programmes, or science policy development is preferred.\n\n• Prior exposure to managing research portfolios, cross-agency programmes, or scientific operations is preferred",
+  "posted": "2026-12-09",
+  "expiry": null,
+  "salary": null,
+  "employment_type": null,
+  "location": "SG",
+  "employer": "NHG Health",
+  "sector": "Hospital / healthcare",
+  "score": 13.5,
+  "focus": [
+   "Immunology",
+   "Infection / microbiology"
+  ],
+  "hands_on": "Low",
+  "immuno_terms": [
+   "immunolog",
+   "infectious disease"
+  ],
+  "role_family": "Lab / Research Manager",
+  "techniques": [
+   "Virology / BSL-2+"
+  ],
+  "degree": "Not stated",
+  "contract": "Not stated",
+  "min_years": null,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-31",
+  "active": true,
+  "last_checked": "2026-12-31",
+  "salary_compare": {
+   "family": "Lab / Research Manager",
+   "n": 6,
+   "p25": 6750,
+   "median": 7500,
+   "p75": 8250,
+   "min": 6000,
+   "max": 14400,
+   "label": "Not stated – typical range shown"
+  },
+  "pros": [
+   "Immunology focus"
+  ],
+  "cons": [
+   "Salary is not stated in the post",
+   "Little hands-on lab work is mentioned"
+  ]
+ },
+ {
   "id": "mcf-3da117bf6a3451a73cbcce4b6a352fe2",
   "source": "MyCareersFuture",
   "title": "Medical Technologist cum Phlebotomist",
@@ -7165,7 +7165,7 @@
   "position_level": "Professional",
   "min_years": 1,
   "applications": 9,
-  "views": 411,
+  "views": 413,
   "vacancies": 5,
   "skills": [
    "Biochemistry",
@@ -7251,8 +7251,8 @@
   "employment_type": "Full Time",
   "position_level": "Executive",
   "min_years": 2,
-  "applications": 1,
-  "views": 45,
+  "applications": 2,
+  "views": 46,
   "vacancies": 1,
   "skills": [
    "Biochemistry",
@@ -7299,7 +7299,7 @@
   "last_checked": "2026-12-31",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 61,
+   "n": 63,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -7310,7 +7310,7 @@
   },
   "pros": [
    "Permanent / full-time role",
-   "Low competition so far: 1 applications",
+   "Low competition so far: 2 applications",
    "Open to Bachelor holders"
   ],
   "cons": [
@@ -7336,7 +7336,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 5,
-  "views": 189,
+  "views": 190,
   "vacancies": 1,
   "skills": [
    "Biochemistry",
@@ -7382,7 +7382,7 @@
   "last_checked": "2026-12-31",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 61,
+   "n": 63,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -7420,7 +7420,7 @@
   "position_level": "Senior Executive",
   "min_years": 5,
   "applications": 24,
-  "views": 292,
+  "views": 299,
   "vacancies": 1,
   "skills": [
    "Applications",
@@ -7499,7 +7499,7 @@
   "position_level": "Non-executive",
   "min_years": 1,
   "applications": 11,
-  "views": 426,
+  "views": 428,
   "vacancies": 2,
   "skills": [
    "Communication",
@@ -7541,7 +7541,7 @@
   "last_checked": "2026-12-31",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 61,
+   "n": 63,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -7579,7 +7579,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 0,
   "applications": 2,
-  "views": 34,
+  "views": 38,
   "vacancies": 1,
   "skills": [
    "NMR",
@@ -7657,7 +7657,7 @@
   "position_level": "Executive",
   "min_years": 2,
   "applications": 2,
-  "views": 68,
+  "views": 69,
   "vacancies": 1,
   "skills": [
    "Process Analyser Maintenance Management",
@@ -7741,8 +7741,8 @@
   "employment_type": "Full Time",
   "position_level": "Junior Executive",
   "min_years": 2,
-  "applications": 26,
-  "views": 237,
+  "applications": 27,
+  "views": 238,
   "vacancies": 5,
   "skills": [
    "Critical Appraisal",
@@ -7820,8 +7820,8 @@
   "employment_type": "Contract, Permanent, Full Time",
   "position_level": "Executive",
   "min_years": 2,
-  "applications": 40,
-  "views": 363,
+  "applications": 43,
+  "views": 369,
   "vacancies": 1,
   "skills": [
    "Troubleshooting",
@@ -8075,7 +8075,7 @@
   "position_level": "Non-executive",
   "min_years": 5,
   "applications": 7,
-  "views": 82,
+  "views": 84,
   "vacancies": 1,
   "skills": [
    "Contacting candidates",
@@ -8119,7 +8119,7 @@
   "last_checked": "2026-12-31",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 61,
+   "n": 63,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -8158,7 +8158,7 @@
   "position_level": "Non-executive",
   "min_years": 1,
   "applications": 5,
-  "views": 63,
+  "views": 65,
   "vacancies": 1,
   "skills": [
    "Communication",
@@ -8202,7 +8202,7 @@
   "last_checked": "2026-12-31",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 61,
+   "n": 63,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -8255,7 +8255,7 @@
   "last_checked": "2026-12-31",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 61,
+   "n": 63,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -8305,7 +8305,7 @@
   "last_checked": "2026-12-31",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 61,
+   "n": 63,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -8339,7 +8339,7 @@
   "position_level": "Fresh/entry level",
   "min_years": 0,
   "applications": 1,
-  "views": 107,
+  "views": 108,
   "vacancies": 1,
   "skills": [
    "Spirometry",
@@ -10459,7 +10459,7 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 61,
+   "n": 63,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -10547,7 +10547,7 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 61,
+   "n": 63,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -10634,7 +10634,7 @@
   "last_checked": "2026-12-23",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 61,
+   "n": 63,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -10798,7 +10798,7 @@
   "last_checked": "2026-12-13",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 61,
+   "n": 63,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -10883,7 +10883,7 @@
   "last_checked": "2026-12-12",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 61,
+   "n": 63,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -11360,7 +11360,7 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 61,
+   "n": 63,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -11445,7 +11445,7 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 61,
+   "n": 63,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -11531,7 +11531,7 @@
   "last_checked": "2026-12-25",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 61,
+   "n": 63,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -11698,7 +11698,7 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 61,
+   "n": 63,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -11783,7 +11783,7 @@
   "last_checked": "2026-12-24",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 61,
+   "n": 63,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -11868,7 +11868,7 @@
   "last_checked": "2026-12-21",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 61,
+   "n": 63,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -12033,7 +12033,7 @@
   "last_checked": "2026-12-14",
   "salary_compare": {
    "family": "Other lab role",
-   "n": 61,
+   "n": 63,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
