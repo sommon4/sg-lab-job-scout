@@ -1,29 +1,52 @@
 {
- "updated": "2026-12-30T20:11+08:00",
- "today": "2026-12-30",
+ "updated": "2026-12-31T11:41+08:00",
+ "today": "2026-12-31",
  "counts": {
   "active": 127,
-  "new_today": 0,
-  "closed_today": 0,
-  "tracked": 169,
+  "new_today": 3,
+  "closed_today": 3,
+  "tracked": 172,
   "ai_enriched_this_run": 0
  },
- "new_ids": [],
- "closed_ids": [],
+ "new_ids": [
+  "mcf-a6790810d113039c3db093d5e1f3ea53",
+  "astar-62741444",
+  "astar-62741744"
+ ],
+ "closed_ids": [
+  "mcf-d5b28c9ec635663a5b18c5761fb2536b",
+  "mcf-65a0fd3ff42935c06079e0f6cc511dfb",
+  "mcf-7b13730c27041e86d639b9386c31aa07"
+ ],
  "news": [
   {
    "type": "summary",
-   "text": "0 new job(s) today, 0 closed, 127 open in total."
+   "text": "3 new job(s) today, 3 closed, 127 open in total."
   },
   {
-   "type": "closing",
-   "id": "mcf-65a0fd3ff42935c06079e0f6cc511dfb",
-   "text": "Closing 2026-12-30: Dr Yue Gen Hua Group: Assistant Research Officer / Research Officer – Temasek Life Sciences Laboratory Limited"
+   "type": "new",
+   "id": "astar-62741444",
+   "text": "NEW: Research Officer (Skin Diseases & Inflammation), A*SRL – A*STAR"
   },
   {
-   "type": "closing",
-   "id": "mcf-7b13730c27041e86d639b9386c31aa07",
-   "text": "Closing 2026-12-30: Dr Yue Gen Hua Group: Assistant Research Officer – Temasek Life Sciences Laboratory Limited"
+   "type": "new",
+   "id": "astar-62741744",
+   "text": "NEW: Scientist (Tissue immune interactions in inflammatory skin diseases), A*SRL – A*STAR"
+  },
+  {
+   "type": "new",
+   "id": "mcf-a6790810d113039c3db093d5e1f3ea53",
+   "text": "NEW: Associate Scientist II – Biosafety Testing (Microbiology) – Randstad Pte. Limited"
+  },
+  {
+   "type": "immuno",
+   "id": "astar-62741444",
+   "text": "Immunology: Research Officer (Skin Diseases & Inflammation), A*SRL – A*STAR"
+  },
+  {
+   "type": "immuno",
+   "id": "astar-62741744",
+   "text": "Immunology: Scientist (Tissue immune interactions in inflammatory skin diseases), A*SRL – A*STAR"
   },
   {
    "type": "closing",
@@ -39,31 +62,41 @@
    "type": "closing",
    "id": "mcf-23c85308461f660cc43225c06831d849",
    "text": "Closing 2027-01-01: Research Associate (Single-molecule biophysics) – NTU"
+  },
+  {
+   "type": "closing",
+   "id": "mcf-70cde55550d3e2e75664e9959d7479d8",
+   "text": "Closing 2027-01-01: Senior Medical Lab Technologist – Envirodynamics Solutions Pte. Ltd."
+  },
+  {
+   "type": "closing",
+   "id": "mcf-34144690ee498365385257296a87ac01",
+   "text": "Closing 2027-01-01: Medical Lab Technologist – Envirodynamics Solutions Pte. Ltd."
   }
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 642,
+   "fetched": 623,
    "status": "ok",
-   "kept": 51
+   "kept": 49
   },
   "NUS Careers": {
-   "fetched": 136,
+   "fetched": 142,
    "status": "ok",
    "kept": 21
   },
   "A*STAR Careers": {
-   "fetched": 121,
+   "fetched": 129,
    "status": "ok",
    "kept": 21
   },
   "SingHealth Careers": {
-   "fetched": 151,
+   "fetched": 154,
    "status": "ok",
    "kept": 8
   },
   "NHG Health Careers": {
-   "fetched": 117,
+   "fetched": 125,
    "status": "ok",
    "kept": 10
   },
@@ -73,7 +106,7 @@
   }
  },
  "removed_for_degree": {
-  "postdoc / research fellow title": 52,
+  "postdoc / research fellow title": 53,
   "PhD required": 41
  },
  "benchmarks": {
@@ -126,15 +159,15 @@
    "max": 11850
   },
   "Research Associate / Officer": {
-   "n": 17,
-   "p25": 4575,
+   "n": 18,
+   "p25": 4581,
    "median": 4750,
-   "p75": 5250,
+   "p75": 5175,
    "min": 3250,
    "max": 7000
   }
  },
- "salary_pool_size": 165,
+ "salary_pool_size": 166,
  "quick_links": [
   {
    "name": "LinkedIn: immunology Singapore",
@@ -181,14 +214,14 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 230,
+ "run_seconds": 275,
  "log": [
-  "Run started 2026-12-30T20:11+08:00 SGT",
-  "MyCareersFuture: 642 unique postings from 30 searches",
-  "NUS Careers: 136 unique postings",
-  "A*STAR Careers: 121 unique postings",
-  "SingHealth Careers: 151 unique postings",
-  "NHG Health Careers: 117 unique postings",
+  "Run started 2026-12-31T11:41+08:00 SGT",
+  "MyCareersFuture: 623 unique postings from 30 searches",
+  "NUS Careers: 142 unique postings",
+  "A*STAR Careers: 129 unique postings",
+  "SingHealth Careers: 154 unique postings",
+  "NHG Health Careers: 125 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
  "ai_enabled": false
