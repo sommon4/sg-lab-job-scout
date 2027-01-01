@@ -1,29 +1,19 @@
 {
- "updated": "2027-01-01T11:45+08:00",
+ "updated": "2027-01-01T21:07+08:00",
  "today": "2027-01-01",
  "counts": {
   "active": 126,
-  "new_today": 1,
-  "closed_today": 2,
+  "new_today": 0,
+  "closed_today": 0,
   "tracked": 173,
   "ai_enriched_this_run": 0
  },
- "new_ids": [
-  "astar-60385144"
- ],
- "closed_ids": [
-  "mcf-d8c4652146b599cce71e5a7d20dfbb28",
-  "mcf-721dde15bba9e3779d05345dcf13edc1"
- ],
+ "new_ids": [],
+ "closed_ids": [],
  "news": [
   {
    "type": "summary",
-   "text": "1 new job(s) today, 2 closed, 126 open in total."
-  },
-  {
-   "type": "new",
-   "id": "astar-60385144",
-   "text": "NEW: Senior Scientist II (NB Lab), IMCB – A*STAR"
+   "text": "0 new job(s) today, 0 closed, 126 open in total."
   },
   {
    "type": "closing",
@@ -53,7 +43,7 @@
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 591,
+   "fetched": 594,
    "status": "ok",
    "kept": 48
   },
@@ -63,7 +53,7 @@
    "kept": 20
   },
   "A*STAR Careers": {
-   "fetched": 140,
+   "fetched": 136,
    "status": "ok",
    "kept": 20
   },
@@ -112,7 +102,7 @@
    "max": 11850
   },
   "Other lab role": {
-   "n": 63,
+   "n": 64,
    "p25": 4000,
    "median": 5000,
    "p75": 7000,
@@ -144,7 +134,7 @@
    "max": 7000
   }
  },
- "salary_pool_size": 168,
+ "salary_pool_size": 169,
  "quick_links": [
   {
    "name": "LinkedIn: immunology Singapore",
@@ -191,12 +181,12 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 285,
+ "run_seconds": 261,
  "log": [
-  "Run started 2027-01-01T11:45+08:00 SGT",
-  "MyCareersFuture: 591 unique postings from 30 searches",
+  "Run started 2027-01-01T21:07+08:00 SGT",
+  "MyCareersFuture: 594 unique postings from 30 searches",
   "NUS Careers: 127 unique postings",
-  "A*STAR Careers: 140 unique postings",
+  "A*STAR Careers: 136 unique postings",
   "SingHealth Careers: 148 unique postings",
   "NHG Health Careers: 117 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
