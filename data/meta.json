@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-31T20:40+08:00",
- "today": "2026-12-31",
+ "updated": "2027-01-01T11:45+08:00",
+ "today": "2027-01-01",
  "counts": {
-  "active": 127,
-  "new_today": 0,
-  "closed_today": 0,
-  "tracked": 172,
+  "active": 126,
+  "new_today": 1,
+  "closed_today": 2,
+  "tracked": 173,
   "ai_enriched_this_run": 0
  },
- "new_ids": [],
- "closed_ids": [],
+ "new_ids": [
+  "astar-60385144"
+ ],
+ "closed_ids": [
+  "mcf-d8c4652146b599cce71e5a7d20dfbb28",
+  "mcf-721dde15bba9e3779d05345dcf13edc1"
+ ],
  "news": [
   {
    "type": "summary",
-   "text": "0 new job(s) today, 0 closed, 127 open in total."
+   "text": "1 new job(s) today, 2 closed, 126 open in total."
   },
   {
-   "type": "closing",
-   "id": "mcf-d8c4652146b599cce71e5a7d20dfbb28",
-   "text": "Closing 2026-12-31: Senior Technical Application Scientist – Illumina Singapore Pte. Ltd."
-  },
-  {
-   "type": "closing",
-   "id": "mcf-721dde15bba9e3779d05345dcf13edc1",
-   "text": "Closing 2026-12-31: Research Assistant in Mid-size Molecule Chemistry Unit – Chugai Pharmabody Research Pte. Ltd."
+   "type": "new",
+   "id": "astar-60385144",
+   "text": "NEW: Senior Scientist II (NB Lab), IMCB – A*STAR"
   },
   {
    "type": "closing",
@@ -39,33 +39,43 @@
    "type": "closing",
    "id": "mcf-34144690ee498365385257296a87ac01",
    "text": "Closing 2027-01-01: Medical Lab Technologist – Envirodynamics Solutions Pte. Ltd."
+  },
+  {
+   "type": "closing",
+   "id": "mcf-68dcc15c15ffa944e473e7913a86cda7",
+   "text": "Closing 2027-01-01: Project Engineer – HVAC/Cleanroom Construction (Engineering Services) – Esco Aster Pte. Ltd."
+  },
+  {
+   "type": "closing",
+   "id": "mcf-20735fd6ac7738bd44a5f8276fe48197",
+   "text": "Closing 2027-01-01: Process Development Associate – Esco Aster Pte. Ltd."
   }
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 628,
+   "fetched": 591,
    "status": "ok",
-   "kept": 49
+   "kept": 48
   },
   "NUS Careers": {
-   "fetched": 141,
+   "fetched": 127,
    "status": "ok",
-   "kept": 21
+   "kept": 20
   },
   "A*STAR Careers": {
-   "fetched": 130,
+   "fetched": 140,
    "status": "ok",
-   "kept": 22
+   "kept": 20
   },
   "SingHealth Careers": {
-   "fetched": 153,
+   "fetched": 148,
    "status": "ok",
    "kept": 8
   },
   "NHG Health Careers": {
-   "fetched": 124,
+   "fetched": 117,
    "status": "ok",
-   "kept": 10
+   "kept": 11
   },
   "NTU Careers": {
    "fetched": 0,
@@ -73,7 +83,7 @@
   }
  },
  "removed_for_degree": {
-  "postdoc / research fellow title": 53,
+  "postdoc / research fellow title": 52,
   "PhD required": 40
  },
  "benchmarks": {
@@ -181,14 +191,14 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 270,
+ "run_seconds": 285,
  "log": [
-  "Run started 2026-12-31T20:40+08:00 SGT",
-  "MyCareersFuture: 628 unique postings from 30 searches",
-  "NUS Careers: 141 unique postings",
-  "A*STAR Careers: 130 unique postings",
-  "SingHealth Careers: 153 unique postings",
-  "NHG Health Careers: 124 unique postings",
+  "Run started 2027-01-01T11:45+08:00 SGT",
+  "MyCareersFuture: 591 unique postings from 30 searches",
+  "NUS Careers: 127 unique postings",
+  "A*STAR Careers: 140 unique postings",
+  "SingHealth Careers: 148 unique postings",
+  "NHG Health Careers: 117 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
  "ai_enabled": false
