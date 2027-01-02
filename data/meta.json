@@ -1,46 +1,19 @@
 {
- "updated": "2027-01-02T11:25+08:00",
+ "updated": "2027-01-02T19:43+08:00",
  "today": "2027-01-02",
  "counts": {
   "active": 120,
-  "new_today": 2,
-  "closed_today": 8,
+  "new_today": 0,
+  "closed_today": 0,
   "tracked": 175,
   "ai_enriched_this_run": 0
  },
- "new_ids": [
-  "mcf-dc84a2325caff66cf0eafcf3b08d179a",
-  "mcf-b8365125a22ad23c86256cb37906d625"
- ],
- "closed_ids": [
-  "mcf-23c85308461f660cc43225c06831d849",
-  "mcf-78b180ef146c48a7a81847b83f66c090",
-  "mcf-064d6b2df332ff3eb56b7c779d1f0c4e",
-  "mcf-68dcc15c15ffa944e473e7913a86cda7",
-  "mcf-70cde55550d3e2e75664e9959d7479d8",
-  "mcf-34144690ee498365385257296a87ac01",
-  "mcf-20735fd6ac7738bd44a5f8276fe48197",
-  "mcf-311555e6430774f6e49ecbf753ee102c"
- ],
+ "new_ids": [],
+ "closed_ids": [],
  "news": [
   {
    "type": "summary",
-   "text": "2 new job(s) today, 8 closed, 120 open in total."
-  },
-  {
-   "type": "new",
-   "id": "mcf-dc84a2325caff66cf0eafcf3b08d179a",
-   "text": "NEW: Research Assistant / Associate(Medicine) Diabetes and Cardiovascular Diseases – NUS"
-  },
-  {
-   "type": "new",
-   "id": "mcf-b8365125a22ad23c86256cb37906d625",
-   "text": "NEW: *URGENT* Medical Lab Technologist | Kent Ridge, Up to $13.50/hr, 4 months #HJY – Recruit Express Pte Ltd"
-  },
-  {
-   "type": "immuno",
-   "id": "mcf-b8365125a22ad23c86256cb37906d625",
-   "text": "Immunology: *URGENT* Medical Lab Technologist | Kent Ridge, Up to $13.50/hr, 4 months #HJY – Recruit Express Pte Ltd"
+   "text": "0 new job(s) today, 0 closed, 120 open in total."
   },
   {
    "type": "closing",
@@ -80,12 +53,12 @@
    "kept": 18
   },
   "A*STAR Careers": {
-   "fetched": 142,
+   "fetched": 143,
    "status": "ok",
    "kept": 20
   },
   "SingHealth Careers": {
-   "fetched": 135,
+   "fetched": 136,
    "status": "ok",
    "kept": 8
   },
@@ -208,13 +181,13 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 251,
+ "run_seconds": 282,
  "log": [
-  "Run started 2027-01-02T11:25+08:00 SGT",
+  "Run started 2027-01-02T19:43+08:00 SGT",
   "MyCareersFuture: 567 unique postings from 30 searches",
   "NUS Careers: 121 unique postings",
-  "A*STAR Careers: 142 unique postings",
-  "SingHealth Careers: 135 unique postings",
+  "A*STAR Careers: 143 unique postings",
+  "SingHealth Careers: 136 unique postings",
   "NHG Health Careers: 117 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
