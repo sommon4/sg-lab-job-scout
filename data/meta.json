@@ -1,64 +1,91 @@
 {
- "updated": "2027-01-01T21:07+08:00",
- "today": "2027-01-01",
+ "updated": "2027-01-02T11:25+08:00",
+ "today": "2027-01-02",
  "counts": {
-  "active": 126,
-  "new_today": 0,
-  "closed_today": 0,
-  "tracked": 173,
+  "active": 120,
+  "new_today": 2,
+  "closed_today": 8,
+  "tracked": 175,
   "ai_enriched_this_run": 0
  },
- "new_ids": [],
- "closed_ids": [],
+ "new_ids": [
+  "mcf-dc84a2325caff66cf0eafcf3b08d179a",
+  "mcf-b8365125a22ad23c86256cb37906d625"
+ ],
+ "closed_ids": [
+  "mcf-23c85308461f660cc43225c06831d849",
+  "mcf-78b180ef146c48a7a81847b83f66c090",
+  "mcf-064d6b2df332ff3eb56b7c779d1f0c4e",
+  "mcf-68dcc15c15ffa944e473e7913a86cda7",
+  "mcf-70cde55550d3e2e75664e9959d7479d8",
+  "mcf-34144690ee498365385257296a87ac01",
+  "mcf-20735fd6ac7738bd44a5f8276fe48197",
+  "mcf-311555e6430774f6e49ecbf753ee102c"
+ ],
  "news": [
   {
    "type": "summary",
-   "text": "0 new job(s) today, 0 closed, 126 open in total."
+   "text": "2 new job(s) today, 8 closed, 120 open in total."
+  },
+  {
+   "type": "new",
+   "id": "mcf-dc84a2325caff66cf0eafcf3b08d179a",
+   "text": "NEW: Research Assistant / Associate(Medicine) Diabetes and Cardiovascular Diseases – NUS"
+  },
+  {
+   "type": "new",
+   "id": "mcf-b8365125a22ad23c86256cb37906d625",
+   "text": "NEW: *URGENT* Medical Lab Technologist | Kent Ridge, Up to $13.50/hr, 4 months #HJY – Recruit Express Pte Ltd"
+  },
+  {
+   "type": "immuno",
+   "id": "mcf-b8365125a22ad23c86256cb37906d625",
+   "text": "Immunology: *URGENT* Medical Lab Technologist | Kent Ridge, Up to $13.50/hr, 4 months #HJY – Recruit Express Pte Ltd"
   },
   {
    "type": "closing",
-   "id": "mcf-23c85308461f660cc43225c06831d849",
-   "text": "Closing 2027-01-01: Research Associate (Single-molecule biophysics) – NTU"
+   "id": "mcf-ea87b1bab061d6c61c557ff9ac394f55",
+   "text": "Closing 2027-01-03: Clinical Laboratory Technician – Illumina Singapore Pte. Ltd."
   },
   {
    "type": "closing",
-   "id": "mcf-70cde55550d3e2e75664e9959d7479d8",
-   "text": "Closing 2027-01-01: Senior Medical Lab Technologist – Envirodynamics Solutions Pte. Ltd."
+   "id": "mcf-ebf098079772110a70f20028f90e5b3d",
+   "text": "Closing 2027-01-03: Research Officer (BD-MED) – National Cancer Centre Singapore"
   },
   {
    "type": "closing",
-   "id": "mcf-34144690ee498365385257296a87ac01",
-   "text": "Closing 2027-01-01: Medical Lab Technologist – Envirodynamics Solutions Pte. Ltd."
+   "id": "mcf-b8365125a22ad23c86256cb37906d625",
+   "text": "Closing 2027-01-03: *URGENT* Medical Lab Technologist | Kent Ridge, Up to $13.50/hr, 4 months #HJY – Recruit Express Pte Ltd"
   },
   {
    "type": "closing",
-   "id": "mcf-68dcc15c15ffa944e473e7913a86cda7",
-   "text": "Closing 2027-01-01: Project Engineer – HVAC/Cleanroom Construction (Engineering Services) – Esco Aster Pte. Ltd."
+   "id": "mcf-ac6f614697c904f20bdb586140bba740",
+   "text": "Closing 2027-01-04: (Senior) Laboratory Officers (QC), ACTRIS – Consortium For Clinical Research And Innovation, Singapore Pte. Ltd."
   },
   {
    "type": "closing",
-   "id": "mcf-20735fd6ac7738bd44a5f8276fe48197",
-   "text": "Closing 2027-01-01: Process Development Associate – Esco Aster Pte. Ltd."
+   "id": "mcf-cf8ae81f17c7c805b8549af5ef084038",
+   "text": "Closing 2027-01-04: Medical Laboratory Technologist – Woodlandshealth Pte. Ltd."
   }
  ],
  "sources": {
   "MyCareersFuture": {
-   "fetched": 594,
+   "fetched": 567,
    "status": "ok",
-   "kept": 48
+   "kept": 40
   },
   "NUS Careers": {
-   "fetched": 127,
+   "fetched": 121,
    "status": "ok",
-   "kept": 20
+   "kept": 18
   },
   "A*STAR Careers": {
-   "fetched": 136,
+   "fetched": 142,
    "status": "ok",
    "kept": 20
   },
   "SingHealth Careers": {
-   "fetched": 148,
+   "fetched": 135,
    "status": "ok",
    "kept": 8
   },
@@ -74,7 +101,7 @@
  },
  "removed_for_degree": {
   "postdoc / research fellow title": 52,
-  "PhD required": 40
+  "PhD required": 39
  },
  "benchmarks": {
   "Research Assistant / Technician": {
@@ -181,13 +208,13 @@
    "url": "https://www.mycareersfuture.gov.sg/search?search=immunology&sortBy=new_posting_date"
   }
  ],
- "run_seconds": 261,
+ "run_seconds": 251,
  "log": [
-  "Run started 2027-01-01T21:07+08:00 SGT",
-  "MyCareersFuture: 594 unique postings from 30 searches",
-  "NUS Careers: 127 unique postings",
-  "A*STAR Careers: 136 unique postings",
-  "SingHealth Careers: 148 unique postings",
+  "Run started 2027-01-02T11:25+08:00 SGT",
+  "MyCareersFuture: 567 unique postings from 30 searches",
+  "NUS Careers: 121 unique postings",
+  "A*STAR Careers: 142 unique postings",
+  "SingHealth Careers: 135 unique postings",
   "NHG Health Careers: 117 unique postings",
   "  ! NTU Careers returned HTTP 429; skipping this source today"
  ],
